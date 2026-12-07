@@ -1,0 +1,24 @@
+{
+  "duree": 26.2,
+  "musique": {"fichier": "trap-sombre", "depart": 0, "fondu_entree": 0.3, "fondu_sortie": 1.5},
+  "effets": [
+    {"t": 0.0, "son": "impact-grave-1", "volume": 0.8},
+    {"t": 1.7, "son": "swoosh-texte", "volume": 0.5},
+    {"t": 2.65, "son": "erreur", "volume": 0.65},
+    {"t": 3.25, "son": "portiere", "volume": 0.75},
+    {"t": 3.3, "son": "whoosh-lent", "volume": 0.5},
+    {"t": 4.07, "son": "toggle", "volume": 0.6},
+    {"t": 5.2, "son": "toggle", "volume": 0.6},
+    {"t": 6.19, "son": "toggle", "volume": 0.6},
+    {"t": 8.0, "son": "whoosh-rapide", "volume": 0.5},
+    {"t": 9.52, "son": "whoosh-rapide", "volume": 0.5},
+    {"t": 10.55, "son": "tick", "jusqua": 11.25, "volume": 0.5},
+    {"t": 11.85, "son": "swoosh-texte", "volume": 0.5},
+    {"t": 13.45, "son": "swoosh-texte", "volume": 0.45},
+    {"t": 15.5, "son": "bass-drop", "volume": 0.75},
+    {"t": 17.35, "son": "erreur", "volume": 0.6},
+    {"t": 18.2, "son": "riser", "finit": true, "volume": 0.45},
+    {"t": 18.2, "son": "impact", "volume": 0.75},
+    {"t": 18.5, "son": "notification", "volume": 0.55}
+  ]
+}

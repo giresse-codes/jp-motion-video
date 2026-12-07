@@ -1,29 +1,19 @@
 // JP #1 « Décembre au volant ? » — série J1 Le Chrono (fond noir, majuscules ultra grasses, rouge sur un seul mot).
 // Fonction pure du temps t (secondes), calée sur decembre/videos/jp-1/voix.mp3. Repères et textes : JP1 (config.ts).
 import {AbsoluteFill, Audio, Img, staticFile} from 'remotion';
-import type {CSSProperties, ReactNode} from 'react';
+import type {ReactNode} from 'react';
 import {POLICES} from '../config';
 import {fichierOuNull} from '../lib/assets';
 import {clamp, ease, prog, ressort, useT} from '../motion/commun';
 import {DECEMBRE as D, J1, JP1} from './config';
-import {Bloc, BulleMessage, claque, Grain, secousse, SousTitres} from './commun';
+import {Bloc, claque, Grain, secousse, SousTitres} from './commun';
+import {ChronoJ1, FinJ1, titreJ1} from './j1';
 
 const T = JP1.t;
 const X = JP1.textes;
 const W = D.largeur;
 
-const titre = (taille: number, extra?: CSSProperties): CSSProperties => ({
-  fontFamily: POLICES.titre,
-  fontWeight: 900,
-  fontSize: taille,
-  lineHeight: 0.95,
-  letterSpacing: -taille * 0.03,
-  color: J1.blanc,
-  textAlign: 'center',
-  textTransform: 'uppercase',
-  whiteSpace: 'nowrap',
-  ...extra,
-});
+const titre = titreJ1;
 
 // ── Plans ──
 
@@ -115,37 +105,7 @@ const Cartes: React.FC<{t: number}> = ({t}) => (
   </AbsoluteFill>
 );
 
-const Chrono: React.FC<{t: number}> = ({t}) => {
-  const p = ease.inOut(prog(t, T.chrono, T.chronoStop));
-  const arret = t >= T.chronoStop;
-  const r = 330;
-  const c = 2 * Math.PI * r;
-  const angle = p * 360 * 1.75;
-  return (
-    <AbsoluteFill style={{transform: `${secousse(t, T.chronoStop, 12)} scale(${1 + 0.06 * (1 - ease.out(prog(t, T.chrono, T.chrono + 0.3)))})`}}>
-      <svg width={W} height={1920} style={{position: 'absolute'}}>
-        <g transform="translate(540 860)">
-          <circle r={r} fill="none" stroke="#222" strokeWidth={26} />
-          {Array.from({length: 60}, (_, k) => (
-            <line key={k} x1={0} y1={-r + 40} x2={0} y2={-r + (k % 5 ? 52 : 70)} stroke={k % 5 ? '#444' : '#888'} strokeWidth={k % 5 ? 3 : 6} transform={`rotate(${k * 6})`} />
-          ))}
-          <circle r={r} fill="none" stroke={J1.rouge} strokeWidth={26} strokeLinecap="round" strokeDasharray={`${c * Math.min(1, p * 1.2)} ${c}`} transform="rotate(-90)" style={{filter: `drop-shadow(0 0 18px ${J1.rouge})`}} />
-          <g transform={`rotate(${angle})`}>
-            <line x1={0} y1={30} x2={0} y2={-r + 90} stroke={J1.rougeVif} strokeWidth={8} strokeLinecap="round" />
-          </g>
-          <circle r={16} fill={J1.rougeVif} />
-        </g>
-      </svg>
-      <Bloc y={860}>
-        <div style={{...titre(200), ...claque(t, T.chrono + 0.1, 0.2), textShadow: '0 0 30px #000, 0 0 60px #000'}}>{X.chrono[0]}</div>
-        <div style={{...titre(86), marginTop: 6, ...claque(t, T.chrono + 0.25, 0.2), textShadow: '0 0 30px #000'}}>{X.chrono[1]}</div>
-      </Bloc>
-      <Bloc y={1300}>
-        <div style={{fontFamily: POLICES.texte, fontWeight: 600, fontSize: 44, color: arret ? J1.blanc : J1.gris}}>{X.chronoNote}</div>
-      </Bloc>
-    </AbsoluteFill>
-  );
-};
+const Chrono: React.FC<{t: number}> = ({t}) => <ChronoJ1 t={t} t0={T.chrono} arret={T.chronoStop} haut={X.chrono[0]} bas={X.chrono[1]} note={X.chronoNote} />;
 
 const Derriere: React.FC<{t: number}> = ({t}) => {
   // Voiture : glisse de la droite vers le centre, flou de mouvement qui retombe, reflet qui balaie la carrosserie
@@ -282,42 +242,7 @@ const Profites: React.FC<{t: number}> = ({t}) => {
   );
 };
 
-const Fin: React.FC<{t: number}> = ({t}) => {
-  const logo = fichierOuNull('logo-transparent.png') ?? staticFile('logo.png');
-  const a = (k: number) => ressort(t, T.fin + k * 0.18, 1.8, 7);
-  const pulse = 1 + 0.035 * Math.sin((t - T.fin) * Math.PI * 2 * 1.2) * clamp(prog(t, T.fin + 0.8, T.fin + 1.2)) * (t < D_FIN_FIXE ? 1 : 0);
-  return (
-    <AbsoluteFill>
-      <Bloc y={330}>
-        <div style={{transform: `scale(${a(0)})`}}>
-          <BulleMessage taille={170} couleur={J1.vert} />
-        </div>
-      </Bloc>
-      <Bloc y={620}>
-        <div
-          style={{
-            transform: `scale(${a(1) * pulse})`,
-            background: J1.rouge,
-            borderRadius: 999,
-            padding: '26px 70px',
-            boxShadow: `0 0 50px rgba(225,6,0,0.55)`,
-            ...titre(92, {letterSpacing: 0, textTransform: 'none'}),
-          }}
-        >
-          {D.ecrisJP}
-        </div>
-        <div style={{fontFamily: POLICES.titre, fontWeight: 800, fontSize: 46, color: J1.gris, marginTop: 34, letterSpacing: 6, opacity: clamp(a(1))}}>SUR WHATSAPP</div>
-      </Bloc>
-      <Bloc y={960}>
-        <div style={{...titre(80, {color: J1.gris}), transform: `translateY(${(1 - a(2)) * 80}px)`, opacity: clamp(a(2))}}>{D.whatsapp.indicatif}</div>
-        <div style={{...titre(150, {letterSpacing: -2}), marginTop: 6, transform: `translateY(${(1 - a(3)) * 80}px)`, opacity: clamp(a(3))}}>{D.whatsapp.numero}</div>
-      </Bloc>
-      <Bloc y={1390}>
-        <Img src={logo} style={{width: 440, opacity: clamp(prog(t, T.fin + 0.9, T.fin + 1.3))}} />
-      </Bloc>
-    </AbsoluteFill>
-  );
-};
+const Fin: React.FC<{t: number}> = ({t}) => <FinJ1 t={t} t0={T.fin} fige={D_FIN_FIXE} />;
 
 /** À partir de cette seconde, l'image finale ne bouge plus (≥ 0,5 s d'image fixe). */
 const D_FIN_FIXE = JP1.duree - 1.2;
