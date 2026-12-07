@@ -1,0 +1,506 @@
+{
+ "words": [
+  {
+   "text": "Si",
+   "start": 0.0,
+   "end": 0.223
+  },
+  {
+   "text": "tu",
+   "start": 0.223,
+   "end": 0.447
+  },
+  {
+   "text": "lis",
+   "start": 0.447,
+   "end": 0.67
+  },
+  {
+   "text": "ça,",
+   "start": 0.67,
+   "end": 0.894
+  },
+  {
+   "text": "c'est",
+   "start": 0.894,
+   "end": 1.162
+  },
+  {
+   "text": "que",
+   "start": 1.162,
+   "end": 1.385
+  },
+  {
+   "text": "toi",
+   "start": 1.385,
+   "end": 1.609
+  },
+  {
+   "text": "aussi,",
+   "start": 1.609,
+   "end": 1.921
+  },
+  {
+   "text": "t'es",
+   "start": 1.921,
+   "end": 2.145
+  },
+  {
+   "text": "encore",
+   "start": 2.145,
+   "end": 2.502
+  },
+  {
+   "text": "coincé",
+   "start": 2.502,
+   "end": 2.86
+  },
+  {
+   "text": "à",
+   "start": 2.86,
+   "end": 3.083
+  },
+  {
+   "text": "la",
+   "start": 3.083,
+   "end": 3.307
+  },
+  {
+   "text": "Minuit",
+   "start": 3.859,
+   "end": 4.226
+  },
+  {
+   "text": "-8,",
+   "start": 4.226,
+   "end": 4.456
+  },
+  {
+   "text": "plus",
+   "start": 4.456,
+   "end": 4.731
+  },
+  {
+   "text": "de",
+   "start": 4.731,
+   "end": 4.96
+  },
+  {
+   "text": "batterie.",
+   "start": 4.96,
+   "end": 5.418
+  },
+  {
+   "text": "Ta",
+   "start": 5.802,
+   "end": 6.012
+  },
+  {
+   "text": "mère",
+   "start": 6.012,
+   "end": 6.264
+  },
+  {
+   "text": "a",
+   "start": 6.264,
+   "end": 6.475
+  },
+  {
+   "text": "appelé",
+   "start": 6.475,
+   "end": 6.811
+  },
+  {
+   "text": "14",
+   "start": 6.811,
+   "end": 7.022
+  },
+  {
+   "text": "fois.",
+   "start": 7.022,
+   "end": 7.274
+  },
+  {
+   "text": "Ton",
+   "start": 7.274,
+   "end": 7.485
+  },
+  {
+   "text": "ami,",
+   "start": 7.485,
+   "end": 7.695
+  },
+  {
+   "text": "qui",
+   "start": 7.695,
+   "end": 7.905
+  },
+  {
+   "text": "devait",
+   "start": 7.905,
+   "end": 8.242
+  },
+  {
+   "text": "être",
+   "start": 8.242,
+   "end": 8.495
+  },
+  {
+   "text": "accompagné.",
+   "start": 8.495,
+   "end": 8.999
+  },
+  {
+   "text": "Il",
+   "start": 9.348,
+   "end": 9.484
+  },
+  {
+   "text": "est",
+   "start": 9.484,
+   "end": 9.621
+  },
+  {
+   "text": "parti",
+   "start": 9.621,
+   "end": 9.812
+  },
+  {
+   "text": "à",
+   "start": 9.812,
+   "end": 9.948
+  },
+  {
+   "text": "une",
+   "start": 9.948,
+   "end": 10.084
+  },
+  {
+   "text": "heure",
+   "start": 10.084,
+   "end": 10.275
+  },
+  {
+   "text": "Moi,",
+   "start": 11.067,
+   "end": 11.288
+  },
+  {
+   "text": "avant",
+   "start": 11.288,
+   "end": 11.597
+  },
+  {
+   "text": "que",
+   "start": 11.597,
+   "end": 11.818
+  },
+  {
+   "text": "mon",
+   "start": 11.818,
+   "end": 12.039
+  },
+  {
+   "text": "téléphone",
+   "start": 12.039,
+   "end": 12.524
+  },
+  {
+   "text": "s'éteigne,",
+   "start": 12.524,
+   "end": 12.966
+  },
+  {
+   "text": "j'ai",
+   "start": 12.966,
+   "end": 13.187
+  },
+  {
+   "text": "envoyé",
+   "start": 13.187,
+   "end": 13.54
+  },
+  {
+   "text": "un",
+   "start": 13.54,
+   "end": 13.761
+  },
+  {
+   "text": "seul",
+   "start": 13.761,
+   "end": 14.026
+  },
+  {
+   "text": "message.",
+   "start": 14.026,
+   "end": 14.424
+  },
+  {
+   "text": "Huit",
+   "start": 14.833,
+   "end": 15.046
+  },
+  {
+   "text": "minutes",
+   "start": 15.046,
+   "end": 15.365
+  },
+  {
+   "text": "plus",
+   "start": 15.365,
+   "end": 15.578
+  },
+  {
+   "text": "tard,",
+   "start": 15.578,
+   "end": 15.791
+  },
+  {
+   "text": "une",
+   "start": 15.791,
+   "end": 15.968
+  },
+  {
+   "text": "voiture",
+   "start": 15.968,
+   "end": 16.287
+  },
+  {
+   "text": "GP",
+   "start": 16.287,
+   "end": 16.465
+  },
+  {
+   "text": "m'attendait",
+   "start": 16.465,
+   "end": 16.89
+  },
+  {
+   "text": "devant",
+   "start": 16.89,
+   "end": 17.174
+  },
+  {
+   "text": "la",
+   "start": 17.174,
+   "end": 17.352
+  },
+  {
+   "text": "porte.",
+   "start": 17.352,
+   "end": 17.6
+  },
+  {
+   "text": "climatiser,",
+   "start": 18.024,
+   "end": 18.663
+  },
+  {
+   "text": "Chauffer",
+   "start": 19.025,
+   "end": 19.32
+  },
+  {
+   "text": "en",
+   "start": 19.32,
+   "end": 19.467
+  },
+  {
+   "text": "costume",
+   "start": 19.467,
+   "end": 19.732
+  },
+  {
+   "text": "?",
+   "start": 19.732,
+   "end": 19.88
+  },
+  {
+   "text": "Ma",
+   "start": 20.418,
+   "end": 20.561
+  },
+  {
+   "text": "mère",
+   "start": 20.561,
+   "end": 20.733
+  },
+  {
+   "text": "a",
+   "start": 20.733,
+   "end": 20.876
+  },
+  {
+   "text": "dormi",
+   "start": 20.876,
+   "end": 21.077
+  },
+  {
+   "text": "tranquille",
+   "start": 21.077,
+   "end": 21.421
+  },
+  {
+   "text": "GP",
+   "start": 22.134,
+   "end": 22.369
+  },
+  {
+   "text": "service",
+   "start": 22.369,
+   "end": 22.791
+  },
+  {
+   "text": "Express",
+   "start": 22.791,
+   "end": 23.213
+  },
+  {
+   "text": "Urban.",
+   "start": 23.213,
+   "end": 23.541
+  },
+  {
+   "text": "enregistrez",
+   "start": 24.174,
+   "end": 24.61
+  },
+  {
+   "text": "notre",
+   "start": 24.61,
+   "end": 24.844
+  },
+  {
+   "text": "numéro",
+   "start": 24.844,
+   "end": 25.112
+  },
+  {
+   "text": "maintenant.",
+   "start": 25.112,
+   "end": 25.514
+  },
+  {
+   "text": "avant",
+   "start": 26.01,
+   "end": 26.293
+  },
+  {
+   "text": "d'en",
+   "start": 26.293,
+   "end": 26.495
+  },
+  {
+   "text": "avoir",
+   "start": 26.495,
+   "end": 26.778
+  },
+  {
+   "text": "réservé",
+   "start": 27.435,
+   "end": 27.771
+  },
+  {
+   "text": "sur",
+   "start": 27.771,
+   "end": 27.958
+  },
+  {
+   "text": "WhatsApp.",
+   "start": 27.958,
+   "end": 28.332
+  },
+  {
+   "text": "655",
+   "start": 28.706,
+   "end": 29.277
+  },
+  {
+   "text": "39",
+   "start": 29.277,
+   "end": 29.847
+  },
+  {
+   "text": "40",
+   "start": 29.847,
+   "end": 30.418
+  },
+  {
+   "text": "28",
+   "start": 30.418,
+   "end": 30.989
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 3.31,
+   "text": "Si tu lis ça, c'est que toi aussi, t'es encore coincé à la"
+  },
+  {
+   "start": 3.86,
+   "end": 5.42,
+   "text": "Minuit -8, plus de batterie."
+  },
+  {
+   "start": 5.8,
+   "end": 9.0,
+   "text": "Ta mère a appelé 14 fois. Ton ami, qui devait être accompagné."
+  },
+  {
+   "start": 9.35,
+   "end": 10.28,
+   "text": "Il est parti à une heure"
+  },
+  {
+   "start": 11.07,
+   "end": 14.42,
+   "text": "Moi, avant que mon téléphone s'éteigne, j'ai envoyé un seul message."
+  },
+  {
+   "start": 14.83,
+   "end": 17.6,
+   "text": "Huit minutes plus tard, une voiture GP m'attendait devant la porte."
+  },
+  {
+   "start": 18.02,
+   "end": 18.66,
+   "text": "climatiser,"
+  },
+  {
+   "start": 19.03,
+   "end": 19.88,
+   "text": "Chauffer en costume ?"
+  },
+  {
+   "start": 20.42,
+   "end": 21.42,
+   "text": "Ma mère a dormi tranquille"
+  },
+  {
+   "start": 22.13,
+   "end": 23.54,
+   "text": "GP service Express Urban."
+  },
+  {
+   "start": 24.17,
+   "end": 25.51,
+   "text": "enregistrez notre numéro maintenant."
+  },
+  {
+   "start": 26.01,
+   "end": 26.78,
+   "text": "avant d'en avoir"
+  },
+  {
+   "start": 27.43,
+   "end": 28.33,
+   "text": "réservé sur WhatsApp."
+  },
+  {
+   "start": 28.71,
+   "end": 30.99,
+   "text": "655 39 40 28"
+  }
+ ]
+}

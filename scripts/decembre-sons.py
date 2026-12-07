@@ -1,0 +1,99 @@
+"""Bande-son des vidéos de décembre : voix + musique de la banque (baissée sous la voix) + extraits sonores des
+plans Veo + effets de sons/banque/, d'après decembre/videos/jp-<n>/mix.json.
+Sortie : public/decembre/jp-<n>/bande.wav, 48 kHz stéréo, -14 LUFS intégrés, crête limitée à -1 dBFS.
+Mix (sons/banque/SONS.md) : voix 100 %, musique 35 % sans voix / 18 % sous la voix (rampe 0,2 s), effets 55-75 %.
+Prérequis : numpy, scipy, pyloudnorm, ffmpeg.   Usage : python3 scripts/decembre-sons.py 1
+"""
+import json, subprocess, sys
+from pathlib import Path
+import numpy as np
+import pyloudnorm as pyln
+from scipy.ndimage import maximum_filter1d, uniform_filter1d
+
+SR = 48000
+RACINE = Path(__file__).resolve().parent.parent
+
+
+def lire(fichier, debut=0.0, duree=None, filtre=None):
+    cmd = ["ffmpeg", "-loglevel", "error", "-ss", str(debut)]
+    if duree:
+        cmd += ["-t", str(duree)]
+    cmd += ["-i", str(RACINE / fichier), "-vn"]
+    if filtre:
+        cmd += ["-af", filtre]
+    cmd += ["-ac", "2", "-ar", str(SR), "-f", "f32le", "-"]
+    x = np.frombuffer(subprocess.run(cmd, capture_output=True, check=True).stdout, dtype=np.float32)
+    return x.reshape(-1, 2).T.copy()
+
+
+def poser(piste, son, t, gain=1.0, fondu=0.01):
+    i = int(t * SR)
+    if i >= piste.shape[1]:
+        return
+    son = son[:, : piste.shape[1] - i] * gain
+    n = son.shape[1]
+    f = min(int(fondu * SR), n // 2)
+    if f > 0:
+        son[:, :f] *= np.linspace(0, 1, f)
+        son[:, n - f:] *= np.linspace(1, 0, f)
+    piste[:, i:i + n] += son
+
+
+def main():
+    n = sys.argv[1]
+    cfg = json.loads((RACINE / f"decembre/videos/jp-{n}/mix.json").read_text())
+    N = int(cfg["duree"] * SR)
+    voix = np.zeros((2, N), np.float32)
+    musique = np.zeros_like(voix)
+    divers = np.zeros_like(voix)
+
+    v = lire(cfg["voix"])
+    poser(voix, v, 0.0, 1.0, 0.002)
+
+    # enveloppe de voix -> baisse de la musique (rampe 0,2 s)
+    env = uniform_filter1d(np.abs(voix).mean(0), int(0.03 * SR))
+    parle = maximum_filter1d((env > 0.01).astype(np.float32), int(0.25 * SR))
+    parle = uniform_filter1d(parle, int(0.2 * SR))
+    m = cfg["musique"]
+    gain_m = m["sansVoix"] + (m["sousVoix"] - m["sansVoix"]) * parle
+
+    for p in m["parties"]:
+        d = p["a"] - p["de"]
+        filtre = "asetrate=48000*0.92,aresample=48000,lowpass=f=650,lowpass=f=650" if p["etouffee"] else None
+        x = lire(m["fichier"], p["source"], d + 0.5, filtre)
+        poser(musique, x[:, : int(d * SR)], p["de"], p.get("gain", 1.0), 0.05)
+    musique *= gain_m
+
+    for c in cfg.get("clips", []):
+        poser(divers, lire(c["fichier"], c["source"], c["duree"]), c["a"], c["gain"], 0.03)
+
+    for e in cfg["effets"]:
+        x = lire(f"sons/banque/effets/{e['nom']}.mp3", 0, e.get("duree"))
+        if e.get("fin"):  # l'effet doit finir pile à la fin de la vidéo
+            x = x[:, : N - int(e["a"] * SR)]
+        poser(divers, x, e["a"], e["gain"], 0.02 if e.get("duree") else 0.003)
+
+    y = voix + musique + divers
+    a, b = cfg.get("silence", [0, 0])
+    y[:, int(a * SR):int(b * SR)] = 0  # silence total (écran noir)
+
+    meter = pyln.Meter(SR)
+    y *= 10 ** ((-14 - meter.integrated_loudness(y.T)) / 20)
+    # limiteur simple : crête à -1 dBFS
+    plafond = 10 ** (-1 / 20)
+    crete = maximum_filter1d(np.abs(y).max(0), int(0.005 * SR))
+    gr = np.minimum(1, plafond / np.maximum(crete, 1e-9))
+    gr = np.minimum(gr, uniform_filter1d(gr, int(0.01 * SR)))
+    y = np.clip(y * gr, -plafond, plafond)
+
+    sortie = RACINE / f"public/decembre/jp-{n}/bande.wav"
+    sortie.parent.mkdir(parents=True, exist_ok=True)
+    pcm = (y.T * 32767).astype("<i2")
+    import wave
+    with wave.open(str(sortie), "wb") as w:
+        w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
+    print(f"{sortie.relative_to(RACINE)} : {meter.integrated_loudness(y.T):.1f} LUFS, crête {20 * np.log10(np.abs(y).max()):.1f} dBFS")
+
+
+if __name__ == "__main__":
+    main()

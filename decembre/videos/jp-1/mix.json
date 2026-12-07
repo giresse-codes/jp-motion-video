@@ -1,0 +1,41 @@
+{
+  "duree": 33.0,
+  "voix": "decembre/videos/jp-1/voix.mp3",
+  "musique": {
+    "fichier": "sons/banque/musiques/minimal-tech.mp3",
+    "parties": [
+      {"de": 0.0, "a": 14.45, "source": 8.0, "etouffee": true, "gain": 1.6},
+      {"de": 14.85, "a": 33.0, "source": 30.0, "etouffee": false, "gain": 1.0}
+    ],
+    "sansVoix": 0.35,
+    "sousVoix": 0.18
+  },
+  "silence": [14.45, 14.85],
+  "clips": [
+    {"fichier": "public/jp-veo/p1-arrivee-nuit.mp4", "a": 14.85, "source": 3.0, "duree": 3.05, "gain": 1.4},
+    {"fichier": "public/jp-veo/p3-portiere.mp4", "a": 17.9, "source": 2.6, "duree": 2.4, "gain": 0.7}
+  ],
+  "effets": [
+    {"a": 0.0, "nom": "impact-grave-1", "gain": 0.45, "quoi": "image 0 : écran verrouillé, la pile de notifications tombe"},
+    {"a": 0.0, "nom": "notification", "gain": 0.45, "quoi": "rafale de notifications 1/3"},
+    {"a": 0.26, "nom": "notification", "gain": 0.35, "quoi": "rafale 2/3"},
+    {"a": 0.52, "nom": "notification", "gain": 0.3, "quoi": "rafale 3/3"},
+    {"a": 3.5, "nom": "whoosh-rapide", "gain": 0.55, "quoi": "relance : zoom sur 23:52"},
+    {"a": 4.75, "nom": "erreur", "gain": 0.3, "quoi": "grosse batterie 1 % qui clignote"},
+    {"a": 5.75, "nom": "pop", "gain": 0.5, "quoi": "carte « Maman · 14 appels manqués »"},
+    {"a": 5.85, "nom": "tick", "gain": 0.35, "duree": 1.15, "quoi": "compteur 1 → 14"},
+    {"a": 7.35, "nom": "ping", "gain": 0.5, "quoi": "message de Ryan"},
+    {"a": 9.25, "nom": "swoosh-texte", "gain": 0.4, "duree": 1.0, "quoi": "« Parti il y a 1 h. »"},
+    {"a": 10.4, "nom": "touche", "gain": 0.7, "quoi": "déverrouillage"},
+    {"a": 11.1, "nom": "clavier", "gain": 0.45, "duree": 1.8, "quoi": "on tape le message"},
+    {"a": 13.2, "nom": "frappe", "gain": 0.5, "duree": 0.4, "quoi": "envoi"},
+    {"a": 13.28, "nom": "ping", "gain": 0.55, "quoi": "message envoyé"},
+    {"a": 14.1, "nom": "glitch-doux", "gain": 0.35, "duree": 0.35, "quoi": "batterie à 0, l'écran grésille et s'éteint"},
+    {"a": 14.85, "nom": "whoosh-cinema", "gain": 0.45, "quoi": "plan P1 : le SUV arrive de nuit"},
+    {"a": 18.0, "nom": "scintillement", "gain": 0.35, "quoi": "lumière chaude de l'habitacle"},
+    {"a": 20.3, "nom": "notification", "gain": 0.3, "quoi": "écran rallumé : « Maman : Ok, dors bien »"},
+    {"a": 21.95, "nom": "impact", "gain": 0.6, "quoi": "logo JP"},
+    {"a": 27.35, "nom": "pop", "gain": 0.4, "quoi": "pastille « Réserve sur WhatsApp »"},
+    {"a": 31.4, "nom": "riser", "gain": 0.45, "duree": 1.6, "fin": true, "quoi": "riser court qui se raccorde à l'impact de l'image 0"}
+  ]
+}
