@@ -75,3 +75,9 @@ export const secousse = (t: number, t0: number, amp = 14) => {
   return `translate(${(hasard(t0 * 7) - 0.5) * 2 * amp}px, ${(hasard(t0 * 13) - 0.5) * 2 * amp}px)`;
 };
 
+
+/** Entrée « flou → net » (les phrases arrivent floues puis se posent). */
+export const flouNet = (t: number, t0: number, dx = 0, dy = 18): CSSProperties => {
+  const p = ease.out(prog(t, t0, t0 + 0.32));
+  return {opacity: t >= t0 ? clamp(p * 1.6) : 0, filter: `blur(${(1 - p) * 14}px)`, transform: `translate(${(1 - p) * dx}px, ${(1 - p) * dy}px)`};
+};

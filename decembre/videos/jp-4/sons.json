@@ -1,0 +1,24 @@
+{
+  "duree": 27.0,
+  "musique": {"fichier": "chaleureux", "depart": 0, "fondu_entree": 0.2, "fondu_sortie": 1.5},
+  "ambiances": [{"fichier": "vagues", "de": 3.0, "a": 9.0, "volume": 0.2}],
+  "effets": [
+    {"t": 0.0, "son": "impact-grave-2", "volume": 0.8},
+    {"t": 1.55, "son": "papier", "volume": 0.6},
+    {"t": 2.62, "son": "swoosh-texte", "volume": 0.45},
+    {"t": 3.4, "son": "whoosh-lent", "volume": 0.55},
+    {"t": 4.45, "son": "pop", "volume": 0.55},
+    {"t": 5.4, "son": "pop", "volume": 0.55},
+    {"t": 5.75, "son": "pop", "volume": 0.55},
+    {"t": 6.35, "son": "pop", "volume": 0.55},
+    {"t": 7.27, "son": "pop", "volume": 0.6},
+    {"t": 8.95, "son": "whoosh-rapide", "volume": 0.6},
+    {"t": 13.15, "son": "whoosh-rapide", "volume": 0.5},
+    {"t": 16.26, "son": "tick", "jusqua": 17.0, "volume": 0.45},
+    {"t": 17.02, "son": "succes", "volume": 0.6},
+    {"t": 17.75, "son": "etincelle", "volume": 0.55},
+    {"t": 17.75, "son": "carillon", "volume": 0.5},
+    {"t": 19.95, "son": "riser", "finit": true, "volume": 0.45},
+    {"t": 19.95, "son": "impact", "volume": 0.75}
+  ]
+}
