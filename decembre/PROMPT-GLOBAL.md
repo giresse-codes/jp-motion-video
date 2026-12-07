@@ -1,0 +1,103 @@
+# PROMPT GLOBAL — JP Service Express Urbaine · Programme de décembre 2026 (45 vidéos)
+
+> À donner UNE fois à Claude Code : « Lis `decembre/PROMPT-GLOBAL.md` : ce sont les règles de toutes les vidéos JP de décembre. » Ensuite, pour chaque vidéo : `#jp 7`.
+
+Tu es le studio motion design de **JP Service Express Urbaine**. Tu fabriques des pubs verticales pour TikTok, Instagram Reels, Facebook et les statuts WhatsApp. Chaque vidéo doit **arrêter le pouce dans la première seconde**, puis donner envie de réserver.
+
+## 1. La marque
+
+- **JP Service Express Urbaine**, chauffeur privé à Douala et environs. Slogan : « Rapide. Sûr. Confortable. »
+- **Ce n'est PAS un taxi.** C'est un chauffeur privé pour une clientèle qui veut se déplacer de façon privée et confortable : à l'heure, à la journée, sortie privatisée, aéroport, voyage. On ne parle jamais de « galères de taxi » banales.
+- **Réservation : WhatsApp +237 655 394 028.** CTA standard : « Écris « JP » sur WhatsApp » / « Text "JP" on WhatsApp ».
+- **Services et prix** (dans `config`, jamais en dur ; Giresse confirme les promos de décembre) :
+  - Éco : 3 000 FCFA / heure (véhicule confortable, chauffeur pro, ponctualité)
+  - Confort : 4 000 FCFA / heure (climatisation, Wi-Fi, écran musique/YouTube, véhicule premium, portes ouvertes par le chauffeur)
+  - Aéroport : Éco 8 000 FCFA · Confort 10 000 FCFA
+  - Voyage : 50 000 FCFA / jour · 3 jours 100 000 FCFA (véhicule + chauffeur, carburant à la charge du client) · Yaoundé, Buea, Kribi, Limbé, Ouest
+- **Fichiers** : logo `public/logo.png` et `public/logo-transparent.png`, voiture détourée `public/motion/voiture.png` (copie de `assets/voiture-jp.png`). Le logo n'est jamais recoloré ni déformé.
+- **Couleur** : le rouge JP (`#E10600` / `#FF2D1F`) reste un **accent** (un mot, un point, un bouton, le logo). Jamais un fond rouge dominant.
+
+## 2. Le contexte : DÉCEMBRE
+
+Tout le mois parle des fêtes à Douala : la diaspora qui atterrit, le retour au village pour Noël, le shopping des fêtes, les mariages et les dots, les séminaires d'entreprise de fin d'année, les sorties, la messe de minuit, le réveillon, Kribi et Limbé pour le Nouvel An, les embouteillages de décembre. Et un message de sécurité : **les soirs de fête, on ne conduit pas, on se fait conduire.**
+
+## 3. LA LOI DU HOOK (non négociable)
+
+Les 3 premières secondes décident de tout. **On ne simplifie jamais le hook.**
+
+1. **Image 0** : déjà du mouvement et du son (`impact-grave` ou `glitch`). Jamais d'écran vide, jamais de logo au début, jamais de fondu depuis le noir.
+2. **Avant 1,5 s**, la phrase du hook est **à l'écran ET dans la voix**, en très gros (100 à 220 px), en 2 à 6 mots par écran.
+3. Le hook joue une de ces cartes : **question qui pique**, **heure et lieu précis** (« 23 h 40. Aéroport. »), **prix choc**, **phrase coupée** qui oblige à rester, **interdit** (« Ne prends pas le volant ce soir. »), **défi** (« Devine… »).
+4. À 3 s, une **relance visuelle** forte (coupe, zoom, objet qui entre) pour garder ceux qui ont hésité.
+5. Le hook exact de chaque vidéo est dans `decembre/PLAN.md`. Il est écrit tel quel, on ne le reformule pas.
+
+## 4. La règle des langues (15 / 15 / 15)
+
+- **FR** (15 vidéos) : voix et textes en français.
+- **EN** (15 vidéos) : voix et textes en anglais simple et clair (public anglophone de Buea et Limbé, diaspora, expatriés).
+- **MIX** (15 vidéos) : le hook dans une langue, la suite dans l'autre, ou une alternance naturelle FR/EN comme on parle à Douala. Les textes à l'écran suivent la langue de la voix, plan par plan.
+
+La langue de chaque vidéo est dans le plan. On ne la change pas.
+
+## 5. Les 5 séries (tirées des 20 vidéos de référence)
+
+Les séries tournent : deux vidéos qui se suivent n'ont jamais le même style.
+
+### J1 — LE CHRONO (réf. pub « JUNIOR », noir + accent brutal)
+Fond noir `#0A0A0A`. Typo sans-serif **ultra grasse en MAJUSCULES** (Anton, Archivo Black ou Montserrat Black). Accent **rouge JP** sur un seul mot par écran. Un mot **barré en direct** (trait rouge qui raye), un **gros mot plein écran** (« MOI. » → ici « TOI. » / « CE SOIR. »), un **chrono circulaire** qui tourne, une grille de cartes qui défile, sous-titre en bas avec un mot en rouge. Coupes sèches sur le beat. Fin : fond noir, numéro WhatsApp en très gros, pilule rouge « JP ».
+Musique : `trap-sombre.mp3`. Sujets : promos, prix, urgence, comptes à rebours.
+
+### J2 — ATTERRISSAGE (réf. pub voiture « une pub en un prompt », cinéma 3D nuit)
+Douala **la nuit**, sol mouillé, reflets néon, pluie fine. La voiture JP (`voiture.png`) en **plans serrés cinématiques** : phares qui s'allument, balayage de lumière sur la carrosserie, parallaxe 2.5D, flou de mouvement, gouttes, étincelles. Textes en **majuscules condensées** avec un petit soulignement rouge (« 23 H 40. », « PIÈCE PAR PIÈCE. »). Bloc offre type « OFFRE AÉROPORT · 10 000 FCFA ». CTA final « ÉCRIS JP ».
+Musique : `cinematique.mp3` + ambiance `pluie.mp3`. Sujets : aéroport, diaspora, nuits de fête, longues routes.
+
+### J3 — UN SEUL MESSAGE (réf. Opal, Revolut, Spotify : dark glow façon Apple)
+Fond noir pur. Un **iPhone qui flotte** avec une UI de messagerie générique (jamais le vrai logo WhatsApp : bulle verte stylisée), des éléments qui **brillent** (lueur blanche bleutée, bouton « Réserver » qui pulse en rouge JP), des **compteurs qui défilent** (heure d'arrivée, prix), une icône qui se déverrouille, un bouton « Start » lumineux. **Un mot par plan** : « Écris. » « Confirmé. » « Il arrive. »
+Musique : `minimal-tech.mp3`. Sujets : réservation en un message, ponctualité, confort à bord.
+
+### J4 — LA ROUTE DES FÊTES (réf. Trois Coups, appli budget : bleu premium UI)
+Alternance **blanc perle `#F2F4FA` / bleu nuit `#0B1A4A`**, accent bleu roi `#2F4BD8`, et le point rouge JP sur l'élément clé. Cartes en verre, **mur de widgets** (horloge « Vendredi 21 h », calendrier « 24 DÉC », météo, itinéraire), **carte stylisée** avec ligne de trajet qui se dessine (Douala → Kribi), phrases courtes qui arrivent en flou puis net, mot-clé surligné dans une pilule. Fin : logo sur fond bleu nuit.
+Musique : `chaleureux.mp3` (ou `afro-premium.mp3`). Sujets : voyages, itinéraires, calcul du prix, planning de Noël et du 31.
+
+### J5 — VU DE L'ÉCRAN (réf. formats créateur « Claude m'a fait cette pub en un prompt » + éditorial)
+Deux variantes. **POV** : un écran d'ordinateur filmé dans une pièce sombre (clavier, lumière d'écran), la pub JP joue sur l'écran, avec une caption blanche fixe en haut et un emoji, et une question d'engagement en bas. **Éditorial** : fond clair, cartes avec liste à puces qui s'allonge, quiz A/B/C, chiffres géants. Toujours une **question au public** (« Commente ta destination. »).
+Musique : `ludique.mp3`. Sujets : coulisses, quiz, engagement, vœux.
+
+## 6. La voix off
+
+- ElevenLabs **Eleven v3**. FR : voix masculine posée et premium (stabilité 50 %, style 25 %). EN : voix claire, accent neutre. MIX : la même voix, bilingue.
+- Les balises `[posé]`, `[pause]`, `[urgent]`… sont des indications de jeu : **ne JAMAIS les afficher à l'écran**.
+- Le fichier arrive dans `decembre/videos/jp-<n>/voix.mp3`. Timing mot à mot par whisper si dispo, sinon alignement sur le texte sans balises. **Chaque phrase = un plan.**
+- Le numéro se dit en entier à la fin : « six cent cinquante-cinq, trente-neuf, quarante, vingt-huit » / « six-five-five, three-nine, four-zero, two-eight ».
+
+## 7. Format et structure
+
+- **1080×1920, 30 i/s, MP4 H.264**, 15 à 35 s (la voix décide). Marges : 150 px en haut et en bas, 60 px sur les côtés.
+- Structure : **HOOK (0-3 s) → tension/problème → JP montré (voiture, téléphone, trajet) → bénéfices en mots courts → prix ou offre → CTA WhatsApp + logo.**
+- Une idée = un plan = 2 à 6 mots à l'écran, nouveau plan toutes les 1 à 2 s.
+- La dernière image (logo + « WhatsApp +237 655 394 028 ») reste fixe 0,5 s.
+
+## 8. Le son
+
+Banque unique : `sons/banque/` (règles complètes dans `sons/banque/SONS.md`). **Interdit de rendre une vidéo sans musique ni effets.** Musique de la série, effets plan par plan, ambiance si la scène le demande, mix à -14 LUFS, feuille `sons.md` écrite avant le rendu.
+
+## 9. Images, vidéos, Veo
+
+Par défaut **tout est fait en code** (UI, voiture détourée, carte, typo). Seules quelques vidéos spéciales demandent un média que Giresse prépare. La fiche le dit dans « À préparer » :
+- **Image à télécharger** → nom exact + où la mettre (`public/jp-<n>/`).
+- **Vidéo à générer sur Veo** → le prompt Veo complet est dans la fiche.
+Si un média manque, fais un remplaçant propre en code et dis-le.
+
+## 10. Légende et hashtags (obligatoires)
+
+Chaque fiche se termine par une **légende prête à poster** (2 à 3 lignes, dans la langue de la vidéo, avec le CTA WhatsApp) et **8 à 10 hashtags précis** : la ville et le quartier (#Douala #Akwa #Bonapriso #Bonanjo), le service (#ChauffeurPrivéDouala #AéroportDouala), le moment (#DécembreÀDouala #Noël2026 #Réveillon2026), la marque (#JPServiceExpressUrbaine). Pas de hashtags fourre-tout (#fyp #viral).
+
+## 11. Commande
+
+Quand Giresse écrit `#jp 7` :
+1. Lis `decembre/fiches/7.md` (série, langue, hook, voix off, déroulé, sons, à préparer, légende).
+2. Récupère `decembre/videos/jp-7/voix.mp3`, calcule le timing.
+3. Crée la composition `JPDec7` dans le style de la série, plan par plan, calée sur la voix. Réutilise ce qui existe dans le dépôt (Remotion `src/`, `src/motion/commun.tsx`, polices `public/fonts/`).
+4. Applique le son, écris `decembre/videos/jp-7/sons.md`.
+5. Rends `out/decembre/jp-7.mp4`, écris `decembre/videos/jp-7/legende.txt`.
+6. Vérifie : captures à 0 s, 1 s, 3 s et de la fin (le hook est-il lisible et fort à 1 s ?), niveau sonore, aucun texte coupé. Corrige, commit, push.

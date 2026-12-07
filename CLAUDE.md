@@ -1,5 +1,12 @@
 # JP Service Express Urbaine – publicité motion design
 
+## PROGRAMME DE DÉCEMBRE 2026 (prioritaire)
+
+Pour toutes les vidéos de décembre, les règles sont dans **`decembre/PROMPT-GLOBAL.md`** (hook, 5 séries, langues 15/15/15, voix, son, légende) et le plan dans `decembre/PLAN.md`.
+Commande : `#jp <n>` → lis `decembre/fiches/<n>.md`, voix dans `decembre/videos/jp-<n>/voix.mp3`, rendu `out/decembre/jp-<n>.mp4`.
+Sons : banque unique `sons/banque/` (règles dans `sons/banque/SONS.md`). Ne plus synthétiser d'effets pour ces vidéos.
+
+
 Pub vidéo verticale (1080×1920, 30 i/s, environ 59 s, en français) pour JP Service
 Express Urbaine, service de transport avec chauffeur à Douala.
 Slogan : « Rapide. Sûr. Confortable. ». Faite avec Remotion 4 (React + TypeScript).
