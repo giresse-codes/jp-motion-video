@@ -1,0 +1,30 @@
+{
+  "duree": 29.0,
+  "voix": {"fichier": "voix.mp3", "debut": 0},
+  "musique": {"fichier": "musiques/cinematique.mp3", "depuis": 30, "volume": 0.35, "sousVoix": 0.18, "fonduEntree": 0, "fonduSortie": 0.8},
+  "ambiances": [
+    {"fichier": "ambiances/pluie.mp3", "volume": 0.22, "de": 0, "a": 18.4, "fondu": 0.6}
+  ],
+  "effets": [
+    {"t": 0.0,   "nom": "impact-grave-2", "volume": 0.75, "duree": 2.0, "fondu": 0.6},
+    {"t": 1.42,  "nom": "swoosh-texte",   "volume": 0.6,  "duree": 0.6},
+    {"t": 3.3,   "nom": "ping",           "volume": 0.55},
+    {"t": 3.6,   "nom": "swoosh-texte",   "volume": 0.6,  "duree": 0.6},
+    {"t": 4.72,  "nom": "whoosh-lent",    "volume": 0.6,  "duree": 1.6, "fondu": 0.4},
+    {"t": 8.6,   "nom": "whoosh-cinema",  "volume": 0.5,  "depuis": 1.2, "duree": 2.6, "fondu": 0.8},
+    {"t": 9.55,  "nom": "scintillement",  "volume": 0.45},
+    {"t": 12.05, "nom": "papier",         "volume": 0.7,  "duree": 0.8},
+    {"t": 14.12, "nom": "whoosh-rapide",  "volume": 0.6,  "duree": 0.6},
+    {"t": 15.5,  "nom": "whoosh-rapide",  "volume": 0.55, "duree": 0.5},
+    {"t": 16.6,  "nom": "impact",         "volume": 0.5,  "duree": 0.4, "fondu": 0.15},
+    {"t": 17.42, "nom": "riser-long",     "volume": 0.55, "depuis": 2.6, "duree": 1.0, "fondu": 0.05},
+    {"t": 18.32, "nom": "impact",         "volume": 0.6,  "duree": 2.0, "fondu": 0.8},
+    {"t": 19.45, "nom": "tick",           "volume": 0.55, "duree": 0.6, "fondu": 0.02},
+    {"t": 20.6,  "nom": "tick",           "volume": 0.55, "duree": 0.5, "fondu": 0.02},
+    {"t": 22.0,  "nom": "whoosh-rapide",  "volume": 0.6,  "duree": 0.6},
+    {"t": 22.3,  "nom": "notification",   "volume": 0.6},
+    {"t": 24.15, "nom": "pop",            "volume": 0.55},
+    {"t": 28.05, "nom": "impact",         "volume": 0.65, "duree": 0.95, "fondu": 0.4},
+    {"t": 28.05, "nom": "etincelle",      "volume": 0.4}
+  ]
+}
