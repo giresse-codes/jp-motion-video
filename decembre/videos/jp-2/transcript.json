@@ -1,0 +1,486 @@
+{
+ "words": [
+  {
+   "text": "This",
+   "start": 0.0,
+   "end": 0.267
+  },
+  {
+   "text": "is",
+   "start": 0.267,
+   "end": 0.489
+  },
+  {
+   "text": "what",
+   "start": 0.489,
+   "end": 0.756
+  },
+  {
+   "text": "two",
+   "start": 0.756,
+   "end": 0.978
+  },
+  {
+   "text": "hours",
+   "start": 0.978,
+   "end": 1.289
+  },
+  {
+   "text": "at",
+   "start": 1.289,
+   "end": 1.511
+  },
+  {
+   "text": "arrivals",
+   "start": 1.511,
+   "end": 1.955
+  },
+  {
+   "text": "looks",
+   "start": 1.955,
+   "end": 2.267
+  },
+  {
+   "text": "like.",
+   "start": 2.267,
+   "end": 2.533
+  },
+  {
+   "text": "12",
+   "start": 3.0,
+   "end": 3.209
+  },
+  {
+   "text": "hours",
+   "start": 3.209,
+   "end": 3.501
+  },
+  {
+   "text": "of",
+   "start": 3.501,
+   "end": 3.709
+  },
+  {
+   "text": "flight.",
+   "start": 3.709,
+   "end": 4.043
+  },
+  {
+   "text": "three",
+   "start": 4.485,
+   "end": 4.869
+  },
+  {
+   "text": "suitcases,",
+   "start": 4.869,
+   "end": 5.472
+  },
+  {
+   "text": "a",
+   "start": 5.834,
+   "end": 6.068
+  },
+  {
+   "text": "phone",
+   "start": 6.068,
+   "end": 6.395
+  },
+  {
+   "text": "at",
+   "start": 6.395,
+   "end": 6.629
+  },
+  {
+   "text": "4",
+   "start": 6.629,
+   "end": 6.862
+  },
+  {
+   "text": "percent,",
+   "start": 6.862,
+   "end": 7.283
+  },
+  {
+   "text": "and",
+   "start": 7.713,
+   "end": 7.895
+  },
+  {
+   "text": "a",
+   "start": 7.895,
+   "end": 8.078
+  },
+  {
+   "text": "driver",
+   "start": 8.078,
+   "end": 8.369
+  },
+  {
+   "text": "who",
+   "start": 8.369,
+   "end": 8.552
+  },
+  {
+   "text": "said,",
+   "start": 8.552,
+   "end": 8.77
+  },
+  {
+   "text": "I'm",
+   "start": 9.07,
+   "end": 9.267
+  },
+  {
+   "text": "on",
+   "start": 9.267,
+   "end": 9.465
+  },
+  {
+   "text": "my",
+   "start": 9.465,
+   "end": 9.662
+  },
+  {
+   "text": "at",
+   "start": 10.204,
+   "end": 10.494
+  },
+  {
+   "text": "9",
+   "start": 10.494,
+   "end": 10.785
+  },
+  {
+   "text": "p.m.",
+   "start": 10.785,
+   "end": 11.076
+  },
+  {
+   "text": "Now.",
+   "start": 11.953,
+   "end": 12.248
+  },
+  {
+   "text": "the",
+   "start": 12.786,
+   "end": 13.006
+  },
+  {
+   "text": "same",
+   "start": 13.006,
+   "end": 13.271
+  },
+  {
+   "text": "night.",
+   "start": 13.271,
+   "end": 13.579
+  },
+  {
+   "text": "same",
+   "start": 13.938,
+   "end": 14.335
+  },
+  {
+   "text": "flight.",
+   "start": 14.335,
+   "end": 14.864
+  },
+  {
+   "text": "except",
+   "start": 15.13,
+   "end": 15.53
+  },
+  {
+   "text": "a",
+   "start": 15.53,
+   "end": 15.78
+  },
+  {
+   "text": "JP",
+   "start": 15.78,
+   "end": 16.03
+  },
+  {
+   "text": "driver",
+   "start": 16.03,
+   "end": 16.43
+  },
+  {
+   "text": "was",
+   "start": 16.43,
+   "end": 16.68
+  },
+  {
+   "text": "already",
+   "start": 16.68,
+   "end": 17.13
+  },
+  {
+   "text": "there",
+   "start": 17.13,
+   "end": 17.48
+  },
+  {
+   "text": "before",
+   "start": 17.48,
+   "end": 17.88
+  },
+  {
+   "text": "the",
+   "start": 17.88,
+   "end": 18.129
+  },
+  {
+   "text": "plane",
+   "start": 18.129,
+   "end": 18.479
+  },
+  {
+   "text": "landed.",
+   "start": 18.479,
+   "end": 18.879
+  },
+  {
+   "text": "Name",
+   "start": 18.879,
+   "end": 19.179
+  },
+  {
+   "text": "on",
+   "start": 19.179,
+   "end": 19.429
+  },
+  {
+   "text": "a",
+   "start": 19.429,
+   "end": 19.679
+  },
+  {
+   "text": "sign.",
+   "start": 19.679,
+   "end": 19.979
+  },
+  {
+   "text": "Car",
+   "start": 20.241,
+   "end": 20.494
+  },
+  {
+   "text": "cool",
+   "start": 20.494,
+   "end": 20.797
+  },
+  {
+   "text": "down.",
+   "start": 20.797,
+   "end": 21.101
+  },
+  {
+   "text": "bags",
+   "start": 21.405,
+   "end": 21.659
+  },
+  {
+   "text": "in",
+   "start": 21.659,
+   "end": 21.87
+  },
+  {
+   "text": "the",
+   "start": 21.87,
+   "end": 22.081
+  },
+  {
+   "text": "trunk",
+   "start": 22.081,
+   "end": 22.376
+  },
+  {
+   "text": "in",
+   "start": 22.376,
+   "end": 22.588
+  },
+  {
+   "text": "two",
+   "start": 22.588,
+   "end": 22.799
+  },
+  {
+   "text": "minutes.",
+   "start": 22.799,
+   "end": 23.179
+  },
+  {
+   "text": "JP",
+   "start": 23.992,
+   "end": 24.271
+  },
+  {
+   "text": "Service",
+   "start": 24.271,
+   "end": 24.773
+  },
+  {
+   "text": "Express,",
+   "start": 24.773,
+   "end": 25.275
+  },
+  {
+   "text": "Urbain.",
+   "start": 25.275,
+   "end": 25.721
+  },
+  {
+   "text": "airport",
+   "start": 26.223,
+   "end": 26.752
+  },
+  {
+   "text": "pickup",
+   "start": 26.752,
+   "end": 27.223
+  },
+  {
+   "text": "from",
+   "start": 27.223,
+   "end": 27.576
+  },
+  {
+   "text": "8,000",
+   "start": 27.576,
+   "end": 27.928
+  },
+  {
+   "text": "Franks.",
+   "start": 27.928,
+   "end": 28.399
+  },
+  {
+   "text": "Book",
+   "start": 28.753,
+   "end": 28.978
+  },
+  {
+   "text": "on",
+   "start": 28.978,
+   "end": 29.165
+  },
+  {
+   "text": "WhatsApp.",
+   "start": 29.165,
+   "end": 29.54
+  },
+  {
+   "text": "655",
+   "start": 29.806,
+   "end": 30.565
+  },
+  {
+   "text": "39",
+   "start": 30.868,
+   "end": 31.394
+  },
+  {
+   "text": "4028.",
+   "start": 31.656,
+   "end": 33.21
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 2.53,
+   "text": "This is what two hours at arrivals looks like."
+  },
+  {
+   "start": 3.0,
+   "end": 4.04,
+   "text": "12 hours of flight."
+  },
+  {
+   "start": 4.49,
+   "end": 5.47,
+   "text": "three suitcases,"
+  },
+  {
+   "start": 5.83,
+   "end": 7.28,
+   "text": "a phone at 4 percent,"
+  },
+  {
+   "start": 7.71,
+   "end": 8.77,
+   "text": "and a driver who said,"
+  },
+  {
+   "start": 9.07,
+   "end": 9.66,
+   "text": "I'm on my"
+  },
+  {
+   "start": 10.2,
+   "end": 11.08,
+   "text": "at 9 p.m."
+  },
+  {
+   "start": 11.95,
+   "end": 12.25,
+   "text": "Now."
+  },
+  {
+   "start": 12.79,
+   "end": 13.58,
+   "text": "the same night."
+  },
+  {
+   "start": 13.94,
+   "end": 14.86,
+   "text": "same flight."
+  },
+  {
+   "start": 15.13,
+   "end": 19.98,
+   "text": "except a JP driver was already there before the plane landed. Name on a sign."
+  },
+  {
+   "start": 20.24,
+   "end": 21.1,
+   "text": "Car cool down."
+  },
+  {
+   "start": 21.41,
+   "end": 23.18,
+   "text": "bags in the trunk in two minutes."
+  },
+  {
+   "start": 23.99,
+   "end": 25.72,
+   "text": "JP Service Express, Urbain."
+  },
+  {
+   "start": 26.22,
+   "end": 28.4,
+   "text": "airport pickup from 8,000 Franks."
+  },
+  {
+   "start": 28.75,
+   "end": 29.54,
+   "text": "Book on WhatsApp."
+  },
+  {
+   "start": 29.81,
+   "end": 30.57,
+   "text": "655"
+  },
+  {
+   "start": 30.87,
+   "end": 31.39,
+   "text": "39"
+  },
+  {
+   "start": 31.66,
+   "end": 33.21,
+   "text": "4028."
+  }
+ ]
+}

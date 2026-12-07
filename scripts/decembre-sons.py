@@ -1,6 +1,7 @@
 """Bande-son des vidéos de décembre : voix + musique de la banque (baissée sous la voix) + extraits sonores des
 plans Veo + effets de sons/banque/, d'après decembre/videos/jp-<n>/mix.json.
 Sortie : public/decembre/jp-<n>/bande.wav, 48 kHz stéréo, -14 LUFS intégrés, crête limitée à -1 dBFS.
+Clés de mix.json : voix, musique.parties (filtre ffmpeg facultatif), silence, clips, ambiances, effets (filtre facultatif).
 Mix (sons/banque/SONS.md) : voix 100 %, musique 35 % sans voix / 18 % sous la voix (rampe 0,2 s), effets 55-75 %.
 Prérequis : numpy, scipy, pyloudnorm, ffmpeg.   Usage : python3 scripts/decembre-sons.py 1
 """
@@ -59,7 +60,7 @@ def main():
 
     for p in m["parties"]:
         d = p["a"] - p["de"]
-        filtre = "asetrate=48000*0.92,aresample=48000,lowpass=f=650,lowpass=f=650" if p["etouffee"] else None
+        filtre = p.get("filtre") or ("asetrate=48000*0.92,aresample=48000,lowpass=f=650,lowpass=f=650" if p.get("etouffee") else None)
         x = lire(m["fichier"], p["source"], d + 0.5, filtre)
         poser(musique, x[:, : int(d * SR)], p["de"], p.get("gain", 1.0), 0.05)
     musique *= gain_m
@@ -67,15 +68,22 @@ def main():
     for c in cfg.get("clips", []):
         poser(divers, lire(c["fichier"], c["source"], c["duree"]), c["a"], c["gain"], 0.03)
 
+    for amb in cfg.get("ambiances", []):  # fond à 20-25 %, de « de » à « a »
+        x = lire(amb["fichier"], amb.get("source", 0), amb["a"] - amb["de"], amb.get("filtre"))
+        poser(divers, x, amb["de"], amb["gain"], 0.3)
+
     for e in cfg["effets"]:
-        x = lire(f"sons/banque/effets/{e['nom']}.mp3", 0, e.get("duree"))
+        x = lire(f"sons/banque/effets/{e['nom']}.mp3", 0, e.get("duree"), e.get("filtre"))
         if e.get("fin"):  # l'effet doit finir pile à la fin de la vidéo
             x = x[:, : N - int(e["a"] * SR)]
         poser(divers, x, e["a"], e["gain"], 0.02 if e.get("duree") else 0.003)
 
     y = voix + musique + divers
-    a, b = cfg.get("silence", [0, 0])
-    y[:, int(a * SR):int(b * SR)] = 0  # silence total (écran noir)
+    silences = cfg.get("silence", [])
+    if silences and not isinstance(silences[0], list):
+        silences = [silences]
+    for a, b in silences:  # silence total (écran noir) : la voix reste
+        y[:, int(a * SR):int(b * SR)] = voix[:, int(a * SR):int(b * SR)]
 
     meter = pyln.Meter(SR)
     y *= 10 ** ((-14 - meter.integrated_loudness(y.T)) / 20)

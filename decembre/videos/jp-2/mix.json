@@ -1,0 +1,40 @@
+{
+  "duree": 34.0,
+  "voix": "decembre/videos/jp-2/voix.mp3",
+  "musique": {
+    "fichier": "sons/banque/musiques/cinematique.mp3",
+    "parties": [
+      {"de": 0.0, "a": 11.1, "source": 22.0, "filtre": "lowpass=f=320,lowpass=f=320", "gain": 2.2},
+      {"de": 15.13, "a": 34.0, "source": 44.8, "gain": 1.0}
+    ],
+    "sansVoix": 0.35,
+    "sousVoix": 0.18
+  },
+  "silence": [[11.1, 15.13]],
+  "ambiances": [
+    {"fichier": "sons/banque/ambiances/foule.mp3", "de": 0.0, "a": 11.1, "gain": 0.22, "filtre": "lowpass=f=1800,aecho=0.8:0.6:120:0.3"},
+    {"fichier": "sons/banque/ambiances/pluie.mp3", "de": 15.13, "a": 23.95, "gain": 0.2}
+  ],
+  "clips": [
+    {"fichier": "public/jp-veo/p8-aeroport.mp4", "a": 15.13, "source": 3.0, "duree": 5.0, "gain": 1.0}
+  ],
+  "effets": [
+    {"a": 0.0, "nom": "impact-grave-1", "gain": 0.5, "quoi": "image 0 : horloge du hall en time-lapse"},
+    {"a": 0.0, "nom": "tick", "gain": 0.4, "duree": 2.9, "filtre": "atempo=2.0", "quoi": "tic-tac rapide du time-lapse, compteur 00:00 → 02:07"},
+    {"a": 2.95, "nom": "papier", "gain": 0.6, "quoi": "affiche 1 « 12 H OF FLIGHT »"},
+    {"a": 4.45, "nom": "papier", "gain": 0.55, "quoi": "affiche 2 « 3 SUITCASES »"},
+    {"a": 5.8, "nom": "papier", "gain": 0.55, "quoi": "affiche 3 « 4 % »"},
+    {"a": 7.65, "nom": "whoosh-rapide", "gain": 0.4, "quoi": "capture de message qui glisse"},
+    {"a": 9.0, "nom": "notification", "gain": 0.45, "filtre": "lowpass=f=900", "quoi": "« I'm on my way » reçu, étouffé"},
+    {"a": 10.15, "nom": "erreur", "gain": 0.3, "quoi": "zoom sur 21:02 « AT 9 PM. »"},
+    {"a": 15.1, "nom": "whoosh-cinema", "gain": 0.5, "quoi": "bascule en couleur, plan P8"},
+    {"a": 15.13, "nom": "bass-drop", "gain": 0.35, "quoi": "bass-drop léger avec l'ambre"},
+    {"a": 20.2, "nom": "pop", "gain": 0.45, "quoi": "carte « CAR COOLED DOWN »"},
+    {"a": 20.3, "nom": "tick", "gain": 0.3, "duree": 0.9, "quoi": "34 °C → 18 °C"},
+    {"a": 21.4, "nom": "tick", "gain": 0.35, "duree": 1.55, "quoi": "compteur « 2 MIN » qui défile"},
+    {"a": 23.0, "nom": "succes", "gain": 0.5, "quoi": "coche, bagages dans le coffre"},
+    {"a": 23.92, "nom": "impact", "gain": 0.6, "quoi": "logo JP, bloc offre"},
+    {"a": 26.75, "nom": "tick", "gain": 0.3, "duree": 0.9, "quoi": "prix qui compte jusqu'à 8 000 FCFA"},
+    {"a": 28.72, "nom": "pop", "gain": 0.4, "quoi": "pastille « Book on WhatsApp »"}
+  ]
+}

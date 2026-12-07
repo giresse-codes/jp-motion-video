@@ -11,6 +11,7 @@ import json, re, subprocess, sys, tarfile, urllib.request, wave
 from pathlib import Path
 import numpy as np
 
+LANGUE = __import__("os").environ.get("LANGUE", "fr")
 MODELE = Path.home() / ".cache" / "jp-papier" / "sherpa-onnx-whisper-small"
 URL = "https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/sherpa-onnx-whisper-small.tar.bz2"
 
@@ -41,7 +42,7 @@ def main():
     if duree - t > 0.15: segments.append((t, duree))
     d = modele()
     rec = sherpa_onnx.OfflineRecognizer.from_whisper(encoder=str(d / "small-encoder.int8.onnx"), decoder=str(d / "small-decoder.int8.onnx"),
-                                                     tokens=str(d / "small-tokens.txt"), language="fr", task="transcribe", num_threads=4)
+                                                     tokens=str(d / "small-tokens.txt"), language=LANGUE, task="transcribe", num_threads=4)
     phrases, mots = [], []
     for a, b in segments:
         s = rec.create_stream(); s.accept_waveform(16000, x[max(0, int((a - 0.1) * 16000)):int((b + 0.1) * 16000)])
