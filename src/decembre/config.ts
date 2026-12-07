@@ -173,3 +173,56 @@ export const JP2 = {
     numero: [29.8, 30.87, 31.66, 32.3],
   },
 } as const;
+
+// ── JP #3 « Ce son-là » (MIX, ASMR, quiet luxury) ──
+// La voix est décalée de 0,5 s (voixDecalage dans mix.json) : la portière s'entend seule d'abord.
+export const JP3 = {
+  dureeS: 30,
+  bande: 'decembre/jp-3/bande.wav',
+  couleurs: {
+    creme: '#F4EDE2',
+    cremeFonce: '#E6DBCB',
+    taupe: '#8C7B6B',
+    or: '#C9A86A',
+    encre: '#2B241E',
+  },
+  // P3 inversé (la portière se referme) : fabriqué par ffmpeg -vf reverse, voir decembre/videos/jp-3/sons.md
+  planPorte: {src: 'decembre/jp-3/p3-fermeture.mp4', debutSource: 0.6, vitesse: 1, centreX: [0.42, 0.62]},
+  planInterieur: {src: 'jp-veo/p4-interieur.mp4', debutSource: 4.5, vitesse: 0.8, centreX: [0.5, 0.56]},
+  textes: {
+    hook: 'Ce son-là.',
+    hookEn: 'That sound.',
+    porte: ['La porte', 'd’une voiture JP.'],
+    ville: ['La ville', 'disparaît.'],
+    clim: ['The A/C,', 'already on.'],
+    cuir: ['Le cuir,', 'encore frais.'],
+    playlist: ['Your playlist', 'on the screen.'],
+    charge: ['Ton téléphone', 'qui charge.'],
+    klaxon: ['Personne', 'ne klaxonne ici.'],
+    presse: ['Nobody’s', 'in a hurry.'],
+    morceau: {titre: 'Late Night Drive', artiste: 'Your playlist', duree: '3:42'},
+    offre: 'JP Confort',
+    prix: '4 000 FCFA',
+    parHeure: '/ h',
+    ecrivez: 'Écrivez-nous sur WhatsApp',
+  },
+  t: {
+    hookEn: 1.6,
+    porte: 2.3,
+    porteTexte: 3.05,
+    fermee: 5.35,
+    interieur: 5.7,
+    ville: 6.5,
+    clim: 9.0,
+    climTexte: 9.03,
+    cuir: 11.3,
+    playlist: 13.4,
+    charge: 15.3,
+    onde: 17.2,
+    presse: 19.05,
+    offre: 21.0,
+    prix: 22.3,
+    fin: 23.7,
+    numero: [25.37, 26.59, 27.59, 28.37],
+  },
+} as const;

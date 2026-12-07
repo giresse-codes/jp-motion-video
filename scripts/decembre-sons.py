@@ -1,7 +1,7 @@
 """Bande-son des vidéos de décembre : voix + musique de la banque (baissée sous la voix) + extraits sonores des
 plans Veo + effets de sons/banque/, d'après decembre/videos/jp-<n>/mix.json.
 Sortie : public/decembre/jp-<n>/bande.wav, 48 kHz stéréo, -14 LUFS intégrés, crête limitée à -1 dBFS.
-Clés de mix.json : voix, musique.parties (filtre ffmpeg facultatif), silence, clips, ambiances, effets (filtre facultatif).
+Clés de mix.json : voix, voixDecalage, musique.parties (filtre ffmpeg facultatif), silence, clips, ambiances (gainFin facultatif), effets (filtre facultatif).
 Mix (sons/banque/SONS.md) : voix 100 %, musique 35 % sans voix / 18 % sous la voix (rampe 0,2 s), effets 55-75 %.
 Prérequis : numpy, scipy, pyloudnorm, ffmpeg.   Usage : python3 scripts/decembre-sons.py 1
 """
@@ -49,7 +49,7 @@ def main():
     divers = np.zeros_like(voix)
 
     v = lire(cfg["voix"])
-    poser(voix, v, 0.0, 1.0, 0.002)
+    poser(voix, v, cfg.get("voixDecalage", 0.0), 1.0, 0.002)  # voixDecalage : la voix commence plus tard (son seul au début)
 
     # enveloppe de voix -> baisse de la musique (rampe 0,2 s)
     env = uniform_filter1d(np.abs(voix).mean(0), int(0.03 * SR))
@@ -70,6 +70,8 @@ def main():
 
     for amb in cfg.get("ambiances", []):  # fond à 20-25 %, de « de » à « a »
         x = lire(amb["fichier"], amb.get("source", 0), amb["a"] - amb["de"], amb.get("filtre"))
+        if "gainFin" in amb:  # rampe linéaire de gain → gainFin (ex. la ville qui disparaît)
+            x = x * np.linspace(1, amb["gainFin"] / amb["gain"], x.shape[1])
         poser(divers, x, amb["de"], amb["gain"], 0.3)
 
     for e in cfg["effets"]:

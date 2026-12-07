@@ -1,0 +1,28 @@
+{
+  "duree": 30.0,
+  "voix": "decembre/videos/jp-3/voix.mp3",
+  "voixDecalage": 0.5,
+  "musique": {
+    "fichier": "sons/banque/musiques/chaleureux.mp3",
+    "parties": [
+      {"de": 9.0, "a": 30.0, "source": 0.0, "filtre": "lowpass=f=2600", "gain": 1.0}
+    ],
+    "sansVoix": 0.15,
+    "sousVoix": 0.1
+  },
+  "ambiances": [
+    {"fichier": "sons/banque/ambiances/ville.mp3", "de": 5.7, "a": 9.0, "gain": 0.3, "gainFin": 0.0}
+  ],
+  "clips": [
+    {"fichier": "public/jp-veo/p4-interieur.mp4", "a": 5.7, "source": 4.5, "duree": 3.3, "gain": 0.35}
+  ],
+  "effets": [
+    {"a": 0.0, "nom": "impact-grave-2", "gain": 1.0, "filtre": "lowpass=f=260,lowpass=f=260", "quoi": "image 0, noir : « thunk » grave de la portière (à la place de portiere.mp3, absent)"},
+    {"a": 0.0, "nom": "clic", "gain": 0.5, "filtre": "lowpass=f=1800", "quoi": "le pêne de la serrure, avec le thunk"},
+    {"a": 5.3, "nom": "impact-grave-1", "gain": 0.4, "filtre": "lowpass=f=220", "quoi": "la portière du plan P3 se referme, la lumière chaude se coupe"},
+    {"a": 9.0, "nom": "whoosh-lent", "gain": 0.3, "filtre": "asetrate=48000*0.7,aresample=48000", "quoi": "souffle léger : A/C"},
+    {"a": 15.3, "nom": "clic", "gain": 0.3, "quoi": "câble de charge branché"},
+    {"a": 17.2, "nom": "scintillement", "gain": 0.25, "quoi": "onde dorée qui s'aplatit"},
+    {"a": 21.0, "nom": "carillon", "gain": 0.2, "quoi": "carte vitrée « JP Confort »"}
+  ]
+}
