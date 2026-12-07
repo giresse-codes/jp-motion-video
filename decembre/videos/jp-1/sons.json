@@ -1,0 +1,22 @@
+{
+  "duree": 30.5,
+  "musique": {"fichier": "trap-sombre", "depart": 0, "fondu_entree": 0.3, "fondu_sortie": 1.5},
+  "effets": [
+    {"t": 0.0, "son": "impact-grave-1", "volume": 0.8},
+    {"t": 1.5, "son": "whoosh-rapide", "volume": 0.6},
+    {"t": 3.0, "son": "erreur", "volume": 0.7},
+    {"t": 3.77, "son": "pop", "volume": 0.6},
+    {"t": 5.2, "son": "pop", "volume": 0.6},
+    {"t": 6.75, "son": "pop", "volume": 0.6},
+    {"t": 8.0, "son": "tick", "jusqua": 9.0, "volume": 0.55},
+    {"t": 9.2, "son": "whoosh-cinema", "volume": 0.6},
+    {"t": 10.3, "son": "scintillement", "volume": 0.5},
+    {"t": 11.75, "son": "riser", "finit": true, "volume": 0.55},
+    {"t": 11.75, "son": "impact", "volume": 0.75},
+    {"t": 17.15, "son": "tick", "jusqua": 17.95, "volume": 0.45},
+    {"t": 19.4, "son": "tick", "jusqua": 19.95, "volume": 0.45},
+    {"t": 21.08, "son": "succes", "volume": 0.6},
+    {"t": 21.85, "son": "bass-drop", "volume": 0.75},
+    {"t": 24.45, "son": "notification", "volume": 0.7}
+  ]
+}

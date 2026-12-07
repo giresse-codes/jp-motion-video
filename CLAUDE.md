@@ -5,6 +5,9 @@
 Pour toutes les vidéos de décembre, les règles sont dans **`decembre/PROMPT-GLOBAL.md`** (hook, 5 séries, langues 15/15/15, voix, son, légende) et le plan dans `decembre/PLAN.md`.
 Commande : `#jp <n>` → lis `decembre/fiches/<n>.md`, voix dans `decembre/videos/jp-<n>/voix.mp3`, rendu `out/decembre/jp-<n>.mp4`.
 Sons : banque unique `sons/banque/` (règles dans `sons/banque/SONS.md`). Ne plus synthétiser d'effets pour ces vidéos.
+Code : `src/decembre/` (`config.ts` repères et textes par vidéo, `commun.tsx`, `Jp<n>.tsx`, compositions `JPDec<n>` dans `index.tsx`).
+Bande-son : repères dans `decembre/videos/jp-<n>/sons.json`, puis `python3 scripts/decembre-sons.py <n>` (-> `public/decembre/jp-<n>/bande.wav`, -14 LUFS).
+Captures et rendu : `node scripts/decembre-rendu.mjs [--t 0,1,3] [--video] <n>` (avec `REMOTION_CHROME` comme pour la série motion).
 
 
 Pub vidéo verticale (1080×1920, 30 i/s, environ 59 s, en français) pour JP Service
