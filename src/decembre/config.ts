@@ -90,3 +90,70 @@ export const JP1 = {
     [21.8, 24.2, 'Toi, tu profites. Nous, on conduit.', 'conduit'],
   ] as SousTitre[],
 };
+
+/** Série J3 « Un seul message » : noir pur, lueur blanche bleutée, bouton rouge JP qui pulse. */
+export const J3 = {
+  fond: '#000000',
+  blanc: '#F7F9FF',
+  lueur: 'rgba(170,205,255,0.55)',
+  gris: '#8E93A0',
+  ecran: '#0D0E12',
+  bulleRecue: '#1E2027',
+  bulleEnvoyee: '#1E9E5A',
+  verre: 'rgba(255,255,255,0.07)',
+  bordureVerre: 'rgba(255,255,255,0.16)',
+  rouge: '#E10600',
+  rougeVif: '#FF2D1F',
+};
+
+// ── JP #3 « One message » (MIX, J3) ──
+export const JP3 = {
+  id: 'JPDec3',
+  duree: 20.0,
+  bande: 'decembre/jp-3/bande.wav',
+  t: {
+    oneMessage: 0,
+    uneVoiture: 0.95,
+    gros: 2.0, // zoom sur l'écran
+    lettres: [2.15, 2.35],
+    envoi: 2.75,
+    cestTout: 3.3,
+    ecrit1: 3.7, // « … » avant la réponse
+    reponse: 4.25,
+    client: 5.19,
+    ecrit2: 5.75,
+    confirme: 6.4,
+    eta: [6.6, 7.3],
+    mots: [7.68, 8.62, 9.59],
+    unMessage: 10.81,
+    facile: 11.7,
+    fin: 13.45,
+  },
+  textes: {
+    oneMessage: 'ONE MESSAGE.',
+    uneVoiture: ['UNE ', 'VOITURE', '.'],
+    contact: 'JP Service Express',
+    enLigne: 'en ligne',
+    saisie: 'JP',
+    champ: 'Message',
+    messages: [
+      {de: 'moi', texte: 'JP'},
+      {de: 'jp', texte: 'Bonjour ! Pour quelle heure ?'},
+      {de: 'moi', texte: '19 h, Bonapriso'},
+      {de: 'jp', texte: 'Confirmé ✓ Votre chauffeur arrive à 18 h 55'},
+    ],
+    legendes: [
+      [2.0, 'TU ÉCRIS « JP ».'],
+      [3.3, 'C’EST TOUT.'],
+      [4.25, 'ON RÉPOND.'],
+      [5.19, 'ON CONFIRME.'],
+      [6.4, 'IL ARRIVE.'],
+    ] as [number, string][],
+    eta: {de: 18 * 60 + 40, a: 18 * 60 + 55},
+    enRoute: 'Chauffeur en route',
+    mots: ['NO CALLS.', 'NO STRESS.', 'PAS DE NÉGO.'],
+    unMessage: 'UN MESSAGE,',
+    facile: ['ET DÉCEMBRE', 'DEVIENT ', 'FACILE', '.'],
+    surWhatsapp: 'sur WhatsApp',
+  },
+};

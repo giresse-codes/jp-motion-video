@@ -1,7 +1,8 @@
 // Briques communes aux vidéos de décembre.
-import type {ReactNode} from 'react';
+import type {CSSProperties, ReactNode} from 'react';
 import {POLICES} from '../config';
-import {clamp, hasard} from '../motion/commun';
+import {clamp, ease, hasard, prog} from '../motion/commun';
+import {DECEMBRE as D} from './config';
 import type {SousTitre} from './config';
 
 /** Sous-titre en bas (dans la zone sûre), la phrase en cours de la voix, un mot en rouge. */
@@ -53,3 +54,24 @@ export const Grain: React.FC<{t: number; opacite?: number}> = ({t, opacite = 0.0
     </svg>
   );
 };
+
+/** Calque centré horizontalement à la hauteur `y` (centre vertical du bloc). */
+export const Bloc: React.FC<{y: number; style?: CSSProperties; children: ReactNode}> = ({y, style, children}) => (
+  <div style={{position: 'absolute', left: 0, right: 0, top: y, transform: 'translateY(-50%)', display: 'flex', flexDirection: 'column', alignItems: 'center', ...style}}>
+    {children}
+  </div>
+);
+
+/** Entrée « claque » : grossit de 1,25 à 1 en 0,12 s, sans fondu (visible dès la première image). */
+export const claque = (t: number, t0: number, k = 0.25) => {
+  const p = ease.out(prog(t, t0, t0 + 0.12));
+  return {transform: `scale(${1 + k * (1 - p)})`, opacity: t >= t0 ? 1 : 0} as CSSProperties;
+};
+
+/** Secousse d'une image après t0. */
+export const secousse = (t: number, t0: number, amp = 14) => {
+  const d = t - t0;
+  if (d < 0 || d > 2 / D.fps) return 'translate(0,0)';
+  return `translate(${(hasard(t0 * 7) - 0.5) * 2 * amp}px, ${(hasard(t0 * 13) - 0.5) * 2 * amp}px)`;
+};
+

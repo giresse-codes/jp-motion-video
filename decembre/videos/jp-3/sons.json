@@ -1,0 +1,22 @@
+{
+  "duree": 20.0,
+  "musique": {"fichier": "minimal-tech", "depart": 2.2, "fondu_entree": 0.2, "fondu_sortie": 1.2},
+  "effets": [
+    {"t": 0.0, "son": "impact-grave-1", "volume": 0.8},
+    {"t": 0.95, "son": "swoosh-texte", "volume": 0.55},
+    {"t": 2.0, "son": "whoosh-lent", "volume": 0.45},
+    {"t": 2.15, "son": "frappe", "volume": 0.55},
+    {"t": 2.75, "son": "ping", "volume": 0.65},
+    {"t": 4.25, "son": "notification", "volume": 0.6},
+    {"t": 5.19, "son": "notification", "volume": 0.45},
+    {"t": 6.4, "son": "notification", "volume": 0.6},
+    {"t": 6.6, "son": "succes", "volume": 0.5},
+    {"t": 6.6, "son": "tick", "jusqua": 7.3, "volume": 0.4},
+    {"t": 7.68, "son": "pop", "volume": 0.6},
+    {"t": 8.62, "son": "pop", "volume": 0.6},
+    {"t": 9.59, "son": "pop", "volume": 0.6},
+    {"t": 10.81, "son": "swoosh-texte", "volume": 0.45},
+    {"t": 13.45, "son": "riser", "finit": true, "volume": 0.5},
+    {"t": 13.45, "son": "impact", "volume": 0.75}
+  ]
+}

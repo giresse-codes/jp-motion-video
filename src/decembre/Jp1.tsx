@@ -4,9 +4,9 @@ import {AbsoluteFill, Audio, Img, staticFile} from 'remotion';
 import type {CSSProperties, ReactNode} from 'react';
 import {POLICES} from '../config';
 import {fichierOuNull} from '../lib/assets';
-import {clamp, ease, hasard, prog, ressort, useT} from '../motion/commun';
+import {clamp, ease, prog, ressort, useT} from '../motion/commun';
 import {DECEMBRE as D, J1, JP1} from './config';
-import {BulleMessage, Grain, SousTitres} from './commun';
+import {Bloc, BulleMessage, claque, Grain, secousse, SousTitres} from './commun';
 
 const T = JP1.t;
 const X = JP1.textes;
@@ -24,26 +24,6 @@ const titre = (taille: number, extra?: CSSProperties): CSSProperties => ({
   whiteSpace: 'nowrap',
   ...extra,
 });
-
-/** Calque centré horizontalement à la hauteur `y` (centre vertical du bloc). */
-const Bloc: React.FC<{y: number; style?: CSSProperties; children: ReactNode}> = ({y, style, children}) => (
-  <div style={{position: 'absolute', left: 0, right: 0, top: y, transform: 'translateY(-50%)', display: 'flex', flexDirection: 'column', alignItems: 'center', ...style}}>
-    {children}
-  </div>
-);
-
-/** Entrée « claque » : grossit de 1,25 à 1 en 0,12 s, sans fondu (visible dès la première image). */
-const claque = (t: number, t0: number, k = 0.25) => {
-  const p = ease.out(prog(t, t0, t0 + 0.12));
-  return {transform: `scale(${1 + k * (1 - p)})`, opacity: t >= t0 ? 1 : 0} as CSSProperties;
-};
-
-/** Secousse d'une image après t0. */
-const secousse = (t: number, t0: number, amp = 14) => {
-  const d = t - t0;
-  if (d < 0 || d > 2 / D.fps) return 'translate(0,0)';
-  return `translate(${(hasard(t0 * 7) - 0.5) * 2 * amp}px, ${(hasard(t0 * 13) - 0.5) * 2 * amp}px)`;
-};
 
 // ── Plans ──
 
