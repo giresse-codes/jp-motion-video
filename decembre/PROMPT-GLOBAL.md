@@ -14,7 +14,8 @@ Tu es le studio motion design de **JP Service Express Urbaine**. Tu fabriques de
   - Confort : 4 000 FCFA / heure (climatisation, Wi-Fi, écran musique/YouTube, véhicule premium, portes ouvertes par le chauffeur)
   - Aéroport : Éco 8 000 FCFA · Confort 10 000 FCFA
   - Voyage : 50 000 FCFA / jour · 3 jours 100 000 FCFA (véhicule + chauffeur, carburant à la charge du client) · Yaoundé, Buea, Kribi, Limbé, Ouest
-- **Fichiers** : logo `public/logo.png` et `public/logo-transparent.png`, voiture détourée `public/motion/voiture.png` (copie de `assets/voiture-jp.png`). Le logo n'est jamais recoloré ni déformé.
+- **Fichiers** : logo `public/logo.png` et `public/logo-transparent.png`, Le logo n'est jamais recoloré ni déformé.
+- **La voiture : JAMAIS la photo détourée `public/motion/voiture.png`** (petite image figée qui pixelise et lasse le public). La voiture apparaît uniquement par les **8 plans vidéo de la banque Veo** (`public/jp-veo/`, prompts et répartition dans `decembre/PLANS-VEO.md`), chaque vidéo en prend des moments, cadrages et étalonnages différents. Sur une carte : un **pictogramme dessiné en code**. Si un plan manque : phares et traînées de lumière, ou silhouette de voiture dessinée au trait. **Au moins une vidéo sur deux ne montre pas de voiture du tout** (téléphone, carte, typo, intérieur, personnes suggérées).
 - **Couleur** : le rouge JP (`#E10600` / `#FF2D1F`) reste un **accent** (un mot, un point, un bouton, le logo). Jamais un fond rouge dominant.
 
 ## 2. Le contexte : DÉCEMBRE
@@ -48,7 +49,7 @@ Fond noir `#0A0A0A`. Typo sans-serif **ultra grasse en MAJUSCULES** (Anton, Arch
 Musique : `trap-sombre.mp3`. Sujets : promos, prix, urgence, comptes à rebours.
 
 ### J2 — ATTERRISSAGE (réf. pub voiture « une pub en un prompt », cinéma 3D nuit)
-Douala **la nuit**, sol mouillé, reflets néon, pluie fine. La voiture JP (`voiture.png`) en **plans serrés cinématiques** : phares qui s'allument, balayage de lumière sur la carrosserie, parallaxe 2.5D, flou de mouvement, gouttes, étincelles. Textes en **majuscules condensées** avec un petit soulignement rouge (« 23 H 40. », « PIÈCE PAR PIÈCE. »). Bloc offre type « OFFRE AÉROPORT · 10 000 FCFA ». CTA final « ÉCRIS JP ».
+Douala **la nuit**, sol mouillé, reflets néon, pluie fine. La voiture en **vrais plans vidéo** de la banque Veo (P1 arrivée, P2 phares, P3 portière, P5 volant, P6 route de nuit, P8 aéroport), retravaillés : étalonnage, ralenti, pluie, reflets et étincelles ajoutés en code. Textes en **majuscules condensées** avec un petit soulignement rouge (« 23 H 40. », « PIÈCE PAR PIÈCE. »). Bloc offre type « OFFRE AÉROPORT · 10 000 FCFA ». CTA final « ÉCRIS JP ».
 Musique : `cinematique.mp3` + ambiance `pluie.mp3`. Sujets : aéroport, diaspora, nuits de fête, longues routes.
 
 ### J3 — UN SEUL MESSAGE (réf. Opal, Revolut, Spotify : dark glow façon Apple)
@@ -73,7 +74,7 @@ Musique : `ludique.mp3`. Sujets : coulisses, quiz, engagement, vœux.
 ## 7. Format et structure
 
 - **1080×1920, 30 i/s, MP4 H.264**, 15 à 35 s (la voix décide). Marges : 150 px en haut et en bas, 60 px sur les côtés.
-- Structure : **HOOK (0-3 s) → tension/problème → JP montré (voiture, téléphone, trajet) → bénéfices en mots courts → prix ou offre → CTA WhatsApp + logo.**
+- Structure : **HOOK (0-3 s) → tension/problème → JP montré (plan Veo, téléphone, trajet, intérieur) → bénéfices en mots courts → prix ou offre → CTA WhatsApp + logo.**
 - Une idée = un plan = 2 à 6 mots à l'écran, nouveau plan toutes les 1 à 2 s.
 - La dernière image (logo + « WhatsApp +237 655 394 028 ») reste fixe 0,5 s.
 
@@ -83,7 +84,7 @@ Banque unique : `sons/banque/` (règles complètes dans `sons/banque/SONS.md`). 
 
 ## 9. Images, vidéos, Veo
 
-Par défaut **tout est fait en code** (UI, voiture détourée, carte, typo). Seules quelques vidéos spéciales demandent un média que Giresse prépare. La fiche le dit dans « À préparer » :
+Par défaut **tout est fait en code** (UI, carte, typo, pictogrammes). Seules quelques vidéos spéciales demandent un média que Giresse prépare. La fiche le dit dans « À préparer » :
 - **Image à télécharger** → nom exact + où la mettre (`public/jp-<n>/`).
 - **Vidéo à générer sur Veo** → le prompt Veo complet est dans la fiche.
 Si un média manque, fais un remplaçant propre en code et dis-le.

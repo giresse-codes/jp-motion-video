@@ -23,6 +23,33 @@ Chaque vidéo contient : le hook, la voix off à coller dans ElevenLabs, le dér
 
 Tous les autres sons sont déjà dans `sons/banque/`.
 
+## Banque de plans Veo de la voiture (à générer UNE seule fois)
+
+**Pourquoi :** la photo détourée `public/motion/voiture.png` (petit SUV bleu figé, 786 px) n'est plus utilisée dans les vidéos de décembre. Une image fixe agrandie, recadrée en « gros plan » et répétée dans 20 vidéos, ça pixelise et ça fait faux. À la place : 8 vrais plans vidéo de la voiture, générés une fois sur Veo, que chaque vidéo réutilise avec des coupes différentes (début, milieu ou fin du plan, recadrage, vitesse, étalonnage). Personne ne voit deux fois la même image.
+
+**Règles :**
+- Format vertical 9:16, 6 à 8 s, sans texte, sans logo, sans plaque lisible, sans visage reconnaissable.
+- Toujours le même véhicule pour rester cohérent : **un SUV premium bleu nuit** (comme la voiture de JP).
+- Enregistre chaque plan sous le nom exact indiqué, dans `public/jp-veo/`.
+- Si un plan manque au moment du rendu, Claude Code le remplace par une version abstraite en code (phares et traînées de lumière, silhouette de voiture dessinée au trait). **Jamais par la photo `voiture.png`.**
+- Sur les cartes et les trajets, la voiture est un **pictogramme simple dessiné en code** (forme arrondie blanche avec un point rouge), pas une photo.
+
+| Plan | Fichier | Prompt Veo (à copier tel quel) |
+|---|---|---|
+| **P1 · Arrivée de nuit** | `public/jp-veo/p1-arrivee-nuit.mp4` | Vertical 9:16, cinematic night shot in an African city street after rain, wet asphalt reflecting neon and warm street lights, a dark navy blue premium SUV slowly pulls up toward the camera and stops, headlights on, light rain, shallow depth of field, slow dolly-in, no text, no logos, no readable license plate, 8 seconds. |
+| **P2 · Phares** | `public/jp-veo/p2-phares.mp4` | Vertical 9:16, extreme close-up macro of the LED headlight of a dark navy blue premium SUV switching on in total darkness, raindrops on the glass and the bodywork, a slow light sweep across the curved metal, cinematic, high contrast, no text, no logos, 6 seconds. |
+| **P3 · Portière** | `public/jp-veo/p3-portiere.mp4` | Vertical 9:16, close-up of a chauffeur's hand in a dark suit sleeve opening the rear door of a dark navy blue premium SUV at night, warm golden light spilling from the clean leather interior, slow motion, cinematic, no face visible, no text, no logos, 6 seconds. |
+| **P4 · Intérieur arrière** | `public/jp-veo/p4-interieur.mp4` | Vertical 9:16, inside the back seat of a premium SUV at night, clean beige leather seats, a passenger's hands holding a smartphone, colorful city lights and bokeh passing through the side window, soft ambient light, calm and luxurious mood, no face visible, no text, no logos, 8 seconds. |
+| **P5 · Volant** | `public/jp-veo/p5-volant.mp4` | Vertical 9:16, over-the-shoulder shot of a professional chauffeur's hands on the steering wheel of a premium SUV, glowing dashboard, night road and city lights through the windshield, steady and smooth, cinematic, no face visible, no text, no logos, 8 seconds. |
+| **P6 · Route de nuit** | `public/jp-veo/p6-route-nuit.mp4` | Vertical 9:16, drone tracking shot from above and behind a dark navy blue premium SUV driving on a highway at night in Africa, long red and white light trails from other cars, city lights in the distance, smooth motion, cinematic, no text, no logos, 8 seconds. |
+| **P7 · Route côtière** | `public/jp-veo/p7-route-cotiere.mp4` | Vertical 9:16, golden hour drone shot of a dark navy blue premium SUV driving on a coastal road along a tropical beach with palm trees in Cameroon, the ocean sparkling, warm light, smooth tracking, cinematic, no text, no logos, 8 seconds. |
+| **P8 · Aéroport** | `public/jp-veo/p8-aeroport.mp4` | Vertical 9:16, cinematic night shot outside an African international airport terminal, light rain, wet asphalt reflecting warm and red lights, a dark navy blue premium SUV pulls up to the curb, headlights on, a chauffeur in a dark suit steps out holding a blank white welcome sign, face not visible, shallow depth of field, slow dolly-in, no text, no logos, 8 seconds. |
+
+Plans spéciaux (une seule vidéo chacun, prompts dans la fiche) : `public/jp-27/kribi.mp4`, `public/jp-37/route-limbe.mp4`, `public/jp-42/feux-douala.mp4`.
+
+**Où chaque plan sert :** P1 → vidéos 1, 15, 22, 25, 32 · P2 → 7, 35, 37, 40 · P3 → 2, 7, 22, 32 · P4 → 22, 42 · P5 → 17, 37 · P6 → 5, 12, 17, 22 · P7 → 27 · P8 → 2, 12.
+
+
 ## Plan
 
 | # | Date | Créneau | Série | Langue | Hook (exact, à l'écran + voix avant 1,5 s) | Sujet |
@@ -104,7 +131,7 @@ JP Service Express Urbaine. Ton chauffeur privé, rien que pour toi.
 3. **3,0 s** · Un trait rouge raye « AU VOLANT » de gauche à droite. Zoom avant rapide de 8 %.
 4. **3,8 s** · Trois cartes noires bordées de gris tombent l'une après l'autre en rebondissant : « EMBOUTEILLAGES », « PARKING INTROUVABLE », « ZÉRO VERRE ». Chaque carte reçoit un petit « ✕ » rouge.
 5. **7,5 s** · Un **chrono circulaire** rouge tourne autour du texte « 2 H PERDUES » (le temps perdu dans les bouchons), puis il s'arrête net.
-6. **9,0 s** · Écran noir, puis « CETTE ANNÉE… » et « TU MONTES **DERRIÈRE**. » La voiture JP (`public/motion/voiture.png`) glisse de droite à gauche avec flou de mouvement et un reflet qui balaie la carrosserie.
+6. **9,0 s** · Écran noir, puis « CETTE ANNÉE… » et « TU MONTES **DERRIÈRE**. » Plan Veo **P1** (le SUV arrive de nuit et s'arrête, phares allumés), étalonnage sombre et contrasté, reflet rouge ajouté en code.
 7. **12,0 s** · Logo JP au centre (léger zoom), slogan « RAPIDE. SÛR. CONFORTABLE. » en petites capitales.
 8. **14,0 s** · Deux cartes côte à côte : « ÉCO · 3 000 FCFA/H » et « CONFORT · 4 000 FCFA/H ». Les prix comptent depuis 0, puis trois pastilles apparaissent sous Confort : « CLIM », « WI-FI », « ÉCRAN ».
 9. **18,0 s** · Mot géant plein écran « TU PROFITES. » puis « ON CONDUIT. » (« CONDUIT » en rouge).
@@ -114,8 +141,8 @@ JP Service Express Urbaine. Ton chauffeur privé, rien que pour toi.
 - Musique : `trap-sombre.mp3` dès l'image 0 (fondu 0,3 s), coupes calées sur le beat.
 - 0,0 s `impact-grave-1` · 1,2 s `whoosh-rapide` · 3,0 s `erreur` · 3,8 / 4,6 / 5,4 s `pop` (une par carte) · 7,5 s `tick` en boucle jusqu'à 8,8 s · 9,0 s `whoosh-cinema` (voiture) + `scintillement` (reflet) · 10,5 s `riser` · 12,0 s `impact` · 14,0 s `tick` (prix) puis `succes` · 18,0 s `bass-drop` · 20,5 s `notification`.
 
-## À préparer
-Rien. Tout est fait en code avec les fichiers du dépôt.
+## À télécharger / préparer
+- **Plans de la banque Veo JP** : P1 `public/jp-veo/p1-arrivee-nuit.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), il resservira dans d'autres vidéos.
 
 ## Légende (prête à poster)
 Décembre à Douala, c'est fait pour profiter, pas pour chercher une place de parking 🚗✨
@@ -152,9 +179,9 @@ Air-conditioned car. Bags in the trunk. Straight home.
 1. **0,0 s** · Nuit. Tableau des arrivées en gros plan, lettres qui tournent (« PARIS · 23:40 · LANDED »). Texte « 11:40 PM. » en majuscules condensées.
 2. **1,2 s** · « YOUR FAMILY LANDS. » puis « WHO'S WAITING FOR THEM? » sur sol mouillé avec reflets néon.
 3. **3,0 s** · Porte vitrée qui s'ouvre, lumière froide. Silhouettes floues avec valises (formes simples).
-4. **6,0 s** · La voiture JP (`voiture.png`) arrive de nuit sous une pluie fine, phares qui s'allument, balayage de lumière sur la carrosserie. Texte « ALREADY THERE. »
+4. **6,0 s** · Plan Veo **P8** (SUV qui se gare devant le terminal, chauffeur avec pancarte), étalonnage froid, légère pluie ajoutée en code. Texte « ALREADY THERE. »
 5. **9,0 s** · Gros plan : pancarte blanche « WELCOME HOME · FAMILLE NDJOCK » (nom fictif), reflet rouge.
-6. **12,0 s** · Trois plans serrés rapides : coffre qui s'ouvre, valise qui entre, portière qui se ferme. Textes « A/C. » « BAGS IN. » « STRAIGHT HOME. »
+6. **12,0 s** · Plan Veo **P3** (portière qui s'ouvre, lumière chaude) coupé en trois moments rapides. Textes « A/C. » « BAGS IN. » « STRAIGHT HOME. »
 7. **16,0 s** · Bloc offre : « AIRPORT PICKUP » / « FROM 8 000 FCFA » / « COMFORT 10 000 FCFA », prix qui comptent.
 8. **20,0 s** · Fin : « TEXT "JP" » dans une pilule rouge, numéro géant, logo.
 
@@ -163,11 +190,10 @@ Air-conditioned car. Bags in the trunk. Straight home.
 - Effets : 0,0 s `impact-grave-2` · 1,2 s `swoosh-texte` · 3,0 s `whoosh-lent` · 6,0 s `moteur` puis `scintillement` · 12,0 s `portiere` · 14,5 s `riser-long` · 16,0 s `tick` puis `impact` · 20,0 s `notification`.
 
 ## À télécharger / préparer
+- **Plans de la banque Veo JP** : P8 `public/jp-veo/p8-aeroport.mp4`, P3 `public/jp-veo/p3-portiere.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 - **Son à télécharger** : `sons/banque/ambiances/aeroport.mp3` · Pixabay Sound Effects, mots-clés « airport terminal ambience » (une seule fois : il resservira pour les autres vidéos).
 - **Son à télécharger** : `sons/banque/effets/moteur.mp3` · Pixabay Sound Effects, mots-clés « car engine start » (une seule fois : il resservira pour les autres vidéos).
 - **Son à télécharger** : `sons/banque/effets/portiere.mp3` · Pixabay Sound Effects, mots-clés « car door close » (une seule fois : il resservira pour les autres vidéos).
-- **Vidéo à générer sur Veo** → enregistre-la sous `public/jp-2/arrivee.mp4` :
-  > Vertical 9:16, cinematic night shot outside Douala international airport, light rain, wet asphalt reflecting warm and red lights, a black premium sedan slowly pulls up to the curb, headlights on, a smiling chauffeur in a dark suit steps out holding a white welcome sign, shallow depth of field, slow dolly-in, no text, no logos, 6 seconds.
 
 ## Légende (prête à poster)
 Your family lands at 11:40 PM. A JP driver is already waiting, sign in hand ✈️🚗
@@ -253,7 +279,7 @@ Trois jours, voiture et chauffeur : cent mille francs.
 2. **1,4 s** · Calendrier en verre « 31 DÉC » qui se retourne. Texte « LE 31. » puis « SANS CONDUIRE. »
 3. **3,0 s** · Zoom sur Kribi : pin rouge, petite vague animée, soleil couchant en dégradé.
 4. **5,5 s** · Mur de widgets blanc perle : « 3 JOURS », « PLAGE », « AMIS », « 0 MIN AU VOLANT » qui s'allument un par un.
-5. **10,0 s** · La voiture JP traverse une route stylisée en vue de dessus, la ligne de trajet la suit.
+5. **10,0 s** · Un pictogramme de voiture dessiné en code (forme arrondie blanche, point rouge ; jamais la photo) suit la ligne de trajet sur la carte.
 6. **14,0 s** · Carte prix : « 3 JOURS · VOITURE + CHAUFFEUR » / « 100 000 FCFA » (compte de 0). Petite mention « carburant à la charge du client ».
 7. **19,0 s** · « TOI, TU PROFITES DU NOUVEL AN. » avec étincelles.
 8. **22,0 s** · Fin sur bleu nuit : logo, « Écris JP », numéro.
@@ -298,7 +324,7 @@ Every word, every light, every move… written line by line.
 
 ## Déroulé
 1. **0,0 s** · Plan POV : écran d'ordinateur dans une pièce sombre (bord du clavier visible, lumière bleue de l'écran). Code qui défile. Caption blanche fixe en haut avec emoji.
-2. **3,0 s** · Le code s'efface, la pub JP démarre sur l'écran : la voiture glisse, slogan en majuscules.
+2. **3,0 s** · Le code s'efface, la pub JP démarre sur l'écran : plan Veo **P6** (route de nuit, traînées de lumière) avec le slogan en majuscules.
 3. **6,0 s** · Gros plan sur l'écran : textes « NO CAMERA. » « NO SHOOT. » « JUST CODE. » qui s'écrivent.
 4. **10,0 s** · Split : à gauche une ligne de code, à droite l'animation qu'elle produit (la carte qui rebondit), trois fois de suite.
 5. **15,0 s** · Plein écran (on sort du POV) : logo JP, « Private drivers in Douala ».
@@ -309,7 +335,7 @@ Every word, every light, every move… written line by line.
 - Effets : 0,0 s `glitch-1` + `clavier` · 3,0 s `whoosh-rapide` · 6,0 s `frappe` ×3 · 10,0 s `pop` ×3 · 14,0 s `riser` · 15,0 s `impact` · 18,0 s `notification`.
 
 ## À télécharger / préparer
-Rien. Tout est fait en code avec les fichiers du dépôt et la banque de sons.
+- **Plans de la banque Veo JP** : P6 `public/jp-veo/p6-route-nuit.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 
 ## Légende (prête à poster)
 No camera. No shoot. Just code 💻🚗 This ad for JP Service Express Urbaine was built line by line.
@@ -393,9 +419,9 @@ Il te ramène chez toi. En sécurité.
 ## Déroulé
 1. **0,0 s** · Rue de nuit sous la pluie, sol mouillé, néons flous. Horloge « 23:00 ». Texte majuscules condensées « 23 H. »
 2. **1,2 s** · « LA FÊTE EST FINIE. » puis « ET TOI, TU RENTRES COMMENT ? » avec soulignement rouge.
-3. **3,0 s** · Phares qui s'allument (flash blanc), la voiture JP se révèle en contre-jour.
-4. **6,0 s** · Plans macro cinématiques : gouttes sur la carrosserie, reflet rouge, roue qui tourne lentement.
-5. **10,5 s** · « DEVANT LA PORTE. » : la voiture s'arrête, la portière arrière s'ouvre, lumière chaude.
+3. **3,0 s** · Plan Veo **P2** : phare qui s'allume en macro (flash blanc).
+4. **6,0 s** · Suite du plan **P2** (gouttes, balayage de lumière), ralenti et étalonnage plus chaud, reflet rouge ajouté.
+5. **10,5 s** · « DEVANT LA PORTE. » : plan Veo **P3** (portière arrière qui s'ouvre, lumière chaude).
 6. **14,0 s** · « EN SÉCURITÉ. » avec une icône de bouclier blanc.
 7. **17,0 s** · « TU FÊTES. ON TE RAMÈNE. » plein écran.
 8. **20,0 s** · Fin : « ÉCRIS JP », numéro, logo.
@@ -405,6 +431,7 @@ Il te ramène chez toi. En sécurité.
 - Effets : 0,0 s `impact-grave-2` · 1,2 s `swoosh-texte` · 3,0 s `moteur` + `scintillement` · 6,0 s `whoosh-cinema` · 10,5 s `portiere` · 14,0 s `succes` · 16,0 s `riser-long` · 17,0 s `impact` · 20,0 s `notification`.
 
 ## À télécharger / préparer
+- **Plans de la banque Veo JP** : P2 `public/jp-veo/p2-phares.mp4`, P3 `public/jp-veo/p3-portiere.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 - **Son à télécharger** : `sons/banque/effets/moteur.mp3` · Pixabay Sound Effects, mots-clés « car engine start » (une seule fois : il resservira pour les autres vidéos).
 - **Son à télécharger** : `sons/banque/effets/portiere.mp3` · Pixabay Sound Effects, mots-clés « car door close » (une seule fois : il resservira pour les autres vidéos).
 
@@ -491,7 +518,7 @@ Cinquante mille francs la journée. Voiture et chauffeur.
 2. **1,5 s** · « WHERE TO? » puis « ON T'EMMÈNE. » dans une pilule bleu roi.
 3. **3,0 s** · Quatre lignes de trajet qui partent de Douala et se dessinent ensemble.
 4. **6,0 s** · Widgets qui s'empilent : « FAMILLE », « PLAGE », « MONTAGNE », avec petites icônes.
-5. **11,0 s** · La voiture JP en vue de dessus suit la ligne vers Yaoundé.
+5. **11,0 s** · Un pictogramme de voiture dessiné en code (forme arrondie blanche, point rouge ; jamais la photo) suit la ligne vers Yaoundé.
 6. **14,5 s** · Carte prix « VOYAGE · 50 000 FCFA / JOUR » (compte).
 7. **18,0 s** · Pin rouge supplémentaire « OUEST · NOËL AU VILLAGE ».
 8. **21,0 s** · Fin bleu nuit : logo, numéro.
@@ -616,7 +643,7 @@ Text "JP": +237 655 394 028
 - **Hook (exact) :** « Welcome home. Bienvenue au pays. »
 - **À l'écran avant 1,5 s :** « WELCOME HOME. » puis « BIENVENUE AU PAYS. » en lettres dorées sur fond nuit.
 - **Image 0 :** un avion stylisé traverse le ciel de nuit au-dessus des lumières de Douala avec une traînée lumineuse, `impact-grave-2`.
-- **Relance à 3 s :** la caméra plonge des nuages vers le sol mouillé de l'aéroport, où la voiture JP attend.
+- **Relance à 3 s :** la caméra plonge des nuages vers le sol mouillé de l'aéroport, où un SUV attend (plan Veo **P8**).
 
 ## Voix off (à coller dans ElevenLabs)
 ```
@@ -631,10 +658,10 @@ Airport Comfort: dix mille francs.
 ## Déroulé
 1. **0,0 s** · Ciel de nuit, avion stylisé avec traînée lumineuse au-dessus des lumières de la ville.
 2. **1,3 s** · « WELCOME HOME. » puis « BIENVENUE AU PAYS. » (dorure discrète, pas de rouge sauf le soulignement).
-3. **3,0 s** · Plongée vers le sol mouillé, reflets, la voiture JP attend, phares allumés.
+3. **3,0 s** · Plan Veo **P8** (milieu du plan : la voiture à l'arrêt, phares allumés), recadré plus serré qu'en vidéo 2.
 4. **6,5 s** · Gros plan pancarte « BIENVENUE, TANTINE CLAIRE » (fictif), sourire suggéré par la lumière.
 5. **10,5 s** · Trois pastilles « COMFORT », « A/C », « WI-FI ».
-6. **14,0 s** · La voiture quitte l'aéroport, traînées de lumière, texte « DIRECT À LA MAISON. »
+6. **14,0 s** · Plan Veo **P6** (route de nuit, traînées de lumière), texte « DIRECT À LA MAISON. »
 7. **17,5 s** · Bloc offre : « AIRPORT COMFORT · 10 000 FCFA ».
 8. **20,5 s** · Fin : « ÉCRIS JP », numéro, logo.
 
@@ -643,6 +670,7 @@ Airport Comfort: dix mille francs.
 - Effets : 0,0 s `impact-grave-2` + `whoosh-cinema` · 1,3 s `swoosh-texte` · 3,0 s `whoosh-lent` · 6,5 s `etincelle` · 10,5 s `pop` ×3 · 14,0 s `moteur` + `whoosh-rapide` · 16,5 s `riser-long` · 17,5 s `impact` · 20,5 s `notification`.
 
 ## À télécharger / préparer
+- **Plans de la banque Veo JP** : P8 `public/jp-veo/p8-aeroport.mp4`, P6 `public/jp-veo/p6-route-nuit.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 - **Son à télécharger** : `sons/banque/ambiances/aeroport.mp3` · Pixabay Sound Effects, mots-clés « airport terminal ambience » (une seule fois : il resservira pour les autres vidéos).
 - **Son à télécharger** : `sons/banque/effets/moteur.mp3` · Pixabay Sound Effects, mots-clés « car engine start » (une seule fois : il resservira pour les autres vidéos).
 
@@ -729,7 +757,7 @@ Véhicule propre, chauffeur en tenue, à l'heure. Écris « JP » au +237 655 39
 1. **0,0 s** · Fond bleu nuit, trois cartes en verre qui tombent : « 3 DAYS », « 100,000 FCFA », « CAR + DRIVER ».
 2. **3,0 s** · Les cartes forment un calendrier « 29 · 30 · 31 DEC », les trois jours s'allument.
 3. **5,5 s** · Carte stylisée blanc perle, quatre pins : Kribi, Limbé, Yaoundé, West.
-4. **10,0 s** · Widget horloge qui tourne trois fois (3 jours), voiture JP en vue de dessus à côté.
+4. **10,0 s** · Widget horloge qui tourne trois fois (3 jours), pictogramme de voiture dessiné en code (forme arrondie blanche, point rouge ; jamais la photo) à côté.
 5. **13,5 s** · Trois widgets : « FAMILY », « BEACH », « NIGHT OUT ».
 6. **17,0 s** · Petite mention honnête : « Fuel not included » en petit, puis « EVERYTHING ELSE: ON US. »
 7. **19,0 s** · Fin bleu nuit : logo, « Text JP », numéro.
@@ -774,7 +802,7 @@ Text "JP": +237 655 394 028
 
 ## Déroulé
 1. **0,0 s** · POV écran dans une pièce sombre. Barre de chat générique (aucun logo de marque), le prompt se tape. Caption blanche en haut.
-2. **3,0 s** · Clic sur « Envoyer », flash, la pub démarre sur l'écran : voiture JP de nuit, phares, « RAPIDE. SÛR. CONFORTABLE. »
+2. **3,0 s** · Clic sur « Envoyer », flash, la pub démarre sur l'écran : plan Veo **P1** (arrivée de nuit), « RAPIDE. SÛR. CONFORTABLE. »
 3. **8,0 s** · Zoom avant sur l'écran jusqu'au plein cadre : 4 plans rapides de la pub (prix, logo, phares, numéro).
 4. **13,0 s** · Retour POV : textes à l'écran « NO SHOOT. » « JUST CODE. »
 5. **16,5 s** · En bas : « Quelle marque pour la prochaine ? 👇 »
@@ -785,7 +813,7 @@ Text "JP": +237 655 394 028
 - Effets : 0,0 s `frappe` + `clavier` · 3,0 s `clic` puis `impact-grave-1` · 8,0 s `whoosh-rapide` ×3 · 13,0 s `pop` ×2 · 16,5 s `notification` · 18,0 s `riser` · 19,0 s `impact`.
 
 ## À télécharger / préparer
-Rien. Tout est fait en code avec les fichiers du dépôt et la banque de sons.
+- **Plans de la banque Veo JP** : P1 `public/jp-veo/p1-arrivee-nuit.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 
 ## Légende (prête à poster)
 POV : j'ai demandé à l'IA une pub pour un chauffeur privé à Douala. Let's see 👀
@@ -852,7 +880,7 @@ Le 24 au soir, il sera trop tard pour réserver ⏳ Messe, famille, réveillon :
 - **Hook (exact) :** « The village is 5 hours away. Don't drive it tired. »
 - **À l'écran avant 1,5 s :** « THE VILLAGE IS 5 HOURS AWAY. » puis « DON'T DRIVE IT TIRED. » (« TIRED » qui se floute comme des yeux fatigués).
 - **Image 0 :** une route de nuit en plan cinématique, les lignes blanches défilent sous les phares, `impact-grave-2`.
-- **Relance à 3 s :** la route se met à onduler et se floute, puis tout redevient net d'un coup quand la voiture JP passe.
+- **Relance à 3 s :** la route se met à onduler et se floute, puis tout redevient net d'un coup sur le plan Veo **P6** (route de nuit nette, traînées de lumière).
 
 ## Voix off (à coller dans ElevenLabs)
 ```
@@ -867,8 +895,8 @@ You sleep, you call your mother, you arrive fresh.
 ## Déroulé
 1. **0,0 s** · Route de nuit, lignes blanches qui défilent sous les phares, pluie fine. « THE VILLAGE IS 5 HOURS AWAY. »
 2. **1,4 s** · « DON'T DRIVE IT TIRED. », le mot « TIRED » se floute et clignote.
-3. **3,0 s** · L'image ondule et se floute (fatigue), puis la voiture JP passe et tout redevient net.
-4. **6,5 s** · Plans serrés : mains du chauffeur sur le volant (silhouette), tableau de bord lumineux.
+3. **3,0 s** · L'image ondule et se floute (fatigue), puis coupe nette sur le plan Veo **P6**.
+4. **6,5 s** · Plan Veo **P5** : mains du chauffeur sur le volant, tableau de bord lumineux.
 5. **10,5 s** · Trois textes : « RESTED. » « PROFESSIONAL. » « FOCUSED. »
 6. **14,0 s** · Intérieur arrière, lumière douce : « YOU SLEEP. » « YOU ARRIVE FRESH. »
 7. **18,0 s** · Bloc offre « VOYAGE · 50 000 FCFA / DAY ».
@@ -879,6 +907,7 @@ You sleep, you call your mother, you arrive fresh.
 - Effets : 0,0 s `impact-grave-2` · 1,4 s `swoosh-texte` · 3,0 s `glitch-doux` puis `whoosh-cinema` · 6,5 s `moteur` · 10,5 s `pop` ×3 · 14,0 s `whoosh-lent` · 17,0 s `riser-long` · 18,0 s `impact` · 21,0 s `notification`.
 
 ## À télécharger / préparer
+- **Plans de la banque Veo JP** : P5 `public/jp-veo/p5-volant.mp4`, P6 `public/jp-veo/p6-route-nuit.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 - **Son à télécharger** : `sons/banque/effets/moteur.mp3` · Pixabay Sound Effects, mots-clés « car engine start » (une seule fois : il resservira pour les autres vidéos).
 
 ## Légende (prête à poster)
@@ -1055,7 +1084,7 @@ Cortège, navettes, retour des invités en fin de soirée.
 ## Déroulé
 1. **0,0 s** · Noir, faire-part stylisé qui s'ouvre (or discret). « MARIAGE SAMEDI ? »
 2. **1,4 s** · « YOUR GUESTS » / « DESERVE BETTER. »
-3. **3,0 s** · Cortège de 3 voitures JP en vue de dessus qui avancent en ligne.
+3. **3,0 s** · Cortège de 3 pictogrammes de voiture dessinés en code (formes blanches, points rouges) qui avancent en ligne, avec un ruban.
 4. **6,5 s** · Grille de cartes : « MARIÉS », « FAMILLE », « INVITÉS ».
 5. **11,0 s** · « PROPRES. » « EN TENUE. » mot par mot, mot barré « EN RETARD ».
 6. **14,5 s** · Trois étapes en liste : « CORTÈGE · NAVETTES · RETOUR DES INVITÉS ».
@@ -1088,7 +1117,7 @@ Mariage, dot, cérémonie ce week-end ? Your guests deserve better 💍🚗 Voit
 - **Hook (exact) :** « Cette nuit, Douala brille. Toi, profite. On conduit. »
 - **À l'écran avant 1,5 s :** « CETTE NUIT, DOUALA BRILLE. » puis « TOI, PROFITE. » et « ON CONDUIT. »
 - **Image 0 :** vue aérienne de nuit stylisée des lumières de Douala et du pont sur le Wouri, scintillement, `impact-grave-2`.
-- **Relance à 3 s :** la caméra plonge en piqué vers une rue néon et suit la voiture JP.
+- **Relance à 3 s :** la caméra plonge en piqué vers une rue néon et enchaîne sur le plan Veo **P6**.
 
 ## Voix off (à coller dans ElevenLabs)
 ```
@@ -1103,9 +1132,9 @@ Pas de verre de trop au volant. Pas de taxi à chercher à deux heures du matin.
 ## Déroulé
 1. **0,0 s** · Vue aérienne stylisée de nuit, lumières qui scintillent, le Wouri en bleu sombre. « CETTE NUIT, DOUALA BRILLE. »
 2. **1,5 s** · « TOI, PROFITE. » / « ON CONDUIT. »
-3. **3,0 s** · Plongée vers une rue néon, la voiture JP glisse sur le sol mouillé.
+3. **3,0 s** · Plongée vers une rue néon, enchaînée sur le plan Veo **P6** (route de nuit).
 4. **6,5 s** · Trois plans flous et lumineux : « RESTOS. » « CONCERTS. » « SOIRÉES. »
-5. **11,0 s** · « IL T'EMMÈNE. » « IL T'ATTEND. » « IL TE RAMÈNE. » avec la voiture sous trois angles.
+5. **11,0 s** · « IL T'EMMÈNE. » « IL T'ATTEND. » « IL TE RAMÈNE. » sur trois plans Veo différents : **P1** (arrivée), **P3** (portière), **P4** (intérieur).
 6. **16,0 s** · Horloge « 02:00 » et texte « PAS DE VERRE DE TROP AU VOLANT. »
 7. **19,5 s** · « DÉCEMBRE, C'EST FAIT POUR VIVRE. »
 8. **21,5 s** · Fin : « ÉCRIS JP », numéro, logo.
@@ -1115,6 +1144,7 @@ Pas de verre de trop au volant. Pas de taxi à chercher à deux heures du matin.
 - Effets : 0,0 s `impact-grave-2` + `scintillement` · 1,5 s `swoosh-texte` · 3,0 s `whoosh-cinema` · 6,5 s `whoosh-rapide` ×3 · 11,0 s `moteur` · 16,0 s `tick` · 18,5 s `riser-long` · 19,5 s `impact` · 21,5 s `notification`.
 
 ## À télécharger / préparer
+- **Plans de la banque Veo JP** : P1 `public/jp-veo/p1-arrivee-nuit.mp4`, P3 `public/jp-veo/p3-portiere.mp4`, P4 `public/jp-veo/p4-interieur.mp4`, P6 `public/jp-veo/p6-route-nuit.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 - **Son à télécharger** : `sons/banque/effets/moteur.mp3` · Pixabay Sound Effects, mots-clés « car engine start » (une seule fois : il resservira pour les autres vidéos).
 
 ## Légende (prête à poster)
@@ -1229,7 +1259,7 @@ Aéroport de Douala : 8 000 FCFA, prix fixe annoncé à l'avance ✈️ No stres
 - **Hook (exact) :** « Ce que tu ne vois pas avant chaque course JP. »
 - **À l'écran avant 1,5 s :** caption fixe « Ce que tu ne vois pas avant chaque course JP 👀 » dite dès l'image 0, avec une liste qui commence à s'écrire.
 - **Image 0 :** fond clair éditorial, une liste à puces apparaît déjà avec « 06:30 · lavage » coché, `impact-grave-1`.
-- **Relance à 3 s :** la liste s'allonge d'un coup et une affiche noir et blanc de la voiture avec un disque rouge apparaît à côté.
+- **Relance à 3 s :** la liste s'allonge d'un coup et une affiche noir et blanc (image fixe tirée du plan Veo **P1**) avec un disque rouge apparaît à côté.
 
 ## Voix off (à coller dans ElevenLabs)
 ```
@@ -1243,10 +1273,10 @@ Le chauffeur vérifie l'itinéraire et part en avance.
 
 ## Déroulé
 1. **0,0 s** · Fond clair, typo éditoriale, caption en haut. Liste « 06:30 · LAVAGE ✓ ».
-2. **3,0 s** · Affiche noir et blanc de la voiture JP avec un disque rouge derrière (style affiche).
+2. **3,0 s** · Affiche noir et blanc : image fixe du plan Veo **P1** passée en N&B, disque rouge derrière (style affiche).
 3. **5,0 s** · La liste s'allonge à chaque phrase : « CLIM ✓ », « WI-FI ✓ », « PNEUS ✓ », « ITINÉRAIRE ✓ », « DÉPART EN AVANCE ✓ ».
 4. **13,0 s** · Gros plan affiche : horloge qui avance, « 15 MIN D'AVANCE ».
-5. **16,5 s** · « TOI, TU VOIS JUSTE ÇA : » puis la voiture arrive, propre, phares allumés.
+5. **16,5 s** · « TOI, TU VOIS JUSTE ÇA : » puis le plan Veo **P1** en couleur : la voiture arrive, propre, phares allumés.
 6. **20,5 s** · Fin : logo, numéro, question « Tu savais ? 👇 ».
 
 ## Sons
@@ -1254,7 +1284,7 @@ Le chauffeur vérifie l'itinéraire et part en avance.
 - Effets : 0,0 s `impact-grave-1` + `succes` · 3,0 s `papier` · 5,0 s `succes` à chaque coche · 13,0 s `tick` · 16,5 s `whoosh-lent` + `scintillement` · 19,5 s `riser` · 20,5 s `impact`.
 
 ## À télécharger / préparer
-Rien. Tout est fait en code avec les fichiers du dépôt et la banque de sons.
+- **Plans de la banque Veo JP** : P1 `public/jp-veo/p1-arrivee-nuit.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 
 ## Légende (prête à poster)
 Ce que tu ne vois pas avant chaque course JP 👀 Voiture lavée, clim et Wi-Fi vérifiés, chauffeur parti en avance.
@@ -1321,7 +1351,7 @@ Text "JP": +237 655 394 028
 - **Hook (exact) :** « Kribi. La plage. Le 1er janvier. Without driving back tired. »
 - **À l'écran avant 1,5 s :** « KRIBI. » « LA PLAGE. » « LE 1ER JANVIER. » mot par plan, puis « WITHOUT DRIVING BACK TIRED. »
 - **Image 0 :** plan cinématique d'une plage au lever du soleil, vagues au ralenti, `impact-grave-2`.
-- **Relance à 3 s :** cut sec vers la voiture JP sur la route côtière, phares dans la lumière dorée.
+- **Relance à 3 s :** cut sec vers le plan Veo **P7** (route côtière, lumière dorée).
 
 ## Voix off (à coller dans ElevenLabs)
 ```
@@ -1336,8 +1366,8 @@ Trois jours, voiture et chauffeur : cent mille francs.
 ## Déroulé
 1. **0,0 s** · Plage de Kribi stylisée au lever du soleil, vagues au ralenti. « KRIBI. »
 2. **0,8 s** · « LA PLAGE. » puis « LE 1ER JANVIER. » puis « WITHOUT DRIVING BACK TIRED. »
-3. **3,0 s** · Cut : voiture JP sur la route côtière, lumière dorée, reflets.
-4. **7,0 s** · Plans serrés : phares, logo, roue, sable qui vole légèrement.
+3. **3,0 s** · Cut : plan Veo **P7** (route côtière, lumière dorée).
+4. **7,0 s** · Suite du plan **P7**, recadrée en trois plans serrés (route, mer, palmiers), légères étincelles ajoutées.
 5. **11,0 s** · « YOU REST. » / « HE DRIVES. » sur l'intérieur arrière, lumière douce.
 6. **15,5 s** · Bloc offre « 3 JOURS · VOITURE + CHAUFFEUR · 100 000 FCFA ».
 7. **20,0 s** · « COMMENCE L'ANNÉE REPOSÉ. » avec étincelles.
@@ -1348,6 +1378,7 @@ Trois jours, voiture et chauffeur : cent mille francs.
 - Effets : 0,0 s `impact-grave-2` · 0,8 / 1,5 s `swoosh-texte` · 3,0 s `whoosh-cinema` + `moteur` · 7,0 s `scintillement` · 11,0 s `whoosh-lent` · 14,5 s `riser-long` · 15,5 s `impact` · 20,0 s `etincelle` · 23,0 s `notification`.
 
 ## À télécharger / préparer
+- **Plans de la banque Veo JP** : P7 `public/jp-veo/p7-route-cotiere.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 - **Son à télécharger** : `sons/banque/effets/moteur.mp3` · Pixabay Sound Effects, mots-clés « car engine start » (une seule fois : il resservira pour les autres vidéos).
 - **Vidéo à générer sur Veo** → enregistre-la sous `public/jp-27/kribi.mp4` :
   > Vertical 9:16, cinematic sunrise on a tropical beach in Kribi, Cameroon, calm waves rolling in slow motion, golden light, palm trees silhouettes, a few confetti and party remnants on the sand suggesting New Year's morning, no people faces, no text, slow forward dolly, 5 seconds.
@@ -1417,7 +1448,7 @@ Ta maman arrive du village pour les fêtes ? Envoie juste son heure ❤️ Le ch
 - **Hook (exact) :** « Your Christmas Day, in 4 stops. »
 - **À l'écran avant 1,5 s :** « YOUR CHRISTMAS DAY, » puis « IN 4 STOPS. » avec quatre pastilles numérotées qui apparaissent.
 - **Image 0 :** carte stylisée blanc perle avec 4 pins numérotés qui tombent, `impact-grave-2`.
-- **Relance à 3 s :** la ligne de trajet relie les 4 pins d'un seul coup et la voiture JP part du pin 1.
+- **Relance à 3 s :** la ligne de trajet relie les 4 pins d'un seul coup et un pictogramme de voiture dessiné en code (forme arrondie blanche, point rouge ; jamais la photo) part du pin 1.
 
 ## Voix off (à coller dans ElevenLabs)
 ```
@@ -1431,7 +1462,7 @@ Ta maman arrive du village pour les fêtes ? Envoie juste son heure ❤️ Le ch
 ## Déroulé
 1. **0,0 s** · Carte blanc perle de Douala stylisée, 4 pins numérotés. « YOUR CHRISTMAS DAY, »
 2. **1,4 s** · « IN 4 STOPS. » dans une pilule bleu roi.
-3. **3,0 s** · Ligne de trajet qui relie les pins, voiture JP qui part.
+3. **3,0 s** · Ligne de trajet qui relie les pins, le pictogramme de voiture part.
 4. **5,0 s** · Arrêt 1 : widget « CHURCH · 9:00 » (icône église). Arrêt 2 : « FAMILY · 12:00 ». Arrêt 3 : « LUNCH · 15:00 ». Arrêt 4 : « HOME · 20:00 ». Chaque widget se coche.
 5. **15,0 s** · « ONE DRIVER. » / « ALL DAY. » avec horloge qui tourne.
 6. **19,0 s** · « YOU JUST ENJOY CHRISTMAS. » avec étincelles et une petite guirlande lumineuse.
@@ -1556,7 +1587,7 @@ Ce soir, c'est le réveillon 🎄 Trinque, danse, ris… et laisse un chauffeur 
 - **Hook (exact) :** « Christmas Eve. Midnight mass. Your ride is outside. »
 - **À l'écran avant 1,5 s :** « CHRISTMAS EVE. » « MIDNIGHT MASS. » puis « YOUR RIDE IS OUTSIDE. »
 - **Image 0 :** façade d'église stylisée la nuit, vitraux lumineux, une horloge qui marque 23:45, `impact-grave-2`.
-- **Relance à 3 s :** les cloches sonnent, la caméra recule et révèle la voiture JP garée devant, phares allumés.
+- **Relance à 3 s :** les cloches sonnent, coupe sur le plan Veo **P1** : la voiture arrive devant, phares allumés.
 
 ## Voix off (à coller dans ElevenLabs)
 ```
@@ -1570,8 +1601,8 @@ Ce soir, c'est le réveillon 🎄 Trinque, danse, ris… et laisse un chauffeur 
 ## Déroulé
 1. **0,0 s** · Nuit, façade d'église stylisée, vitraux lumineux, horloge « 23:45 ». « CHRISTMAS EVE. »
 2. **1,2 s** · « MIDNIGHT MASS. » / « YOUR RIDE IS OUTSIDE. »
-3. **3,0 s** · La caméra recule, la voiture JP garée devant, phares, sol mouillé.
-4. **7,0 s** · Plans serrés : portière ouverte, lumière chaude, reflet des vitraux sur la carrosserie.
+3. **3,0 s** · Plan Veo **P1** (fin du plan : voiture arrêtée, phares, sol mouillé), étalonnage chaud, reflets de vitraux ajoutés en code.
+4. **7,0 s** · Plan Veo **P3** : portière ouverte, lumière chaude.
 5. **12,0 s** · « DROPS YOU AT THE DOOR. » / « WAITS AFTER MASS. »
 6. **17,0 s** · « MERRY CHRISTMAS. » en lettres fines avec étincelles.
 7. **20,5 s** · Fin : « TEXT JP », numéro, logo.
@@ -1581,6 +1612,7 @@ Ce soir, c'est le réveillon 🎄 Trinque, danse, ris… et laisse un chauffeur 
 - Effets : 0,0 s `impact-grave-2` · 1,2 s `swoosh-texte` · 3,0 s `cloches` + `whoosh-lent` · 7,0 s `portiere` · 12,0 s `swoosh-texte` · 16,0 s `riser-long` · 17,0 s `etincelle` + `grelots` · 20,5 s `notification`.
 
 ## À télécharger / préparer
+- **Plans de la banque Veo JP** : P1 `public/jp-veo/p1-arrivee-nuit.mp4`, P3 `public/jp-veo/p3-portiere.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 - **Son à télécharger** : `sons/banque/ambiances/cloches.mp3` · Pixabay Sound Effects, mots-clés « church bells » (une seule fois : il resservira pour les autres vidéos).
 - **Son à télécharger** : `sons/banque/effets/portiere.mp3` · Pixabay Sound Effects, mots-clés « car door close » (une seule fois : il resservira pour les autres vidéos).
 - **Son à télécharger** : `sons/banque/effets/grelots.mp3` · Pixabay Sound Effects, mots-clés « sleigh bells » (une seule fois : il resservira pour les autres vidéos).
@@ -1666,7 +1698,7 @@ Besoin de bouger aujourd'hui ? Écris « JP » au +237 655 394 028.
 1. **0,0 s** · Blanc perle, calendrier « 25 DÉC ». « NOËL EN FAMILLE ? »
 2. **1,4 s** · « 1 VOITURE · 4 VISITES · 0 STRESS. » chiffres géants en bleu roi, le 0 avec un point rouge.
 3. **3,0 s** · Carte stylisée, 4 pins : « PARENTS », « TANTE », « COUSINS », « MAISON ».
-4. **6,5 s** · La voiture JP suit le trajet, chaque pin se coche.
+4. **6,5 s** · Le pictogramme de voiture suit le trajet, chaque pin se coche.
 5. **13,0 s** · Widget « IL T'ATTEND À CHAQUE ARRÊT » avec horloge.
 6. **16,5 s** · « TOI, TU DISTRIBUES LES CADEAUX. » avec petits cadeaux 3D qui sautent.
 7. **19,5 s** · Fin bleu nuit : logo, numéro.
@@ -1715,7 +1747,7 @@ Number one: driving home after a party when you should not.
 2. **3,0 s** · Liste qui s'allonge : « #3 · TRAFFIC THAT NEVER ENDS » (icône voitures en file).
 3. **7,0 s** · « #2 · NO PARKING. ANYWHERE. » (panneau P barré).
 4. **11,0 s** · « #1 · DRIVING HOME AFTER A PARTY » (volant barré en rouge).
-5. **15,5 s** · Les trois lignes se barrent ensemble, « THE FIX: » puis la voiture JP en affiche noir et blanc avec le disque rouge.
+5. **15,5 s** · Les trois lignes se barrent ensemble, « THE FIX: » puis une affiche noir et blanc (image fixe du plan Veo **P2**, phare en macro) avec le disque rouge.
 6. **20,5 s** · Fin : logo, numéro, « Which one is the worst for you? 👇 ».
 
 ## Sons
@@ -1723,7 +1755,7 @@ Number one: driving home after a party when you should not.
 - Effets : 0,0 s `impact-grave-1` · 3,0 / 7,0 / 11,0 s `papier` + `pop` · 15,5 s `erreur` ×3 puis `whoosh-lent` · 19,5 s `riser` · 20,5 s `impact`.
 
 ## À télécharger / préparer
-Rien. Tout est fait en code avec les fichiers du dépôt et la banque de sons.
+- **Plans de la banque Veo JP** : P2 `public/jp-veo/p2-phares.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 
 ## Légende (prête à poster)
 The 3 worst things about December in Douala 😩 Traffic, parking, and driving home when you shouldn't. One fix: a JP driver.
@@ -1789,7 +1821,7 @@ Entre Noël et le Nouvel An, tout Douala bouge. Be ready 🔥 À l'heure, à la 
 ## Hook (0 à 3 s)
 - **Hook (exact) :** « Les phares. La nuit. La route de Limbé. »
 - **À l'écran avant 1,5 s :** « LES PHARES. » « LA NUIT. » « LA ROUTE DE LIMBÉ. » un mot par plan, en majuscules condensées.
-- **Image 0 :** gros plan des phares de la voiture JP qui s'allument dans le noir total, `impact-grave-2` + `moteur`.
+- **Image 0 :** plan Veo **P2** : phare qui s'allume dans le noir total, `impact-grave-2` + `moteur`.
 - **Relance à 3 s :** la caméra recule à toute vitesse et révèle la route de nuit qui serpente vers la mer.
 
 ## Voix off (à coller dans ElevenLabs)
@@ -1803,11 +1835,11 @@ Cinquante mille francs la journée, voiture et chauffeur.
 ```
 
 ## Déroulé
-1. **0,0 s** · Noir total, phares qui s'allument en gros plan. « LES PHARES. »
+1. **0,0 s** · Noir total, plan Veo **P2** (phare qui s'allume, version plus courte et plus froide qu'en vidéo 7). « LES PHARES. »
 2. **0,9 s** · « LA NUIT. » puis « LA ROUTE DE LIMBÉ. »
 3. **3,0 s** · Recul rapide : route de nuit qui serpente, reflets, lumières au loin.
 4. **6,5 s** · Plans larges stylisés : mer sombre, sable noir, silhouette du mont Cameroun.
-5. **11,0 s** · Plans serrés : roue dans un virage, mains du chauffeur, tableau de bord.
+5. **11,0 s** · Plan Veo **P5** : mains du chauffeur, tableau de bord.
 6. **15,5 s** · Bloc offre « VOYAGE · 50 000 FCFA / JOUR ».
 7. **20,0 s** · « LE NOUVEL AN AU BORD DE LA MER. » avec étincelles.
 8. **23,0 s** · Fin : « ÉCRIS JP », numéro, logo.
@@ -1817,6 +1849,7 @@ Cinquante mille francs la journée, voiture et chauffeur.
 - Effets : 0,0 s `impact-grave-2` + `moteur` · 0,9 / 1,6 s `swoosh-texte` · 3,0 s `whoosh-cinema` · 6,5 s `vent-doux` · 11,0 s `whoosh-lent` · 14,5 s `riser-long` · 15,5 s `impact` · 20,0 s `etincelle` · 23,0 s `notification`.
 
 ## À télécharger / préparer
+- **Plans de la banque Veo JP** : P2 `public/jp-veo/p2-phares.mp4`, P5 `public/jp-veo/p5-volant.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 - **Son à télécharger** : `sons/banque/effets/moteur.mp3` · Pixabay Sound Effects, mots-clés « car engine start » (une seule fois : il resservira pour les autres vidéos).
 - **Vidéo à générer sur Veo** → enregistre-la sous `public/jp-37/route-limbe.mp4` :
   > Vertical 9:16, cinematic night drive on a winding coastal road near Limbe, Cameroon, a black premium sedan with bright headlights, the dark ocean on one side, black volcanic sand beach, mountain silhouette in the distance under a starry sky, light reflections on wet road, drone tracking shot from behind, no text, no logos, 6 seconds.
@@ -1948,7 +1981,7 @@ Trois heures : retour à la maison, en sécurité.
 1. **0,0 s** · POV écran dans le noir, la pub JP en accéléré. Caption blanche en haut.
 2. **3,0 s** · Rembobinage en accéléré (lignes de glitch), puis texte du prompt en une ligne : « Une pub premium de nuit pour un chauffeur privé à Douala ».
 3. **7,0 s** · Écran partagé : réglages (courbes d'animation, onde sonore) à gauche, résultat à droite.
-4. **11,0 s** · « REGARDE. » puis plein écran sur la pub : 4 plans forts (phares, logo, prix, numéro).
+4. **11,0 s** · « REGARDE. » puis plein écran sur la pub : 4 plans forts (phare **P2**, logo, prix, numéro).
 5. **17,0 s** · Retour POV, en bas : « Tu veux le prompt ? 👇 »
 6. **19,0 s** · Fin plein écran : logo, numéro.
 
@@ -1957,7 +1990,7 @@ Trois heures : retour à la maison, en sécurité.
 - Effets : 0,0 s `glitch-2` · 3,0 s `glitch-3` + `frappe` · 7,0 s `toggle` ×2 · 11,0 s `impact-grave-1` + `whoosh-rapide` ×3 · 17,0 s `notification` · 18,0 s `riser` · 19,0 s `impact`.
 
 ## À télécharger / préparer
-Rien. Tout est fait en code avec les fichiers du dépôt et la banque de sons.
+- **Plans de la banque Veo JP** : P2 `public/jp-veo/p2-phares.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 
 ## Légende (prête à poster)
 On a fait une pub en un seul prompt… voici le résultat 😳 Tu veux le prompt ? Dis-le en commentaire.
@@ -2024,7 +2057,7 @@ Text "JP": +237 655 394 028
 - **Hook (exact) :** « Minuit. Feux d'artifice. And a driver waiting. »
 - **À l'écran avant 1,5 s :** « MINUIT. » « FEUX D'ARTIFICE. » puis « AND A DRIVER WAITING. »
 - **Image 0 :** explosion de feu d'artifice au-dessus des toits de Douala la nuit, `feux-artifice` + `impact-grave-2`.
-- **Relance à 3 s :** la caméra descend des feux d'artifice vers la rue et la voiture JP qui attend, reflets colorés sur la carrosserie.
+- **Relance à 3 s :** la caméra descend des feux d'artifice et coupe sur le plan Veo **P4** : intérieur arrière, feux d'artifice qui se reflètent dans la vitre.
 
 ## Voix off (à coller dans ElevenLabs)
 ```
@@ -2038,8 +2071,8 @@ Text "JP": +237 655 394 028
 ## Déroulé
 1. **0,0 s** · Feu d'artifice au-dessus des toits de Douala la nuit. « MINUIT. »
 2. **1,0 s** · « FEUX D'ARTIFICE. » puis « AND A DRIVER WAITING. »
-3. **3,0 s** · Descente vers la rue, la voiture JP attend, reflets colorés des feux sur la carrosserie mouillée.
-4. **7,0 s** · Plans serrés : phares, reflets, gerbes qui se reflètent sur le pare-brise.
+3. **3,0 s** · Plan Veo **P4** (intérieur arrière), gerbes colorées ajoutées en code dans la vitre.
+4. **7,0 s** · Retour au plan `feux-douala.mp4`, plus serré, gerbes qui éclatent.
 5. **11,5 s** · « QUAND C'EST FINI, » / « IL T'ATTEND EN BAS. »
 6. **16,0 s** · « 2027 COMMENCE BIEN. » / « ET EN SÉCURITÉ. »
 7. **20,5 s** · Fin : « ÉCRIS JP », numéro, logo.
@@ -2049,6 +2082,7 @@ Text "JP": +237 655 394 028
 - Effets : 0,0 s `feux-artifice` + `impact-grave-2` · 1,0 s `swoosh-texte` · 3,0 s `whoosh-cinema` · 7,0 s `scintillement` · 11,5 s `swoosh-texte` · 15,0 s `riser-long` · 16,0 s `impact` + `feux-artifice` · 20,5 s `notification`.
 
 ## À télécharger / préparer
+- **Plans de la banque Veo JP** : P4 `public/jp-veo/p4-interieur.mp4`. À générer une seule fois (prompts dans `decembre/PLANS-VEO.md`), ils resservent dans d'autres vidéos.
 - **Son à télécharger** : `sons/banque/effets/feux-artifice.mp3` · Pixabay Sound Effects, mots-clés « fireworks » (une seule fois : il resservira pour les autres vidéos).
 - **Vidéo à générer sur Veo** → enregistre-la sous `public/jp-42/feux-douala.mp4` :
   > Vertical 9:16, New Year's Eve midnight over an African coastal city skyline at night (Douala, Cameroon), colorful fireworks bursting above rooftops and a long bridge over a river, reflections on the water, slow camera tilt down toward a quiet wet street, cinematic, no text, no logos, 6 seconds.
@@ -2163,7 +2197,7 @@ See you in 2027. Text "JP": +237 655 394 028
 - **Hook (exact) :** « Bonne année 2027. Happy New Year from JP. »
 - **À l'écran avant 1,5 s :** « BONNE ANNÉE 2027. » en lettres lumineuses, puis « HAPPY NEW YEAR FROM JP. »
 - **Image 0 :** compte à rebours « 3 · 2 · 1 » qui claque en plein écran, puis explosion de lumière, `impact-grave-1` + `feux-artifice`.
-- **Relance à 3 s :** la voiture JP traverse l'écran sous une pluie d'étincelles et dévoile « 2027 ».
+- **Relance à 3 s :** une silhouette de voiture dessinée au trait de lumière traverse l'écran sous une pluie d'étincelles et dévoile « 2027 ».
 
 ## Voix off (à coller dans ElevenLabs)
 ```
@@ -2177,7 +2211,7 @@ See you in 2027. Text "JP": +237 655 394 028
 ## Déroulé
 1. **0,0 s** · Noir, « 3 · 2 · 1 » qui claque, explosion de lumière.
 2. **1,2 s** · « BONNE ANNÉE 2027. » puis « HAPPY NEW YEAR FROM JP. »
-3. **3,0 s** · La voiture JP traverse l'écran sous des étincelles, révèle « 2027 » géant.
+3. **3,0 s** · Silhouette de voiture dessinée au trait de lumière (blanc + rouge) qui traverse l'écran, révèle « 2027 » géant.
 4. **7,0 s** · « MERCI POUR CETTE ANNÉE. » / « THANK YOU FOR EVERY RIDE. »
 5. **11,0 s** · Slogan « RAPIDE. SÛR. CONFORTABLE. » qui s'écrit.
 6. **14,5 s** · « QUE 2027 TE MÈNE LOIN. » avec une route lumineuse qui file vers l'horizon.
