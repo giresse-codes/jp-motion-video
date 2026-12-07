@@ -12,8 +12,9 @@ Tous les sons que Giresse a déjà téléchargés (Pixabay, licence libre, usage
 | `cinematique.mp3` | 2 min 02 | Nappes graves, montée, gros impact | Cinéma 3D nuit, voiture, aéroport |
 | `chaleureux.mp3` | 2 min 20 | Doux, lumineux | Routes, voyages, plage, bilan de l'année |
 | `ludique.mp3` | 2 min 07 | Léger, rebondissant | Quiz, conseils, coulisses, engagement |
+| `noel-swing.mp3` | 0 min 23 | Swing jazzy de Noël, grelots, fin en logo | Vœux et Noël (à boucler ou croiser au-delà de 23 s) |
 
-Option décembre (à télécharger UNE fois si tu veux une touche de fêtes, sinon `afro-premium`) : `noel-afro.mp3`, mots-clés Pixabay Music `christmas afrobeat` ou `christmas upbeat`.
+Option décembre : `noel-swing.mp3` (Pixabay, « jazzy holiday mood, logo version »), à la place de l'ancien `noel-afro.mp3` prévu au départ.
 
 ## Effets (`effets/`) : règles fixes
 
@@ -52,21 +53,22 @@ Option décembre (à télécharger UNE fois si tu veux une touche de fêtes, sin
 | `vent-doux.mp3` | Route de voyage, ouverture calme |
 | `magie-lumiere.mp3` | Vœux de Noël et du Nouvel An, logo qui brille |
 | `logo-reveal.mp3` | Révélation finale du logo (vidéos spéciales) |
+| `aeroport.mp3` | Hall d'aéroport, annonces (JP : vidéos aéroport, diaspora) |
+| `cloches.mp3` | Cloches d'église (messe de minuit, Noël) |
 
 ## Mixage (identique pour toutes les vidéos)
 
 Voix 100 % · musique 35 % sans voix, 18 % sous la voix (baisse et remontée en 0,2 s) · effets 55 à 75 % · ambiances 20 à 25 %. Aucun effet ne couvre un mot de la voix. Mix final normalisé à **-14 LUFS** (niveau TikTok). Avant chaque rendu, écrire `sons.md` dans le dossier de la vidéo (temps, effet, ce qui se passe).
 
-## Pack de Noël (à télécharger UNE seule fois sur Pixabay, puis à déposer ici)
+## Pack de Noël (reçu le 7 décembre 2026, classé)
 
-| Fichier | Site | Mots-clés | Pour |
+| Fichier | Source Pixabay | Durée | Pour |
 |---|---|---|---|
-| `musiques/noel-afro.mp3` | Pixabay Music | christmas afrobeat (sinon christmas upbeat) | Vidéos de vœux et de Noël |
-| `effets/grelots.mp3` | Pixabay Sound Effects | sleigh bells | Touches de Noël, cadeaux |
-| `effets/feux-artifice.mp3` | Pixabay Sound Effects | fireworks | 31 décembre, Nouvel An |
-| `ambiances/aeroport.mp3` | Pixabay Sound Effects | airport terminal ambience | JP : vidéos aéroport |
-| `effets/moteur.mp3` | Pixabay Sound Effects | car engine start | JP : voiture qui démarre |
-| `effets/portiere.mp3` | Pixabay Sound Effects | car door close | JP : portière |
-| `ambiances/cloches.mp3` | Pixabay Sound Effects | church bells | JP : messe de minuit |
+| `musiques/noel-swing.mp3` | bombinsound, « jazzy holiday mood (logo version) » | 23 s | Vidéos de vœux et de Noël |
+| `effets/grelots.mp3` | dragon-studio, « christmas sleigh bells jingling » | 2,8 s | Touches de Noël, cadeaux |
+| `effets/feux-artifice.mp3` | freesound_community, « fireworks 29629 » | 36 s (1re détonation à 0,4 s) | 31 décembre, Nouvel An |
+| `effets/portiere.mp3` | freesound_community, « car door close 6929 » | 0,6 s | JP : portière |
+| `ambiances/aeroport.mp3` | soundreality, « airport connection » | 25 s | JP : vidéos aéroport |
+| `ambiances/cloches.mp3` | jasonlee3071, « church bells » | 9,6 s | JP : messe de minuit |
 
-Si un de ces fichiers manque, la vidéo utilise la solution de repli indiquée dans sa fiche (par exemple `afro-premium.mp3` à la place de `noel-afro.mp3`).
+**Encore à télécharger** : `effets/moteur.mp3` (Pixabay Sound Effects, mots-clés « car engine start »), pour les JP 2, 7, 17, 22, 37… En attendant, repli : `whoosh-lent` + `impact-grave-2`.

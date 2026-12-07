@@ -13,7 +13,7 @@ Chaque vidéo contient : le hook, la voix off à coller dans ElevenLabs, le dér
 
 | Fichier à créer | Site | Mots-clés |
 |---|---|---|
-| `sons/banque/musiques/noel-afro.mp3` | Pixabay Music | christmas afrobeat (sinon : christmas upbeat) |
+| `sons/banque/musiques/noel-swing.mp3` | Pixabay Music | christmas afrobeat (sinon : christmas upbeat) |
 | `sons/banque/effets/grelots.mp3` | Pixabay Sound Effects | sleigh bells |
 | `sons/banque/effets/feux-artifice.mp3` | Pixabay Sound Effects | fireworks |
 | `sons/banque/ambiances/aeroport.mp3` | Pixabay Sound Effects | airport terminal ambience |
@@ -163,9 +163,9 @@ Air-conditioned car. Bags in the trunk. Straight home.
 - Effets : 0,0 s `impact-grave-2` · 1,2 s `swoosh-texte` · 3,0 s `whoosh-lent` · 6,0 s `moteur` puis `scintillement` · 12,0 s `portiere` · 14,5 s `riser-long` · 16,0 s `tick` puis `impact` · 20,0 s `notification`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/ambiances/aeroport.mp3` · Pixabay Sound Effects, mots-clés « airport terminal ambience » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/ambiances/aeroport.mp3` (déjà dans la banque).
 - **Son à télécharger** : `sons/banque/effets/moteur.mp3` · Pixabay Sound Effects, mots-clés « car engine start » (une seule fois : il resservira pour les autres vidéos).
-- **Son à télécharger** : `sons/banque/effets/portiere.mp3` · Pixabay Sound Effects, mots-clés « car door close » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/effets/portiere.mp3` (déjà dans la banque).
 - **Vidéo à générer sur Veo** → enregistre-la sous `public/jp-2/arrivee.mp4` :
   > Vertical 9:16, cinematic night shot outside Douala international airport, light rain, wet asphalt reflecting warm and red lights, a black premium sedan slowly pulls up to the curb, headlights on, a smiling chauffeur in a dark suit steps out holding a white welcome sign, shallow depth of field, slow dolly-in, no text, no logos, 6 seconds.
 
@@ -357,7 +357,7 @@ Need a private driver in Douala? Text "JP": +237 655 394 028
 - Effets : 0,0 s `impact-grave-1` · 1,3 s `swoosh-texte` puis `erreur` (TAXI barré) · 3,0 s `portiere` (ou `whoosh-lent`) · 4,5 s `toggle` ×3 · 9,0 s `tick` · 12,0 s `swoosh-texte` · 15,5 s `bass-drop` · 17,5 s `riser` · 18,5 s `impact`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/effets/portiere.mp3` · Pixabay Sound Effects, mots-clés « car door close » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/effets/portiere.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 4 000 FCFA l'heure… and the driver opens your door 🚪✨ Clim, Wi-Fi, écran, chauffeur pro.
@@ -406,7 +406,7 @@ Il te ramène chez toi. En sécurité.
 
 ## À télécharger / préparer
 - **Son à télécharger** : `sons/banque/effets/moteur.mp3` · Pixabay Sound Effects, mots-clés « car engine start » (une seule fois : il resservira pour les autres vidéos).
-- **Son à télécharger** : `sons/banque/effets/portiere.mp3` · Pixabay Sound Effects, mots-clés « car door close » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/effets/portiere.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 La fête est finie… et toi, tu rentres comment ? 🌙 Ton chauffeur JP t'attend devant la porte et te ramène en sécurité.
@@ -448,12 +448,12 @@ Bags in the trunk. Next shop. Then home.
 7. **16,5 s** · Fin : bouton « Text JP » qui pulse, numéro, logo.
 
 ## Sons
-- Musique : `minimal-tech.mp3` (ou `noel-afro.mp3` si téléchargée).
+- Musique : `minimal-tech.mp3` (ou `noel-swing.mp3`).
 - Effets : 0,0 s `impact-grave-1` · 0,8 s `succes` (coches) · 1,4 s `erreur` · 3,0 s `frappe` puis `ping` · 6,0 s `tick` · 10,0 s `pop` ×3 + `grelots` léger · 13,5 s `tick` puis `impact` · 16,5 s `notification`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/effets/grelots.mp3` · Pixabay Sound Effects, mots-clés « sleigh bells » (une seule fois : il resservira pour les autres vidéos).
-- **Son à télécharger** : `sons/banque/musiques/noel-afro.mp3` · Pixabay Music, mots-clés « christmas afrobeat (sinon : christmas upbeat) » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/effets/grelots.mp3` (déjà dans la banque).
+- **Musique de Noël** : `sons/banque/musiques/noel-swing.mp3` (déjà dans la banque, swing de Noël de 23 s : la boucler ou la croiser si la vidéo est plus longue).
 
 ## Légende (prête à poster)
 Christmas shopping in Akwa? Don't park, just text 🎁 Your JP driver waits while you shop.
@@ -639,11 +639,11 @@ Airport Comfort: dix mille francs.
 8. **20,5 s** · Fin : « ÉCRIS JP », numéro, logo.
 
 ## Sons
-- Musique : `cinematique.mp3` (ou `noel-afro.mp3` pour une version plus festive) + ambiance `aeroport.mp3` à 20 %.
+- Musique : `cinematique.mp3` (ou `noel-swing.mp3` pour une version plus festive) + ambiance `aeroport.mp3` à 20 %.
 - Effets : 0,0 s `impact-grave-2` + `whoosh-cinema` · 1,3 s `swoosh-texte` · 3,0 s `whoosh-lent` · 6,5 s `etincelle` · 10,5 s `pop` ×3 · 14,0 s `moteur` + `whoosh-rapide` · 16,5 s `riser-long` · 17,5 s `impact` · 20,5 s `notification`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/ambiances/aeroport.mp3` · Pixabay Sound Effects, mots-clés « airport terminal ambience » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/ambiances/aeroport.mp3` (déjà dans la banque).
 - **Son à télécharger** : `sons/banque/effets/moteur.mp3` · Pixabay Sound Effects, mots-clés « car engine start » (une seule fois : il resservira pour les autres vidéos).
 
 ## Légende (prête à poster)
@@ -1208,7 +1208,7 @@ Wi-Fi. A/C. Music. And you didn't drive 🎶❄️ That's JP Comfort.
 - Effets : 0,0 s `impact-grave-2` + `whoosh-rapide` · 1,4 s `tick` puis `impact` · 3,0 s `papier` puis `whoosh-lent` · 6,0 s `succes` · 10,0 s `pop` ×3 · 14,0 s `pop` ×2 · 18,5 s `riser` · 19,5 s `impact`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/ambiances/aeroport.mp3` · Pixabay Sound Effects, mots-clés « airport terminal ambience » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/ambiances/aeroport.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 Aéroport de Douala : 8 000 FCFA, prix fixe annoncé à l'avance ✈️ No stress, pas de négociation.
@@ -1300,7 +1300,7 @@ Réserve : écris « JP » au +237 655 394 028.
 - Effets : 0,0 s `impact-grave-1` · 1,4 s `tick` · 3,0 s `erreur` + `whoosh-rapide` · 5,0 s `pop` ×3 + `grelots` léger · 9,5 s `bass-drop` · 13,0 s `succes` · 15,5 s `riser` · 16,5 s `impact`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/effets/grelots.mp3` · Pixabay Sound Effects, mots-clés « sleigh bells » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/effets/grelots.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 4 days left before Christmas 🎄 Midnight mass, family dinner, gifts: book your driver for the 24th and 25th now.
@@ -1392,7 +1392,7 @@ Kribi, la plage, le 1er janvier… sans te fatiguer au volant au retour 🌅 3 j
 7. **19,0 s** · Fin : bouton « Écris JP » qui pulse, numéro, logo.
 
 ## Sons
-- Musique : `afro-premium.mp3` (ou `noel-afro.mp3`).
+- Musique : `afro-premium.mp3` (ou `noel-swing.mp3`).
 - Effets : 0,0 s `impact-grave-1` + `notification` · 1,4 s `swoosh-texte` · 3,0 s `tick` · 5,5 s `frappe`, `ping`, `succes` · 10,0 s `pop` ×3 · 15,0 s `carillon` · 18,0 s `riser` · 19,0 s `impact`.
 
 ## À télécharger / préparer
@@ -1438,12 +1438,12 @@ Ta maman arrive du village pour les fêtes ? Envoie juste son heure ❤️ Le ch
 7. **21,5 s** · Fin bleu nuit : logo, numéro.
 
 ## Sons
-- Musique : `noel-afro.mp3` si téléchargée, sinon `chaleureux.mp3`.
+- Musique : `noel-swing.mp3`, sinon `chaleureux.mp3`.
 - Effets : 0,0 s `impact-grave-2` + `pop` ×4 · 1,4 s `swoosh-texte` · 3,0 s `whoosh-lent` · 5 / 7,5 / 10 / 12,5 s `succes` · 15,0 s `tick` · 19,0 s `grelots` + `etincelle` · 20,5 s `riser` · 21,5 s `impact`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/musiques/noel-afro.mp3` · Pixabay Music, mots-clés « christmas afrobeat (sinon : christmas upbeat) » (une seule fois : il resservira pour les autres vidéos).
-- **Son à télécharger** : `sons/banque/effets/grelots.mp3` · Pixabay Sound Effects, mots-clés « sleigh bells » (une seule fois : il resservira pour les autres vidéos).
+- **Musique de Noël** : `sons/banque/musiques/noel-swing.mp3` (déjà dans la banque, swing de Noël de 23 s : la boucler ou la croiser si la vidéo est plus longue).
+- **Son** : `sons/banque/effets/grelots.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 Your Christmas Day in 4 stops: church, family, lunch, home 🎄 One JP driver, all day long.
@@ -1531,11 +1531,11 @@ Chauffeur JP : +237 655 394 028
 7. **18,5 s** · Fin : numéro géant, pilule « Écris JP », logo.
 
 ## Sons
-- Musique : `trap-sombre.mp3` (version calme) ou `noel-afro.mp3`.
+- Musique : `trap-sombre.mp3` (version calme) ou `noel-swing.mp3`.
 - Effets : 0,0 s `impact-grave-1` + `erreur` · 1,4 s `swoosh-texte` · 3,0 s `whoosh-lent` · 5,5 s `pop` ×3 + `etincelle` · 10,0 s `swoosh-texte` · 14,0 s `bass-drop` + `grelots` · 17,5 s `riser` · 18,5 s `impact`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/effets/grelots.mp3` · Pixabay Sound Effects, mots-clés « sleigh bells » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/effets/grelots.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 Ce soir, c'est le réveillon 🎄 Trinque, danse, ris… et laisse un chauffeur JP te ramener. Ne prends pas le volant.
@@ -1581,9 +1581,9 @@ Ce soir, c'est le réveillon 🎄 Trinque, danse, ris… et laisse un chauffeur 
 - Effets : 0,0 s `impact-grave-2` · 1,2 s `swoosh-texte` · 3,0 s `cloches` + `whoosh-lent` · 7,0 s `portiere` · 12,0 s `swoosh-texte` · 16,0 s `riser-long` · 17,0 s `etincelle` + `grelots` · 20,5 s `notification`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/ambiances/cloches.mp3` · Pixabay Sound Effects, mots-clés « church bells » (une seule fois : il resservira pour les autres vidéos).
-- **Son à télécharger** : `sons/banque/effets/portiere.mp3` · Pixabay Sound Effects, mots-clés « car door close » (une seule fois : il resservira pour les autres vidéos).
-- **Son à télécharger** : `sons/banque/effets/grelots.mp3` · Pixabay Sound Effects, mots-clés « sleigh bells » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/ambiances/cloches.mp3` (déjà dans la banque).
+- **Son** : `sons/banque/effets/portiere.mp3` (déjà dans la banque).
+- **Son** : `sons/banque/effets/grelots.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 Christmas Eve. Midnight mass. Your ride is outside ⛪🎄 Your JP driver drops you at the door and waits after mass.
@@ -1625,12 +1625,12 @@ Text "JP": +237 655 394 028
 7. **15,5 s** · Fin : logo, numéro, petites étincelles.
 
 ## Sons
-- Musique : `noel-afro.mp3` si téléchargée, sinon `afro-premium.mp3`. Ambiance `magie-lumiere.mp3`.
+- Musique : `noel-swing.mp3`, sinon `afro-premium.mp3`. Ambiance `magie-lumiere.mp3`.
 - Effets : 0,0 s `impact-grave-1` + `carillon` + `etincelle` · 1,2 s `grelots` · 3,0 s `magie-lumiere` · 6,0 s `notification` · 10,0 s `swoosh-texte` · 13,0 s `pop` · 14,5 s `riser` · 15,5 s `impact`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/musiques/noel-afro.mp3` · Pixabay Music, mots-clés « christmas afrobeat (sinon : christmas upbeat) » (une seule fois : il resservira pour les autres vidéos).
-- **Son à télécharger** : `sons/banque/effets/grelots.mp3` · Pixabay Sound Effects, mots-clés « sleigh bells » (une seule fois : il resservira pour les autres vidéos).
+- **Musique de Noël** : `sons/banque/musiques/noel-swing.mp3` (déjà dans la banque, swing de Noël de 23 s : la boucler ou la croiser si la vidéo est plus longue).
+- **Son** : `sons/banque/effets/grelots.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 Joyeux Noël, Merry Christmas de toute l'équipe JP 🎄❤️ Merci pour chaque course cette année.
@@ -1672,12 +1672,12 @@ Besoin de bouger aujourd'hui ? Écris « JP » au +237 655 394 028.
 7. **19,5 s** · Fin bleu nuit : logo, numéro.
 
 ## Sons
-- Musique : `noel-afro.mp3` si téléchargée, sinon `chaleureux.mp3`.
+- Musique : `noel-swing.mp3`, sinon `chaleureux.mp3`.
 - Effets : 0,0 s `impact-grave-2` + `papier` · 1,4 s `pop` ×3 · 3,0 s `pop` ×4 · 6,5 s `whoosh-lent` + `succes` ×4 · 13,0 s `tick` · 16,5 s `grelots` + `pop` · 18,5 s `riser` · 19,5 s `impact`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/musiques/noel-afro.mp3` · Pixabay Music, mots-clés « christmas afrobeat (sinon : christmas upbeat) » (une seule fois : il resservira pour les autres vidéos).
-- **Son à télécharger** : `sons/banque/effets/grelots.mp3` · Pixabay Sound Effects, mots-clés « sleigh bells » (une seule fois : il resservira pour les autres vidéos).
+- **Musique de Noël** : `sons/banque/musiques/noel-swing.mp3` (déjà dans la banque, swing de Noël de 23 s : la boucler ou la croiser si la vidéo est plus longue).
+- **Son** : `sons/banque/effets/grelots.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 Noël en famille : 1 voiture, 4 visites, 0 stress 🎁 Ton chauffeur JP t'attend à chaque arrêt.
@@ -1865,7 +1865,7 @@ Les phares. La nuit. La route de Limbé 🌊 Fais le voyage du Nouvel An sans fa
 - Effets : 0,0 s `impact-grave-1` · 1,4 s `swoosh-texte` · 3,0 s `feux-artifice` (court) · 5,0 s `frappe`, `ping`, `succes` · 9,5 s `toggle` ×3 · 13,0 s `swoosh-texte` · 14,5 s `riser` · 15,5 s `impact`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/effets/feux-artifice.mp3` · Pixabay Sound Effects, mots-clés « fireworks » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/effets/feux-artifice.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 Your New Year's Eve ride is one message away 🎆 Party, midnight, home: your JP driver handles the whole night.
@@ -1907,11 +1907,11 @@ Trois heures : retour à la maison, en sécurité.
 6. **20,5 s** · Fin bleu nuit : logo, numéro.
 
 ## Sons
-- Musique : `chaleureux.mp3` puis montée sur `cinematique.mp3` à minuit (ou une seule musique : `noel-afro.mp3`).
+- Musique : `chaleureux.mp3` puis montée sur `cinematique.mp3` à minuit (ou une seule musique : `noel-swing.mp3`).
 - Effets : 0,0 s `impact-grave-2` · 1,4 s `swoosh-texte` · 3,0 s `whoosh-lent` · 4,5 / 7 / 9,5 / 13 s `succes` · 9,5 s `feux-artifice` · 16,5 s `pop` ×2 · 19,5 s `riser` · 20,5 s `impact`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/effets/feux-artifice.mp3` · Pixabay Sound Effects, mots-clés « fireworks » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/effets/feux-artifice.mp3` (déjà dans la banque).
 
 ## Légende (prête à poster)
 31 décembre : ta soirée, étape par étape 🎆 Un seul chauffeur JP de 20 h à 3 h du matin.
@@ -2049,7 +2049,7 @@ Text "JP": +237 655 394 028
 - Effets : 0,0 s `feux-artifice` + `impact-grave-2` · 1,0 s `swoosh-texte` · 3,0 s `whoosh-cinema` · 7,0 s `scintillement` · 11,5 s `swoosh-texte` · 15,0 s `riser-long` · 16,0 s `impact` + `feux-artifice` · 20,5 s `notification`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/effets/feux-artifice.mp3` · Pixabay Sound Effects, mots-clés « fireworks » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/effets/feux-artifice.mp3` (déjà dans la banque).
 - **Vidéo à générer sur Veo** → enregistre-la sous `public/jp-42/feux-douala.mp4` :
   > Vertical 9:16, New Year's Eve midnight over an African coastal city skyline at night (Douala, Cameroon), colorful fireworks bursting above rooftops and a long bridge over a river, reflections on the water, slow camera tilt down toward a quiet wet street, cinematic, no text, no logos, 6 seconds.
 
@@ -2184,12 +2184,12 @@ See you in 2027. Text "JP": +237 655 394 028
 7. **17,0 s** · Fin : logo, numéro, étincelles.
 
 ## Sons
-- Musique : `noel-afro.mp3` si téléchargée, sinon `afro-premium.mp3`. Ambiance `magie-lumiere.mp3`.
+- Musique : `noel-swing.mp3`, sinon `afro-premium.mp3`. Ambiance `magie-lumiere.mp3`.
 - Effets : 0,0 s `tick` ×3 puis `impact-grave-1` + `feux-artifice` · 1,2 s `swoosh-texte` · 3,0 s `whoosh-cinema` + `etincelle` · 7,0 s `carillon` · 11,0 s `swoosh-texte` · 14,5 s `whoosh-lent` · 16,0 s `riser` · 17,0 s `impact` + `magie-lumiere`.
 
 ## À télécharger / préparer
-- **Son à télécharger** : `sons/banque/effets/feux-artifice.mp3` · Pixabay Sound Effects, mots-clés « fireworks » (une seule fois : il resservira pour les autres vidéos).
-- **Son à télécharger** : `sons/banque/musiques/noel-afro.mp3` · Pixabay Music, mots-clés « christmas afrobeat (sinon : christmas upbeat) » (une seule fois : il resservira pour les autres vidéos).
+- **Son** : `sons/banque/effets/feux-artifice.mp3` (déjà dans la banque).
+- **Musique de Noël** : `sons/banque/musiques/noel-swing.mp3` (déjà dans la banque, swing de Noël de 23 s : la boucler ou la croiser si la vidéo est plus longue).
 
 ## Légende (prête à poster)
 Bonne année 2027 ! Happy New Year from JP 🎆 Merci pour chaque course cette année. Que 2027 te mène loin.
