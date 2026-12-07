@@ -25,6 +25,8 @@ export const DEC = {
 export const POLICES_DEC = {
   condensee: 'Anton',
   etroite: 'Oswald',
+  mono: 'DecMono',
+  createur: 'DecCreateur',
 } as const;
 
 /** Prix (FCFA). Les promos de décembre sont confirmées par Giresse avant d'être changées ici. */
@@ -97,4 +99,59 @@ export const JP2 = {
     },
     fin: {t: 22.3, pilule: 'TEXT “JP”', sur: 'ON WHATSAPP', groupesA: [24.42, 25.65, 26.6, 27.59], logoA: 27.6},
   },
+} as const;
+
+// ── JP #5 « I made an ad… with code » (série J5 Vu de l'écran, POV, EN) ──
+// Repères en secondes de la voix (decembre/videos/jp-5/voix.mp3) ; mêmes secondes dans decembre/videos/jp-5/sons.json.
+export const JP5 = {
+  id: 'JPDec5',
+  duree: 24.8,
+  figeA: 24.3,
+  voix: 'decembre/jp-5/bande.wav',
+  /** Fin des plans : code → pub sur l'écran → split → POV « résultat » → plein écran JP → fin. */
+  coupes: {pub: 3.54, split: 7.42, resultat: 11.94, plein: 13.67, fin: 17.92},
+  caption: {txt: 'I made an ad for a Douala driver company… with code', emoji: '🤯', jusqua: 13.67},
+  /** Lignes du faux fichier de code qui défile (générique, sans marque tierce). */
+  code: [
+    "import {voiture, lumiere, ressort} from './jp';",
+    '',
+    'export const Pub = ({t}) => {',
+    '  const x = ressort(t, 2.2) * 1080;',
+    "  const phares = t > 0.4 ? 'on' : 'off';",
+    '  return (',
+    '    <Scene fond="#0A0A0A">',
+    '      <Voiture x={x} phares={phares} />',
+    "      <Mot texte=\"RAPIDE.\" a={0.6} />",
+    "      <Mot texte=\"SÛR.\" a={1.0} accent=\"#E10600\" />",
+    "      <Mot texte=\"CONFORTABLE.\" a={1.4} />",
+    '      <Lumiere balaye="voiture" de={1.8} />',
+    '      <Carte titre="CONFORT" prix={4000} />',
+    "      <Fin numero=\"+237 655 394 028\" />",
+    '    </Scene>',
+    '  );',
+    '};',
+    '',
+    '// chaque image = une fonction du temps',
+    'const y = (t) => Math.sin(t * 6) * Math.exp(-t * 3);',
+  ],
+  slogan: [
+    {t: 3.8, txt: 'RAPIDE.'},
+    {t: 4.15, txt: 'SÛR.', accent: true},
+    {t: 4.5, txt: 'CONFORTABLE.'},
+  ],
+  tapes: [
+    {t: 4.04, txt: 'NO CAMERA.'},
+    {t: 5.13, txt: 'NO SHOOT.'},
+    {t: 6.36, txt: 'JUST CODE.'},
+  ],
+  split: [
+    {t: 7.46, code: '<Mot texte="RAPIDE." />', mot: 'EVERY WORD'},
+    {t: 8.28, code: 'lumiere.balaye(voiture)', mot: 'EVERY LIGHT'},
+    {t: 9.11, code: 'y = ressort(t, 2.2)', mot: 'EVERY MOVE'},
+  ],
+  ligneParLigne: {t: 10.15, txt: 'LINE BY LINE.', lignes: 1248},
+  resultat: {clic: 12.4, plonge: 12.95},
+  plein: {nom: 13.67, slogan: 16.11, lignes: ['PRIVATE DRIVERS', 'IN DOUALA.']},
+  fin: {t: 17.92, pilule: 'TEXT “JP”', sur: 'ON WHATSAPP', groupesA: [19.84, 21.2, 22.2, 23.19], logoA: 23.75, questionA: 18.6,
+    question: 'Which brand should I do next?', emojiQuestion: '👇'},
 } as const;

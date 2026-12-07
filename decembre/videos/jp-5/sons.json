@@ -1,0 +1,28 @@
+{
+  "duree": 24.8,
+  "voix": {"fichier": "voix.mp3", "debut": 0},
+  "musique": {"fichier": "musiques/afro-premium.mp3", "depuis": 38.93, "volume": 0.35, "sousVoix": 0.18, "fonduEntree": 0, "fonduSortie": 0.6},
+  "ambiances": [],
+  "effets": [
+    {"t": 0.0,   "nom": "glitch-1",      "volume": 0.7},
+    {"t": 0.0,   "nom": "clavier",       "volume": 0.3,  "duree": 3.4, "fondu": 0.4},
+    {"t": 3.5,   "nom": "whoosh-rapide", "volume": 0.65, "duree": 0.6},
+    {"t": 4.0,   "nom": "frappe",        "volume": 0.5},
+    {"t": 5.1,   "nom": "frappe",        "volume": 0.5},
+    {"t": 6.33,  "nom": "frappe",        "volume": 0.5},
+    {"t": 7.42,  "nom": "pop",           "volume": 0.55},
+    {"t": 8.25,  "nom": "pop",           "volume": 0.55},
+    {"t": 9.08,  "nom": "pop",           "volume": 0.55},
+    {"t": 10.1,  "nom": "clavier",       "volume": 0.3,  "duree": 1.8, "fondu": 0.3},
+    {"t": 12.35, "nom": "clic",          "volume": 0.65},
+    {"t": 12.6,  "nom": "riser",         "volume": 0.5,  "depuis": 1.4, "duree": 1.07, "fondu": 0.03},
+    {"t": 12.95, "nom": "whoosh-lent",   "volume": 0.5,  "duree": 0.9, "fondu": 0.2},
+    {"t": 13.67, "nom": "impact",        "volume": 0.65, "duree": 2.0, "fondu": 0.8},
+    {"t": 16.05, "nom": "swoosh-texte",  "volume": 0.5,  "duree": 0.6},
+    {"t": 17.88, "nom": "notification",  "volume": 0.6},
+    {"t": 18.6,  "nom": "pop",           "volume": 0.5},
+    {"t": 19.7,  "nom": "pop",           "volume": 0.45},
+    {"t": 23.72, "nom": "impact",        "volume": 0.55, "duree": 1.0, "fondu": 0.4},
+    {"t": 23.72, "nom": "etincelle",     "volume": 0.4}
+  ]
+}

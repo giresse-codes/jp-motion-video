@@ -14,6 +14,9 @@ export const chargerPolicesDec = () => {
     loadFont({family: P.condensee, url: staticFile('fonts/decembre/anton-latin-400-normal.woff2'), weight: '400'}),
     loadFont({family: P.etroite, url: staticFile('fonts/decembre/oswald-latin-500-normal.woff2'), weight: '500'}),
     loadFont({family: P.etroite, url: staticFile('fonts/decembre/oswald-latin-700-normal.woff2'), weight: '700'}),
+    loadFont({family: P.mono, url: staticFile('fonts/motion/jetbrains-mono-latin-400-normal.woff2'), weight: '400'}),
+    loadFont({family: P.mono, url: staticFile('fonts/motion/jetbrains-mono-latin-700-normal.woff2'), weight: '700'}),
+    loadFont({family: P.createur, url: staticFile('fonts/montserrat-latin-800-normal.woff2'), weight: '800'}),
   ]);
   return charge;
 };
@@ -255,3 +258,39 @@ export const flashCoupe = (t: number, coupes: readonly number[], duree = 0.14) =
 
 /** Coup de zoom à l'entrée d'un plan (1,06 → 1 en 0,3 s). */
 export const zoomEntree = (dt: number, force = 0.06) => 1 + force * (1 - ease.out(clamp(dt / 0.3)));
+
+/** Numéro WhatsApp en très gros, allumé au rythme de la voix.
+ *  `groupesA` = secondes où la voix dit chaque groupe (655 · 39 · 40 · 28). Le numéro écrit (655 394 028) n'a pas
+ *  les mêmes groupes : on allume le bloc écrit qui contient le dernier chiffre dit. */
+export const NumeroVoix: React.FC<{t: number; groupesA: readonly number[]; taille?: number}> = ({t, groupesA, taille = 196}) => {
+  const groupes = DEC.contact.groupes;
+  const actif = groupesA.reduce((acc, a, i) => (t >= a - 0.05 ? i : acc), -1);
+  const chiffresDits = actif < 0 ? 0 : groupes.slice(0, actif + 1).join('').length;
+  const blocs = DEC.contact.numero.split(' ');
+  let debut = 0;
+  return (
+    <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+      <div style={{fontFamily: P.etroite, fontWeight: 700, fontSize: taille * 0.36, letterSpacing: 8, color: 'rgba(255,255,255,0.75)'}}>{DEC.contact.indicatif}</div>
+      <div style={{display: 'flex', gap: taille * 0.13, fontFamily: P.condensee, fontSize: taille, lineHeight: 1.05, whiteSpace: 'nowrap'}}>
+        {blocs.map((g, i) => {
+          const d = debut;
+          debut += g.length;
+          const allume = chiffresDits > d;
+          const encours = allume && chiffresDits <= d + g.length;
+          return (
+            <span key={i} style={{color: encours ? DEC.rougeNeon : DEC.blanc, opacity: allume || actif < 0 ? 1 : 0.45, textShadow: encours ? `0 0 30px ${DEC.rougeNeon}` : 'none'}}>
+              {g}
+            </span>
+          );
+        })}
+      </div>
+    </div>
+  );
+};
+
+/** Pilule rouge « TEXT “JP” » (ou « ÉCRIS JP »), avec rebond d'entrée `p` (0 → 1). */
+export const PiluleJP: React.FC<{txt: string; p: number; taille?: number}> = ({txt, p, taille = 130}) => (
+  <div style={{transform: `scale(${ease.back(clamp(p), 2)})`, background: DEC.rouge, borderRadius: 999, padding: `${taille * 0.14}px ${taille * 0.54}px`, boxShadow: '0 0 60px rgba(255,45,31,0.55)'}}>
+    <div style={{fontFamily: P.condensee, fontSize: taille, color: DEC.blanc, lineHeight: 1.05, whiteSpace: 'nowrap'}}>{txt}</div>
+  </div>
+);

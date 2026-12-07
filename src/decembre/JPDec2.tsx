@@ -15,6 +15,7 @@ import {
   hasard,
   LogoDec,
   mix,
+  NumeroVoix,
   plein,
   Pluie,
   prog,
@@ -598,8 +599,6 @@ const Plan9: React.FC<{t: number}> = ({t}) => {
   const pil = ease.back(prog(dt, 0, 0.35), 2);
   const pNum = ease.outQuint(prog(t, f.groupesA[0] - 0.3, f.groupesA[0] + 0.15));
   const pLogo = ease.outQuint(prog(t, f.logoA, f.logoA + 0.45));
-  const actif = f.groupesA.reduce((acc, a, i) => (t >= a - 0.05 ? i : acc), -1);
-  const groupes = DEC.contact.groupes;
   return (
     <AbsoluteFill style={{background: DEC.noir}}>
       <div style={{...plein, background: 'radial-gradient(ellipse 70% 40% at 50% 46%, rgba(225,6,0,0.16), transparent 70%)'}} />
@@ -612,23 +611,8 @@ const Plan9: React.FC<{t: number}> = ({t}) => {
         <div style={{marginTop: 36, opacity: ease.out(prog(dt, 0.25, 0.6))}}>
           <SurTitre txt={f.sur} dt={dt - 0.25} taille={58} />
         </div>
-        <div style={{marginTop: 120, opacity: pNum, transform: `translateY(${(1 - pNum) * 60}px)`, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
-          <div style={{fontFamily: P.etroite, fontWeight: 700, fontSize: 70, letterSpacing: 8, color: 'rgba(255,255,255,0.75)'}}>{DEC.contact.indicatif}</div>
-          <div style={{display: 'flex', gap: 26, fontFamily: P.condensee, fontSize: 196, lineHeight: 1.05, whiteSpace: 'nowrap'}}>
-            {[groupes[0], groupes[1] + groupes[2][0], groupes[2].slice(1) + groupes[3]].map((g, i) => {
-              // Les groupes du numéro écrit (655 394 028) ne tombent pas pile sur ceux de la voix (655 · 39 · 40 · 28) :
-              // on allume le bloc écrit qui contient le dernier chiffre dit.
-              const chiffresDits = actif < 0 ? 0 : groupes.slice(0, actif + 1).join('').length;
-              const debut = [0, 3, 6][i];
-              const allume = chiffresDits > debut;
-              const encours = allume && chiffresDits <= debut + 3;
-              return (
-                <span key={i} style={{color: encours ? DEC.rougeNeon : DEC.blanc, opacity: allume || actif < 0 ? 1 : 0.45, textShadow: encours ? `0 0 30px ${DEC.rougeNeon}` : 'none'}}>
-                  {g}
-                </span>
-              );
-            })}
-          </div>
+        <div style={{marginTop: 120, opacity: pNum, transform: `translateY(${(1 - pNum) * 60}px)`}}>
+          <NumeroVoix t={t} groupesA={f.groupesA} />
         </div>
         <div style={{marginTop: 110, opacity: pLogo, transform: `scale(${mix(0.85, 1, pLogo)})`}}>
           <LogoDec largeur={700} />
