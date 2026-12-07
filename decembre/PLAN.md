@@ -14,13 +14,13 @@ Répartition : 5 séries × 9 vidéos · 15 FR, 15 EN, 15 MIX (chaque série a 3
 | 6 | Ven 11 déc. | Soir 19 h | J1 Le Chrono | MIX | « 4 000 FCFA l'heure. And the driver opens your door. » | Service Confort (clim, Wi-Fi, écran) |
 | 7 | Sam 12 déc. | Matin 7 h | J2 Atterrissage | FR | « Il est 23 h. La fête est finie. Et toi, tu rentres comment ? » | Retour de soirée en sécurité |
 | 8 | Sam 12 déc. | Soir 19 h | J3 Un seul message | EN | « Christmas shopping in Akwa? Don't park. Just text. » | Shopping des fêtes avec chauffeur à l'heure |
-| 9 | Dim 13 déc. | Matin 7 h | J4 La route des fêtes | MIX | « Yaoundé, Buea, Limbé, Kribi… on t'emmène où pour les fêtes ? » | Les destinations du service Voyage |
+| 9 | Dim 13 déc. | Matin 7 h | J4 La route des fêtes | MIX | « Yaoundé, Buea, Limbé, Kribi… where to? On t'emmène. » | Les destinations du service Voyage |
 | 10 | Dim 13 déc. | Soir 19 h | J5 Vu de l'écran | FR | « Devine combien coûte une journée avec chauffeur privé à Douala. » | Quiz prix · réponse à la fin |
 | 11 | Lun 14 déc. | Matin 7 h | J1 Le Chrono | EN | « December traffic in Douala is not a joke. » | Gagner du temps dans les embouteillages de décembre |
 | 12 | Lun 14 déc. | Soir 19 h | J2 Atterrissage | MIX | « Welcome home. Bienvenue au pays. » | Aéroport Confort 10 000 FCFA · diaspora |
 | 13 | Mar 15 déc. | Matin 7 h | J3 Un seul message | FR | « Ton patron arrive demain. Sa voiture est réservée ? » | Entreprises · invités et séminaires de fin d'année |
 | 14 | Mar 15 déc. | Soir 19 h | J4 La route des fêtes | EN | « 3 days. 100,000 FCFA. Car + driver. » | Offre Voyage 3 jours |
-| 15 | Mer 16 déc. | Matin 7 h | J5 Vu de l'écran | MIX | « POV : tu demandes à l'IA une pub pour un chauffeur à Douala. » | Coulisses IA + motion design |
+| 15 | Mer 16 déc. | Matin 7 h | J5 Vu de l'écran | MIX | « POV : tu demandes à l'IA une pub pour un chauffeur à Douala. Let's see. » | Coulisses IA + motion design |
 | 16 | Mer 16 déc. | Soir 19 h | J1 Le Chrono | FR | « Le 24 au soir, il sera trop tard pour réserver. » | Urgence : réserver Noël maintenant |
 | 17 | Jeu 17 déc. | Matin 7 h | J2 Atterrissage | EN | « The village is 5 hours away. Don't drive it tired. » | Voyage vers l'Ouest pour Noël |
 | 18 | Jeu 17 déc. | Soir 19 h | J3 Un seul message | MIX | « Tape « JP ». C'est tout. That's it. » | Le mot-clé WhatsApp |
