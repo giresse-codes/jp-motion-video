@@ -286,3 +286,47 @@ export const JP4 = {
     numero: [29.42, 30.54, 31.3, 31.8],
   },
 } as const;
+
+// ── JP #5 « Tier list : rentrer après une soirée » (EN) ──
+export const JP5 = {
+  dureeS: 43.5,
+  bande: 'decembre/jp-5/bande.wav',
+  couleurs: {
+    fond: '#1E1E22',
+    rangee: '#2A2A31',
+    carte: '#F4F4F6',
+    encre: '#15151A',
+    blanc: '#FFFFFF',
+    tiers: {S: '#F5C542', A: '#5CC96B', B: '#4A90E2', C: '#9B6BDB', D: '#8A8A93'},
+  },
+  plan: {src: 'jp-veo/p1-arrivee-nuit-2.mp4', debutSource: 0, vitesse: 0.9, centreX: 0.52},
+  caption: 'Ranking every way to get home after a party',
+  question: 'What’s your #1? \u{1F447}',
+  reserve: 'Book on WhatsApp',
+  // cartes : rangée finale, place dans la rangée, textes, et images-clés (temps, lieu)
+  cartes: [
+    {id: 'oncle', tier: 'D', place: 0, titre: 'Calling your uncle at 2 AM', verdict: 'He’s still asking questions in January.', court: 'Uncle, 2 AM', tampon: 6.55, verdictA: 7.38,
+      cles: [[-0.3, 'haut'], [0.25, 'rangee'], [4.11, 'rangee'], [4.5, 'centre'], [9.7, 'centre'], [10.05, 'rangee']]},
+    {id: 'talons', tier: 'D', place: 1, titre: 'Walking home in party shoes', verdict: 'Your feet said no.', court: 'Party shoes', tampon: 12.01, verdictA: 12.82,
+      cles: [[10.1, 'pop'], [10.45, 'centre'], [14.0, 'centre'], [14.35, 'rangee']]},
+    {id: 'ami', tier: 'C', place: 0, titre: 'Friend who needs “10 more min”', verdict: 'It’s been an hour.', court: '10 more min', tampon: 17.41, verdictA: 17.95,
+      cles: [[14.45, 'pop'], [14.8, 'centre'], [19.35, 'centre'], [19.7, 'rangee']]},
+    {id: 'porte', tier: 'C', place: 1, titre: 'Negotiating at the door', verdict: 'Too much stress for that hour.', court: 'Door deal', tampon: 22.68, verdictA: 23.3,
+      cles: [[19.7, 'pop'], [20.05, 'centre'], [24.8, 'centre'], [25.15, 'rangee']]},
+    {id: 'jp', tier: 'S', place: 0, titre: 'JP driver, booked before the party', verdict: 'Car outside · A/C on · home in peace.', court: 'JP driver', tampon: 28.96, verdictA: 29.92,
+      cles: [[25.3, 'pop'], [25.7, 'centre'], [32.6, 'centre'], [33.0, 'rangee']]},
+  ],
+  bulles: ['How much??', 'No no no…', 'Last price!'],
+  t: {
+    choc: 0.25,
+    captionPetite: 3.81,
+    sBrille: 25.3,
+    chrono: [15.3, 17.35], // 10 → 60 min
+    bulles: [20.4, 21.0, 21.6],
+    fin: 33.1,
+    logo: 33.27,
+    reserve: 35.19,
+    numero: [36.18, 37.28, 38.12, 38.92],
+    question: 39.6,
+  },
+} as const;

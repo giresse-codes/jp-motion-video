@@ -1,0 +1,46 @@
+{
+  "duree": 43.5,
+  "voix": "decembre/videos/jp-5/voix.mp3",
+  "musique": {
+    "fichier": "sons/banque/musiques/ludique.mp3",
+    "parties": [
+      {"de": 0.0, "a": 25.2, "source": 0.0, "gain": 1.0},
+      {"de": 25.2, "a": 28.9, "source": 25.2, "gain": 0.35},
+      {"de": 28.9, "a": 43.5, "source": 40.0, "gain": 1.0}
+    ],
+    "sansVoix": 0.35,
+    "sousVoix": 0.18
+  },
+  "clips": [
+    {"fichier": "public/jp-veo/p1-arrivee-nuit-2.mp4", "a": 25.3, "source": 0.0, "duree": 7.5, "gain": 0.5}
+  ],
+  "effets": [
+    {"a": 0.0, "nom": "whoosh-rapide", "gain": 0.5, "quoi": "image 0 : la carte « uncle at 2 AM » tombe"},
+    {"a": 0.25, "nom": "impact-grave-1", "gain": 0.7, "quoi": "elle s'écrase en D, secousse"},
+    {"a": 4.11, "nom": "whoosh-rapide", "gain": 0.45, "quoi": "la carte remonte au centre"},
+    {"a": 6.55, "nom": "erreur", "gain": 0.35, "quoi": "tampon « D TIER »"},
+    {"a": 9.7, "nom": "whoosh-rapide", "gain": 0.4, "quoi": "retour dans la rangée D"},
+    {"a": 10.05, "nom": "pop", "gain": 0.5, "quoi": "carte rangée"},
+    {"a": 10.1, "nom": "pop", "gain": 0.4, "quoi": "carte « party shoes »"},
+    {"a": 12.01, "nom": "erreur", "gain": 0.35, "quoi": "tampon « D TIER »"},
+    {"a": 14.0, "nom": "whoosh-rapide", "gain": 0.4, "quoi": "vers la rangée D"},
+    {"a": 14.35, "nom": "pop", "gain": 0.5, "quoi": "carte rangée"},
+    {"a": 14.45, "nom": "pop", "gain": 0.4, "quoi": "carte « 10 more min »"},
+    {"a": 15.3, "nom": "tick", "gain": 0.3, "duree": 2.05, "quoi": "chrono 10 → 60 min"},
+    {"a": 17.41, "nom": "erreur", "gain": 0.35, "quoi": "tampon « C TIER »"},
+    {"a": 19.35, "nom": "whoosh-rapide", "gain": 0.4, "quoi": "vers la rangée C"},
+    {"a": 19.7, "nom": "pop", "gain": 0.5, "quoi": "carte rangée + carte « door deal »"},
+    {"a": 20.4, "nom": "notification", "gain": 0.3, "quoi": "bulle 1"},
+    {"a": 21.0, "nom": "notification", "gain": 0.3, "quoi": "bulle 2"},
+    {"a": 21.6, "nom": "notification", "gain": 0.3, "quoi": "bulle 3"},
+    {"a": 22.68, "nom": "erreur", "gain": 0.35, "quoi": "tampon « C TIER »"},
+    {"a": 24.8, "nom": "whoosh-rapide", "gain": 0.4, "quoi": "vers la rangée C"},
+    {"a": 25.15, "nom": "pop", "gain": 0.5, "quoi": "carte rangée"},
+    {"a": 25.3, "nom": "riser", "gain": 0.45, "duree": 3.65, "quoi": "pause : la rangée S s'illumine, roulement"},
+    {"a": 28.96, "nom": "succes", "gain": 0.6, "quoi": "tampon « S TIER »"},
+    {"a": 28.96, "nom": "etincelle", "gain": 0.5, "quoi": "éclat doré"},
+    {"a": 32.6, "nom": "whoosh-rapide", "gain": 0.4, "quoi": "la carte JP monte en S"},
+    {"a": 33.1, "nom": "impact", "gain": 0.6, "quoi": "fin : logo JP"},
+    {"a": 39.6, "nom": "pop", "gain": 0.5, "quoi": "« What's your #1? »"}
+  ]
+}

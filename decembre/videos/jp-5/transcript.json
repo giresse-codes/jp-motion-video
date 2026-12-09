@@ -1,0 +1,641 @@
+{
+ "words": [
+  {
+   "text": "ranking",
+   "start": 0.0,
+   "end": 0.408
+  },
+  {
+   "text": "every",
+   "start": 0.408,
+   "end": 0.725
+  },
+  {
+   "text": "way",
+   "start": 0.725,
+   "end": 0.951
+  },
+  {
+   "text": "to",
+   "start": 0.951,
+   "end": 1.178
+  },
+  {
+   "text": "get",
+   "start": 1.178,
+   "end": 1.405
+  },
+  {
+   "text": "home",
+   "start": 1.405,
+   "end": 1.676
+  },
+  {
+   "text": "after",
+   "start": 1.676,
+   "end": 1.994
+  },
+  {
+   "text": "a",
+   "start": 1.994,
+   "end": 2.22
+  },
+  {
+   "text": "party,",
+   "start": 2.22,
+   "end": 2.537
+  },
+  {
+   "text": "starting",
+   "start": 2.537,
+   "end": 2.99
+  },
+  {
+   "text": "with",
+   "start": 2.99,
+   "end": 3.262
+  },
+  {
+   "text": "the",
+   "start": 3.262,
+   "end": 3.489
+  },
+  {
+   "text": "worst.",
+   "start": 3.489,
+   "end": 3.806
+  },
+  {
+   "text": "Calling",
+   "start": 4.111,
+   "end": 4.603
+  },
+  {
+   "text": "your",
+   "start": 4.603,
+   "end": 4.931
+  },
+  {
+   "text": "uncle",
+   "start": 4.931,
+   "end": 5.314
+  },
+  {
+   "text": "at",
+   "start": 5.314,
+   "end": 5.588
+  },
+  {
+   "text": "2",
+   "start": 5.588,
+   "end": 5.861
+  },
+  {
+   "text": "a.m.",
+   "start": 5.861,
+   "end": 6.135
+  },
+  {
+   "text": "Detere.",
+   "start": 6.548,
+   "end": 7.046
+  },
+  {
+   "text": "He's",
+   "start": 7.376,
+   "end": 7.627
+  },
+  {
+   "text": "still",
+   "start": 7.627,
+   "end": 7.98
+  },
+  {
+   "text": "asking",
+   "start": 7.98,
+   "end": 8.383
+  },
+  {
+   "text": "questions",
+   "start": 8.383,
+   "end": 8.937
+  },
+  {
+   "text": "in",
+   "start": 8.937,
+   "end": 9.189
+  },
+  {
+   "text": "January.",
+   "start": 9.189,
+   "end": 9.642
+  },
+  {
+   "text": "walking",
+   "start": 10.144,
+   "end": 10.497
+  },
+  {
+   "text": "home",
+   "start": 10.497,
+   "end": 10.732
+  },
+  {
+   "text": "in",
+   "start": 10.732,
+   "end": 10.928
+  },
+  {
+   "text": "your",
+   "start": 10.928,
+   "end": 11.164
+  },
+  {
+   "text": "party",
+   "start": 11.164,
+   "end": 11.438
+  },
+  {
+   "text": "shoes.",
+   "start": 11.438,
+   "end": 11.713
+  },
+  {
+   "text": "Detier.",
+   "start": 12.014,
+   "end": 12.55
+  },
+  {
+   "text": "Your",
+   "start": 12.824,
+   "end": 13.049
+  },
+  {
+   "text": "feet",
+   "start": 13.049,
+   "end": 13.274
+  },
+  {
+   "text": "said",
+   "start": 13.274,
+   "end": 13.499
+  },
+  {
+   "text": "no.",
+   "start": 13.499,
+   "end": 13.687
+  },
+  {
+   "text": "Waiting",
+   "start": 14.506,
+   "end": 14.839
+  },
+  {
+   "text": "for",
+   "start": 14.839,
+   "end": 15.024
+  },
+  {
+   "text": "your",
+   "start": 15.024,
+   "end": 15.247
+  },
+  {
+   "text": "friend",
+   "start": 15.247,
+   "end": 15.543
+  },
+  {
+   "text": "who",
+   "start": 15.543,
+   "end": 15.729
+  },
+  {
+   "text": "just",
+   "start": 15.729,
+   "end": 15.951
+  },
+  {
+   "text": "needs",
+   "start": 15.951,
+   "end": 16.211
+  },
+  {
+   "text": "10",
+   "start": 16.211,
+   "end": 16.396
+  },
+  {
+   "text": "more",
+   "start": 16.396,
+   "end": 16.618
+  },
+  {
+   "text": "minutes?",
+   "start": 16.618,
+   "end": 16.952
+  },
+  {
+   "text": "Sea",
+   "start": 17.408,
+   "end": 17.682
+  },
+  {
+   "text": "Tier.",
+   "start": 17.682,
+   "end": 18.012
+  },
+  {
+   "text": "It's",
+   "start": 18.012,
+   "end": 18.286
+  },
+  {
+   "text": "been",
+   "start": 18.286,
+   "end": 18.615
+  },
+  {
+   "text": "an",
+   "start": 18.615,
+   "end": 18.89
+  },
+  {
+   "text": "hour.",
+   "start": 18.89,
+   "end": 19.219
+  },
+  {
+   "text": "Negotiating",
+   "start": 19.759,
+   "end": 20.405
+  },
+  {
+   "text": "with",
+   "start": 20.405,
+   "end": 20.703
+  },
+  {
+   "text": "a",
+   "start": 20.703,
+   "end": 20.951
+  },
+  {
+   "text": "random",
+   "start": 20.951,
+   "end": 21.349
+  },
+  {
+   "text": "car",
+   "start": 21.349,
+   "end": 21.597
+  },
+  {
+   "text": "at",
+   "start": 21.597,
+   "end": 21.845
+  },
+  {
+   "text": "the",
+   "start": 21.845,
+   "end": 22.094
+  },
+  {
+   "text": "door.",
+   "start": 22.094,
+   "end": 22.392
+  },
+  {
+   "text": "Sea",
+   "start": 22.682,
+   "end": 22.893
+  },
+  {
+   "text": "tier.",
+   "start": 22.893,
+   "end": 23.145
+  },
+  {
+   "text": "Too",
+   "start": 23.145,
+   "end": 23.356
+  },
+  {
+   "text": "much",
+   "start": 23.356,
+   "end": 23.608
+  },
+  {
+   "text": "stress",
+   "start": 23.608,
+   "end": 23.945
+  },
+  {
+   "text": "for",
+   "start": 23.945,
+   "end": 24.155
+  },
+  {
+   "text": "that",
+   "start": 24.155,
+   "end": 24.408
+  },
+  {
+   "text": "hour.",
+   "start": 24.408,
+   "end": 24.66
+  },
+  {
+   "text": "booking",
+   "start": 25.299,
+   "end": 25.779
+  },
+  {
+   "text": "a",
+   "start": 25.779,
+   "end": 26.046
+  },
+  {
+   "text": "JP",
+   "start": 26.046,
+   "end": 26.313
+  },
+  {
+   "text": "driver",
+   "start": 26.313,
+   "end": 26.739
+  },
+  {
+   "text": "before",
+   "start": 26.739,
+   "end": 27.166
+  },
+  {
+   "text": "the",
+   "start": 27.166,
+   "end": 27.433
+  },
+  {
+   "text": "party",
+   "start": 27.433,
+   "end": 27.806
+  },
+  {
+   "text": "even",
+   "start": 27.806,
+   "end": 28.126
+  },
+  {
+   "text": "starts?",
+   "start": 28.126,
+   "end": 28.553
+  },
+  {
+   "text": "S",
+   "start": 28.96,
+   "end": 29.184
+  },
+  {
+   "text": "tier.",
+   "start": 29.184,
+   "end": 29.453
+  },
+  {
+   "text": "Car",
+   "start": 29.918,
+   "end": 30.23
+  },
+  {
+   "text": "outside,",
+   "start": 30.23,
+   "end": 30.791
+  },
+  {
+   "text": "AC",
+   "start": 30.791,
+   "end": 31.102
+  },
+  {
+   "text": "on,",
+   "start": 31.102,
+   "end": 31.414
+  },
+  {
+   "text": "home",
+   "start": 31.414,
+   "end": 31.788
+  },
+  {
+   "text": "in",
+   "start": 31.788,
+   "end": 32.1
+  },
+  {
+   "text": "peace.",
+   "start": 32.1,
+   "end": 32.536
+  },
+  {
+   "text": "JP",
+   "start": 33.267,
+   "end": 33.531
+  },
+  {
+   "text": "Service",
+   "start": 33.531,
+   "end": 34.007
+  },
+  {
+   "text": "Express",
+   "start": 34.007,
+   "end": 34.483
+  },
+  {
+   "text": "Urbain.",
+   "start": 34.483,
+   "end": 34.906
+  },
+  {
+   "text": "Book",
+   "start": 35.186,
+   "end": 35.392
+  },
+  {
+   "text": "on",
+   "start": 35.392,
+   "end": 35.564
+  },
+  {
+   "text": "WhatsApp.",
+   "start": 35.564,
+   "end": 35.908
+  },
+  {
+   "text": "655",
+   "start": 36.176,
+   "end": 36.993
+  },
+  {
+   "text": "394028.",
+   "start": 37.273,
+   "end": 39.349
+  },
+  {
+   "text": "What",
+   "start": 39.604,
+   "end": 39.832
+  },
+  {
+   "text": "would",
+   "start": 39.832,
+   "end": 40.097
+  },
+  {
+   "text": "you",
+   "start": 40.097,
+   "end": 40.287
+  },
+  {
+   "text": "rank",
+   "start": 40.287,
+   "end": 40.515
+  },
+  {
+   "text": "number",
+   "start": 40.515,
+   "end": 40.819
+  },
+  {
+   "text": "one?",
+   "start": 40.819,
+   "end": 41.008
+  },
+  {
+   "text": "Tell",
+   "start": 41.362,
+   "end": 41.549
+  },
+  {
+   "text": "me",
+   "start": 41.549,
+   "end": 41.705
+  },
+  {
+   "text": "in",
+   "start": 41.705,
+   "end": 41.861
+  },
+  {
+   "text": "the",
+   "start": 41.861,
+   "end": 42.018
+  },
+  {
+   "text": "comments.",
+   "start": 42.018,
+   "end": 42.33
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 3.81,
+   "text": "ranking every way to get home after a party, starting with the worst."
+  },
+  {
+   "start": 4.11,
+   "end": 6.13,
+   "text": "Calling your uncle at 2 a.m."
+  },
+  {
+   "start": 6.55,
+   "end": 7.05,
+   "text": "Detere."
+  },
+  {
+   "start": 7.38,
+   "end": 9.64,
+   "text": "He's still asking questions in January."
+  },
+  {
+   "start": 10.14,
+   "end": 11.71,
+   "text": "walking home in your party shoes."
+  },
+  {
+   "start": 12.01,
+   "end": 12.55,
+   "text": "Detier."
+  },
+  {
+   "start": 12.82,
+   "end": 13.69,
+   "text": "Your feet said no."
+  },
+  {
+   "start": 14.51,
+   "end": 16.95,
+   "text": "Waiting for your friend who just needs 10 more minutes?"
+  },
+  {
+   "start": 17.41,
+   "end": 19.22,
+   "text": "Sea Tier. It's been an hour."
+  },
+  {
+   "start": 19.76,
+   "end": 22.39,
+   "text": "Negotiating with a random car at the door."
+  },
+  {
+   "start": 22.68,
+   "end": 24.66,
+   "text": "Sea tier. Too much stress for that hour."
+  },
+  {
+   "start": 25.3,
+   "end": 28.55,
+   "text": "booking a JP driver before the party even starts?"
+  },
+  {
+   "start": 28.96,
+   "end": 29.45,
+   "text": "S tier."
+  },
+  {
+   "start": 29.92,
+   "end": 32.54,
+   "text": "Car outside, AC on, home in peace."
+  },
+  {
+   "start": 33.27,
+   "end": 34.91,
+   "text": "JP Service Express Urbain."
+  },
+  {
+   "start": 35.19,
+   "end": 35.91,
+   "text": "Book on WhatsApp."
+  },
+  {
+   "start": 36.18,
+   "end": 36.99,
+   "text": "655"
+  },
+  {
+   "start": 37.27,
+   "end": 39.35,
+   "text": "394028."
+  },
+  {
+   "start": 39.6,
+   "end": 41.01,
+   "text": "What would you rank number one?"
+  },
+  {
+   "start": 41.36,
+   "end": 42.33,
+   "text": "Tell me in the comments."
+  }
+ ]
+}
