@@ -1,0 +1,521 @@
+{
+ "words": [
+  {
+   "text": "Cette",
+   "start": 0.0,
+   "end": 0.305
+  },
+  {
+   "text": "photo,",
+   "start": 0.305,
+   "end": 0.609
+  },
+  {
+   "text": "tu",
+   "start": 0.609,
+   "end": 0.827
+  },
+  {
+   "text": "ne",
+   "start": 0.827,
+   "end": 1.044
+  },
+  {
+   "text": "l'as",
+   "start": 1.044,
+   "end": 1.262
+  },
+  {
+   "text": "pas",
+   "start": 1.262,
+   "end": 1.48
+  },
+  {
+   "text": "encore",
+   "start": 1.48,
+   "end": 1.828
+  },
+  {
+   "text": "prise.",
+   "start": 1.828,
+   "end": 2.132
+  },
+  {
+   "text": "1er",
+   "start": 2.652,
+   "end": 2.9
+  },
+  {
+   "text": "janvier",
+   "start": 2.9,
+   "end": 3.346
+  },
+  {
+   "text": "Cribi.",
+   "start": 3.708,
+   "end": 4.24
+  },
+  {
+   "text": "Les",
+   "start": 4.502,
+   "end": 4.711
+  },
+  {
+   "text": "pieds",
+   "start": 4.711,
+   "end": 5.004
+  },
+  {
+   "text": "dans",
+   "start": 5.004,
+   "end": 5.254
+  },
+  {
+   "text": "le",
+   "start": 5.254,
+   "end": 5.463
+  },
+  {
+   "text": "sable,",
+   "start": 5.463,
+   "end": 5.755
+  },
+  {
+   "text": "les",
+   "start": 5.755,
+   "end": 5.964
+  },
+  {
+   "text": "amis,",
+   "start": 5.964,
+   "end": 6.215
+  },
+  {
+   "text": "le",
+   "start": 6.215,
+   "end": 6.424
+  },
+  {
+   "text": "soleil",
+   "start": 6.424,
+   "end": 6.758
+  },
+  {
+   "text": "qui",
+   "start": 6.758,
+   "end": 6.967
+  },
+  {
+   "text": "se",
+   "start": 6.967,
+   "end": 7.176
+  },
+  {
+   "text": "lève",
+   "start": 7.176,
+   "end": 7.426
+  },
+  {
+   "text": "et",
+   "start": 7.791,
+   "end": 7.984
+  },
+  {
+   "text": "surtout",
+   "start": 7.984,
+   "end": 8.331
+  },
+  {
+   "text": "personne",
+   "start": 8.331,
+   "end": 8.716
+  },
+  {
+   "text": "n'a",
+   "start": 8.716,
+   "end": 8.909
+  },
+  {
+   "text": "passé",
+   "start": 8.909,
+   "end": 9.179
+  },
+  {
+   "text": "la",
+   "start": 9.179,
+   "end": 9.371
+  },
+  {
+   "text": "journée",
+   "start": 9.371,
+   "end": 9.718
+  },
+  {
+   "text": "à",
+   "start": 9.718,
+   "end": 9.911
+  },
+  {
+   "text": "conduire.",
+   "start": 9.911,
+   "end": 10.297
+  },
+  {
+   "text": "Parce",
+   "start": 10.718,
+   "end": 10.937
+  },
+  {
+   "text": "que",
+   "start": 10.937,
+   "end": 11.093
+  },
+  {
+   "text": "cette",
+   "start": 11.093,
+   "end": 11.312
+  },
+  {
+   "text": "année...",
+   "start": 11.312,
+   "end": 11.531
+  },
+  {
+   "text": "vous",
+   "start": 11.892,
+   "end": 12.11
+  },
+  {
+   "text": "partez",
+   "start": 12.11,
+   "end": 12.402
+  },
+  {
+   "text": "avec",
+   "start": 12.402,
+   "end": 12.62
+  },
+  {
+   "text": "un",
+   "start": 12.62,
+   "end": 12.803
+  },
+  {
+   "text": "chauffeur",
+   "start": 12.803,
+   "end": 13.203
+  },
+  {
+   "text": "privé.",
+   "start": 13.203,
+   "end": 13.459
+  },
+  {
+   "text": "Jippe",
+   "start": 13.895,
+   "end": 14.384
+  },
+  {
+   "text": "Trois",
+   "start": 14.925,
+   "end": 15.216
+  },
+  {
+   "text": "jours.",
+   "start": 15.216,
+   "end": 15.507
+  },
+  {
+   "text": "Il",
+   "start": 15.965,
+   "end": 16.162
+  },
+  {
+   "text": "vous",
+   "start": 16.162,
+   "end": 16.398
+  },
+  {
+   "text": "emmène,",
+   "start": 16.398,
+   "end": 16.713
+  },
+  {
+   "text": "il",
+   "start": 16.713,
+   "end": 16.91
+  },
+  {
+   "text": "reste",
+   "start": 16.91,
+   "end": 17.186
+  },
+  {
+   "text": "avec",
+   "start": 17.186,
+   "end": 17.422
+  },
+  {
+   "text": "vous.",
+   "start": 17.422,
+   "end": 17.658
+  },
+  {
+   "text": "Il",
+   "start": 18.047,
+   "end": 18.191
+  },
+  {
+   "text": "vous",
+   "start": 18.191,
+   "end": 18.364
+  },
+  {
+   "text": "ram",
+   "start": 18.364,
+   "end": 18.508
+  },
+  {
+   "text": "Trois",
+   "start": 19.122,
+   "end": 19.419
+  },
+  {
+   "text": "jours,",
+   "start": 19.419,
+   "end": 19.716
+  },
+  {
+   "text": "voiture",
+   "start": 19.716,
+   "end": 20.098
+  },
+  {
+   "text": "et",
+   "start": 20.098,
+   "end": 20.31
+  },
+  {
+   "text": "chauffeur.",
+   "start": 20.31,
+   "end": 20.777
+  },
+  {
+   "text": "100",
+   "start": 21.062,
+   "end": 21.239
+  },
+  {
+   "text": "000",
+   "start": 21.239,
+   "end": 21.415
+  },
+  {
+   "text": "francs.",
+   "start": 21.415,
+   "end": 21.698
+  },
+  {
+   "text": "Le",
+   "start": 22.023,
+   "end": 22.188
+  },
+  {
+   "text": "carburant",
+   "start": 22.188,
+   "end": 22.551
+  },
+  {
+   "text": "reste",
+   "start": 22.551,
+   "end": 22.782
+  },
+  {
+   "text": "à",
+   "start": 22.782,
+   "end": 22.946
+  },
+  {
+   "text": "votre",
+   "start": 22.946,
+   "end": 23.177
+  },
+  {
+   "text": "charge.",
+   "start": 23.177,
+   "end": 23.441
+  },
+  {
+   "text": "il",
+   "start": 23.859,
+   "end": 24.029
+  },
+  {
+   "text": "ne",
+   "start": 24.029,
+   "end": 24.2
+  },
+  {
+   "text": "reste",
+   "start": 24.2,
+   "end": 24.439
+  },
+  {
+   "text": "plus",
+   "start": 24.439,
+   "end": 24.644
+  },
+  {
+   "text": "qu'à",
+   "start": 24.644,
+   "end": 24.814
+  },
+  {
+   "text": "prendre",
+   "start": 24.814,
+   "end": 25.122
+  },
+  {
+   "text": "la",
+   "start": 25.122,
+   "end": 25.292
+  },
+  {
+   "text": "photo.",
+   "start": 25.292,
+   "end": 25.531
+  },
+  {
+   "text": "J.P.",
+   "start": 26.044,
+   "end": 26.477
+  },
+  {
+   "text": "Service",
+   "start": 26.477,
+   "end": 27.257
+  },
+  {
+   "text": "Expressurben.",
+   "start": 27.257,
+   "end": 28.469
+  },
+  {
+   "text": "Reservé",
+   "start": 28.469,
+   "end": 29.249
+  },
+  {
+   "text": "sur",
+   "start": 29.249,
+   "end": 29.682
+  },
+  {
+   "text": "WhatsApp",
+   "start": 29.682,
+   "end": 30.548
+  },
+  {
+   "text": "655",
+   "start": 30.548,
+   "end": 30.981
+  },
+  {
+   "text": "39",
+   "start": 30.981,
+   "end": 31.414
+  },
+  {
+   "text": "40",
+   "start": 31.414,
+   "end": 31.847
+  },
+  {
+   "text": "28.",
+   "start": 31.847,
+   "end": 32.28
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 2.13,
+   "text": "Cette photo, tu ne l'as pas encore prise."
+  },
+  {
+   "start": 2.65,
+   "end": 3.35,
+   "text": "1er janvier"
+  },
+  {
+   "start": 3.71,
+   "end": 4.24,
+   "text": "Cribi."
+  },
+  {
+   "start": 4.5,
+   "end": 7.43,
+   "text": "Les pieds dans le sable, les amis, le soleil qui se lève"
+  },
+  {
+   "start": 7.79,
+   "end": 10.3,
+   "text": "et surtout personne n'a passé la journée à conduire."
+  },
+  {
+   "start": 10.72,
+   "end": 11.53,
+   "text": "Parce que cette année..."
+  },
+  {
+   "start": 11.89,
+   "end": 13.46,
+   "text": "vous partez avec un chauffeur privé."
+  },
+  {
+   "start": 13.9,
+   "end": 14.38,
+   "text": "Jippe"
+  },
+  {
+   "start": 14.93,
+   "end": 15.51,
+   "text": "Trois jours."
+  },
+  {
+   "start": 15.97,
+   "end": 17.66,
+   "text": "Il vous emmène, il reste avec vous."
+  },
+  {
+   "start": 18.05,
+   "end": 18.51,
+   "text": "Il vous ram"
+  },
+  {
+   "start": 19.12,
+   "end": 20.78,
+   "text": "Trois jours, voiture et chauffeur."
+  },
+  {
+   "start": 21.06,
+   "end": 21.7,
+   "text": "100 000 francs."
+  },
+  {
+   "start": 22.02,
+   "end": 23.44,
+   "text": "Le carburant reste à votre charge."
+  },
+  {
+   "start": 23.86,
+   "end": 25.53,
+   "text": "il ne reste plus qu'à prendre la photo."
+  },
+  {
+   "start": 26.04,
+   "end": 32.28,
+   "text": "J.P. Service Expressurben. Reservé sur WhatsApp 655 39 40 28."
+  }
+ ]
+}

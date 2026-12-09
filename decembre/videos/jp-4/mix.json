@@ -1,0 +1,36 @@
+{
+  "duree": 33.5,
+  "voix": "decembre/videos/jp-4/voix.mp3",
+  "musique": {
+    "fichier": "sons/banque/musiques/chaleureux.mp3",
+    "parties": [
+      {"de": 0.0, "a": 33.5, "source": 0.0, "gain": 1.0}
+    ],
+    "sansVoix": 0.35,
+    "sousVoix": 0.18
+  },
+  "ambiances": [
+    {"fichier": "sons/banque/ambiances/vagues.mp3", "de": 2.5, "a": 33.5, "gain": 0.2}
+  ],
+  "effets": [
+    {"a": 0.0, "nom": "whoosh-rapide", "gain": 0.6, "quoi": "image 0 : le polaroïd tombe en tournant"},
+    {"a": 0.0, "nom": "papier", "gain": 0.5, "quoi": "papier du polaroïd"},
+    {"a": 0.48, "nom": "pop", "gain": 0.6, "filtre": "lowpass=f=900", "quoi": "arrêt net sur la table, pop sourd"},
+    {"a": 0.48, "nom": "impact-grave-1", "gain": 0.3, "filtre": "lowpass=f=300", "quoi": "petit choc grave à l'arrêt"},
+    {"a": 2.5, "nom": "scintillement", "gain": 0.3, "quoi": "la photo commence à se révéler"},
+    {"a": 4.5, "nom": "papier", "gain": 0.45, "quoi": "le polaroïd glisse pour faire place au collage"},
+    {"a": 4.9, "nom": "papier", "gain": 0.5, "quoi": "ticket « Kribi · 3 jours »"},
+    {"a": 5.15, "nom": "papier", "gain": 0.45, "quoi": "liste manuscrite collée"},
+    {"a": 7.0, "nom": "clic", "gain": 0.6, "quoi": "tampon bleu « 1 JANV 2027 »"},
+    {"a": 9.85, "nom": "frappe", "gain": 0.3, "duree": 0.4, "filtre": "lowpass=f=2500", "quoi": "« conduire » barré au feutre"},
+    {"a": 10.3, "nom": "papier", "gain": 0.55, "quoi": "page de la carte"},
+    {"a": 10.6, "nom": "frappe", "gain": 0.18, "duree": 3.5, "filtre": "lowpass=f=1800,atempo=0.8", "quoi": "le feutre bleu trace le trajet"},
+    {"a": 14.9, "nom": "papier", "gain": 0.55, "quoi": "page du plan P7 dans un polaroïd"},
+    {"a": 19.1, "nom": "papier", "gain": 0.6, "quoi": "étiquette de prix qui se colle"},
+    {"a": 21.05, "nom": "pop", "gain": 0.5, "quoi": "« 100 000 FCFA »"},
+    {"a": 23.8, "nom": "papier", "gain": 0.5, "quoi": "page finale"},
+    {"a": 23.95, "nom": "succes", "gain": 0.35, "quoi": "le polaroïd est complet et net"},
+    {"a": 26.05, "nom": "pop", "gain": 0.55, "quoi": "logo JP collé comme un autocollant"},
+    {"a": 26.05, "nom": "papier", "gain": 0.4, "quoi": "autocollant"}
+  ]
+}
