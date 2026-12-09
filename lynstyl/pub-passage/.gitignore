@@ -1,3 +1,6 @@
 node_modules/
 out/*.png
 out/*.jpg
+# photos originales (visages nets) : jamais publiées
+sources/
+build/

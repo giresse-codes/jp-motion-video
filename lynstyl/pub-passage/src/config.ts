@@ -1,20 +1,17 @@
 // =============================================================================
-// LYNSTYL — « LE PASSAGE »  ·  tous les textes et réglages de la pub sont ici.
+// LYNSTYL — « LE PASSAGE » v2  ·  tous les textes et réglages de la pub sont ici.
 // Les horodatages viennent de la voix réelle (src/timing.json, généré par
-// scripts/timing.py à partir de la transcription Whisper + détection de silences).
+// scripts/timing_v2.py : transcription Whisper mot à mot + silences ffmpeg).
+// Le flou des visages se règle à part, photo par photo : flou-config.json.
 // =============================================================================
 
 export const VIDEO = {
   width: 1080,
   height: 1920,
   fps: 30,
-  // secondes ajoutées après le dernier mot de la voix (tenue + raccord de boucle)
-  tail: 1.0,
-  // durée du fondu final qui rejoint la toute première image (boucle)
-  loopBlend: 0.45,
+  tail: 0.6, // tenue après le dernier mot (le numéro reste à l'écran jusqu'à la fin)
+  transition: 0.45, // durée des transitions (0,4 à 0,5 s)
 };
-
-export const SAFE = {top: 220, bottom: 380};
 
 export const PALETTE = {
   night: '#0E1A3A',
@@ -24,158 +21,106 @@ export const PALETTE = {
   black: '#07070A',
 };
 
+// ---------------------------------------------------------------- slogan et numéro
 export const BRAND = {
   name: 'LYNSTYL',
-  slogan: ["La haute couture", "aux allures d'antan", 'et de modernité'],
-  // [NUMÉRO] n'était pas fourni : numéros du flyer LYNSTYL. Remplacer ici.
-  whatsapp: '671 445 049',
-  whatsappAlt: '690 546 111',
-  city: 'Douala',
+  // « LYNSTYL — La haute couture aux allures d'antan et de modernité », découpé en lignes d'affichage
+  sloganLines: ['LYNSTYL —', 'La haute couture', "aux allures d'antan", 'et de modernité'],
+  sloganEn: "Haute couture, yesterday's allure, today's edge", // ligne 19, sous le slogan français
+  whatsapp: '671 445 049', // [NUMÉRO] : celui que dit la voix
+  whatsappAlt: '690 546 111', // second numéro (« Again… » dans la voix)
+  numberLabel: 'WHATSAPP',
+  ctaFr: 'ÉCRIS-NOUS SUR WHATSAPP', // sur « Écris-nous sur WhatsApp »
+  ctaEn: 'Tell us the outfit you dream of.', // sur « Tell us… »
 };
 
-// Son : la banque sons/banque/ n'existe pas encore dans le dépôt.
-// Dès qu'elle est là, renseigner les chemins (relatifs au dossier assets/,
-// ex. 'sons/minimal-tech.mp3') : la musique et les effets seront mixés automatiquement.
+// ---------------------------------------------------------------- mise en page
+export const LAYOUT = {
+  logo: {x: 40, y: 40, width: 330}, // logo permanent, 100 %, ≥ 320 px, dans la bande du haut
+  bandBottom: 392, // la photo ne monte jamais au-dessus : bande du haut propre (logo, étiquettes, mot géant)
+  panel: {x: 404, width: 636}, // zone de texte à droite du logo
+  maxZoom: 1.28, // jamais plus de 1,3 x
+  introLogo: 1.2, // logo géant au centre au tout début
+};
+
+// ---------------------------------------------------------------- son
+// La banque sons/banque/ n'existe toujours pas dans le dépôt : à renseigner quand elle sera là.
 export const SOUND = {
-  voice: 'voix-norm.mp3', // voix.mp3 normalisée (loudnorm, -15,6 LUFS, crête -1,7 dBFS), calage identique
-  music: null as string | null, // ex. 'sons/minimal-tech.mp3'
+  voice: 'voix-norm.mp3', // voix.mp3 normalisée (-16,6 LUFS, crête -1,6 dBFS), calage identique (décalage 0 ms)
+  music: null as string | null,
   musicVolumeUnderVoice: 0.18,
   musicVolumeAlone: 0.35,
-  // un effet par entrée de look (même ordre que LOOKS) ; null = pas d'effet
-  lookSfx: [null, null, null, null, null, null, null, null, null, null] as (string | null)[],
-  sfxVolume: 0.5,
 };
+
+// Pauses ajoutées dans la voix, au milieu du silence qui précède la ligne indiquée (secondes).
+// La voix telle quelle ne laisse pas 6 s à chaque look : ces pauses allongent les plus courts
+// sans dépasser 1 min 50. Mettre la liste à [] pour garder la voix d'origine.
+export const PAUSES: {beforeLine: number; seconds: number}[] = [
+  {beforeLine: 6, seconds: 0.4}, // photo-02 : 5,7 s -> 6,1 s
+  {beforeLine: 7, seconds: 1.4}, // photo-03 : 4,6 s -> 6,0 s
+  {beforeLine: 10, seconds: 0.7}, // photo-07 (ligne 9 trop courte pour deux looks)
+  {beforeLine: 14, seconds: 1.0}, // inspi-02 : 3,0 s -> 4,0 s
+  {beforeLine: 15, seconds: 0.3}, // inspi-03 : 3,7 s -> 4,0 s
+];
 
 // ---------------------------------------------------------------- hook (ligne 1)
 export const HOOK = {
-  flashPhotos: ['02', '04', '09'],
-  flashEveryFrames: 9,
-  // noms prononcés au tout début (« Agbada, Toghu, Senator »)
   names: [
-    {text: 'AGBADA', cue: 'start'},
+    {text: 'WAX', cue: 'start'},
+    {text: 'AGBADA', cue: 'agbada_hook'},
     {text: 'TOGHU', cue: 'toghu_hook'},
-    {text: 'SENATOR', cue: 'senator_hook'},
   ],
-  title: 'TU CONNAIS LEURS NOMS ?', // sur « Tu connais leurs noms »
+  title: ['TU CONNAIS', 'LEURS NOMS ?'], // sur « tu connais leurs noms »
   titleEn: 'DO YOU ?', // sur « Do you ? »
 };
 
-// ---------------------------------------------------------------- looks
+// ---------------------------------------------------------------- transitions (toutes différentes)
 export type Transition =
-  | 'curtain'
-  | 'goldSweep'
-  | 'slats'
-  | 'shutter'
-  | 'whipPan'
-  | 'zoomThrough'
-  | 'circle'
-  | 'magazine'
-  | 'filmStrip'
-  | 'goldDust'
-  | 'diagonalSplit';
+  | 'goldSweep' | 'slats' | 'shutter' | 'whipPan' | 'zoomThrough' | 'circle' | 'magazine' | 'filmStrip'
+  | 'goldCurtain' | 'doors' | 'pushUp' | 'blinds' | 'irisRect' | 'diagonalSplit' | 'spinZoom' | 'crossBlur' | 'fadeToLogo';
 
-export type Caption = {text: string; from: string; gold?: boolean};
-
-export type Look = {
-  photo: string; // numéro de photo (assets/cut/cut-XX.png)
-  line: number; // ligne de voix (1..11)
-  startCue?: string; // si le look commence au milieu d'une ligne (cue de timing.json)
-  label: string;
+// ---------------------------------------------------------------- scènes, dans l'ordre de la vidéo
+export type Scene = {
+  id: string;
+  kind: 'look' | 'curtain' | 'inspi' | 'end';
+  photo?: string; // assets/v2/<photo>.jpg
+  line: number; // ligne de voix où la scène commence (1..20)
+  startCue?: string; // ou un mot précis à l'intérieur de la ligne
+  delay?: number; // secondes après le début de la ligne (fin : la photo-10 s'efface pendant la ligne 19)
+  transitionIn?: Transition;
+  label?: string;
   sublabel?: string;
-  bigWord: string;
-  mode: 'full' | 'half'; // full = en pied sur le podium ; half = cadré à la taille
-  focus?: [number, number]; // point de zoom (fraction de l'image source)
+  bigWord?: string; // mot géant, dans la bande du haut uniquement (jamais sur la tenue)
   treatment?: 'toghu' | 'finale';
-  transitionIn: Transition;
-  captions: Caption[]; // mots de la voix, dans la langue parlée à cet instant
+  lang?: 'fr' | 'en'; // inspirations : langue de la voix -> sous-ligne de la pastille
+  watermarks?: [number, number, number, number][]; // inspirations : filigranes (x0,y0,x1,y1 en fraction), toujours dans le cadre
 };
 
-export const LOOKS: Look[] = [
-  {
-    photo: '01', line: 2, label: 'CHEMISE COUTURE · LIN', bigWord: 'LIN', mode: 'full',
-    transitionIn: 'curtain',
-    captions: [
-      {text: 'On commence en douceur', from: 'en'},
-      {text: "lin · bleu nuit · touche d'or", from: 'lin', gold: true},
-    ],
-  },
-  {
-    photo: '07', line: 3, label: 'CHEMISE COUTURE · BORDEAUX', bigWord: 'BORDEAUX', mode: 'full',
-    transitionIn: 'goldSweep',
-    captions: [
-      {text: 'Même coupe ? Version bordeaux.', from: 'même'},
-      {text: 'Le bureau le lundi, le mariage le samedi.', from: 'le', gold: true},
-    ],
-  },
-  {
-    photo: '06', line: 4, label: 'SENATOR', bigWord: 'SENATOR', mode: 'full',
-    transitionIn: 'slats',
-    captions: [
-      {text: 'White, golden embroidery.', from: 'white'},
-      {text: 'Sharp. Simple. Always on time.', from: 'sharp', gold: true},
-    ],
-  },
-  {
-    photo: '02', line: 5, label: 'AGBADA · YORUBA', bigWord: 'AGBADA', mode: 'full',
-    transitionIn: 'shutter',
-    captions: [
-      {text: 'Né chez les Yoruba', from: 'naît'},
-      {text: "bleu nuit · brodé d'or", from: 'bleu', gold: true},
-    ],
-  },
-  {
-    photo: '03', line: 6, label: 'AGBADA · BLANC & OR', bigWord: 'BLANC', mode: 'full',
-    transitionIn: 'whipPan',
-    captions: [{text: 'It feels like a ceremony.', from: 'it', gold: true}],
-  },
-  {
-    photo: '04', line: 7, label: 'AGBADA · ÉMERAUDE', bigWord: 'ÉMERAUDE', mode: 'full',
-    transitionIn: 'zoomThrough',
-    captions: [{text: 'Il entre dans la pièce avant toi.', from: 'il', gold: true}],
-  },
-  {
-    photo: '05', line: 8, label: 'WAX · ANKARA', bigWord: 'WAX', mode: 'half',
-    transitionIn: 'circle',
-    captions: [{text: 'And for two ?', from: 'and'}],
-  },
-  {
-    photo: '08', line: 8, startCue: 'wax', label: 'TUNIQUE BRODÉE · WAX', bigWord: 'BRODÉ', mode: 'half',
-    transitionIn: 'magazine',
-    captions: [
-      {text: 'Wax & embroidery', from: 'wax'},
-      {text: 'Matching. Never copy-paste.', from: 'matching', gold: true},
-    ],
-  },
-  {
-    photo: '09', line: 9, label: 'TOGHU · BAMENDA (NORD-OUEST)', sublabel: 'black velvet, hand-embroidered',
-    bigWord: 'TOGHU', mode: 'half', focus: [0.42, 0.52], treatment: 'toghu',
-    transitionIn: 'filmStrip',
-    captions: [
-      {text: 'Now this one ?', from: 'now'},
-      {text: 'Once worn by chiefs and notables.', from: 'once', gold: true},
-    ],
-  },
-  {
-    photo: '10', line: 10, label: 'BORDEAUX & OR · SUR MESURE', bigWord: 'COUTURE', mode: 'half', treatment: 'finale',
-    transitionIn: 'goldDust',
-    captions: [
-      {text: 'Tout est cousu sur mesure', from: 'tout'},
-      {text: 'every thread made for you.', from: 'every', gold: true},
-    ],
-  },
+export const SCENES: Scene[] = [
+  {id: 'photo-05', kind: 'look', photo: 'photo-05', line: 1, label: 'WAX · ANKARA', bigWord: 'WAX'},
+  {id: 'photo-08', kind: 'look', photo: 'photo-08', line: 4, transitionIn: 'goldSweep', label: 'TUNIQUE BRODÉE · WAX', bigWord: 'BRODÉ'},
+  {id: 'photo-02', kind: 'look', photo: 'photo-02', line: 5, transitionIn: 'slats', label: 'AGBADA · YORUBA', bigWord: 'AGBADA'},
+  {id: 'photo-03', kind: 'look', photo: 'photo-03', line: 6, transitionIn: 'shutter', label: 'AGBADA · BLANC & OR', bigWord: 'BLANC'},
+  {id: 'photo-04', kind: 'look', photo: 'photo-04', line: 7, transitionIn: 'whipPan', label: 'AGBADA · ÉMERAUDE', bigWord: 'ÉMERAUDE'},
+  {id: 'photo-06', kind: 'look', photo: 'photo-06', line: 8, transitionIn: 'zoomThrough', label: 'SENATOR', bigWord: 'SENATOR'},
+  {id: 'photo-01', kind: 'look', photo: 'photo-01', line: 9, transitionIn: 'circle', label: 'CHEMISE COUTURE · LIN', bigWord: 'LIN'},
+  {id: 'photo-07', kind: 'look', photo: 'photo-07', line: 9, startCue: 'bordeaux_samedi', transitionIn: 'magazine', label: 'CHEMISE COUTURE · BORDEAUX', bigWord: 'BORDEAUX'},
+  {id: 'photo-09', kind: 'look', photo: 'photo-09', line: 10, transitionIn: 'filmStrip', label: 'TOGHU · BAMENDA (NORD-OUEST)', sublabel: 'black velvet, hand-embroidered', bigWord: 'TOGHU', treatment: 'toghu'},
+  {id: 'rideau', kind: 'curtain', photo: 'photo-09', line: 11, transitionIn: 'goldCurtain'},
+  {id: 'inspi-01', kind: 'inspi', photo: 'inspi-01', line: 12, transitionIn: 'doors', label: 'ASO-OKE · YORUBA', lang: 'en', watermarks: [[0.37, 0.545, 0.99, 0.995]]},
+  {id: 'inspi-02', kind: 'inspi', photo: 'inspi-02', line: 13, transitionIn: 'pushUp', label: 'CORTÈGE · MARIAGE TRADITIONNEL', lang: 'fr', watermarks: [[0.86, 0.94, 1.0, 0.995]]},
+  {id: 'inspi-03', kind: 'inspi', photo: 'inspi-03', line: 14, transitionIn: 'blinds', label: 'NDOP REVISITÉ · CAMEROUN', lang: 'fr', watermarks: [[0.59, 0.485, 0.765, 0.515]]},
+  {id: 'inspi-04', kind: 'inspi', photo: 'inspi-04', line: 15, transitionIn: 'irisRect', label: 'MARIAGE IGBO', lang: 'en', watermarks: [[0.05, 0.915, 0.23, 0.96]]},
+  {id: 'inspi-05', kind: 'inspi', photo: 'inspi-05', line: 16, transitionIn: 'diagonalSplit', label: 'DELTA DU NIGER', lang: 'fr', watermarks: [[0.85, 0.88, 0.975, 0.975]]},
+  {id: 'inspi-06', kind: 'inspi', photo: 'inspi-06', line: 17, transitionIn: 'spinZoom', label: 'IGBO · DENTELLE & WAX', lang: 'en', watermarks: [[0.39, 0.64, 0.76, 0.68]]},
+  {id: 'photo-10', kind: 'look', photo: 'photo-10', line: 18, transitionIn: 'crossBlur', label: 'BORDEAUX & OR · SUR MESURE', bigWord: 'COUTURE', treatment: 'finale'},
+  {id: 'fin', kind: 'end', line: 19, delay: 0.8, transitionIn: 'fadeToLogo'},
 ];
 
-// ---------------------------------------------------------------- fin (ligne 11)
-export const END = {
-  transitionIn: 'diagonalSplit' as Transition,
-  ctaFr: 'ÉCRIS-NOUS SUR WHATSAPP', // sur « Écris-nous sur WhatsApp »
-  ctaFrCue: 'écris',
-  ctaEn: 'Tell us the outfit you dream of.', // sur « tell us the outfit… »
-  ctaEnCue: 'tell',
-  sloganCue: 'la',
-  numberLabel: 'WHATSAPP',
-  tagline: 'HAUTE COUTURE · CRÉATION · ÉLÉGANCE',
+// ---------------------------------------------------------------- textes fixes
+export const CURTAIN_TEXT = "ET CE N'EST PAS TOUT…"; // sur « Et ce n'est pas tout » (ligne 11)
+export const INSPI = {
+  pill: 'INSPIRATIONS', // pastille fixe pendant tout le segment
+  subFr: 'On peut aussi les coudre pour toi',
+  subEn: 'We can sew these for you',
 };
-
-// Le petit logo en haut à droite reste visible jusqu'au début de cette ligne.
-export const SMALL_LOGO_UNTIL_LINE = 9;

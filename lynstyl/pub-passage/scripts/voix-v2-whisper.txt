@@ -1,0 +1,70 @@
+[0.00-4.50]  Wax, Akbada, Togu, tu connais leurs noms ? Do you ?
+   Wax,@0.00-0.70 Akbada,@0.84-1.36 Togu,@1.70-2.14 tu@2.30-2.42 connais@2.42-2.66 leurs@2.66-2.84 noms@2.84-3.16 ?@3.16-3.46 Do@3.46-3.58 you@3.58-3.98 ?@3.98-4.50
+[4.50-8.08]  Elly and Steel, la haute couture aux allures d'antan et de modernité.
+   Elly@4.50-4.82 and@4.82-4.96 Steel,@4.96-5.16 la@5.60-5.80 haute@5.80-5.96 couture@5.96-6.38 aux@6.38-6.54 allures@6.54-6.80 d@6.80-6.92 'antan@6.92-7.18 et@7.18-7.36 de@7.36-7.60 modernité.@7.60-8.08
+[8.58-11.90]  Ça commence en bleu. Le wax pour elle, la tunique brodée pour lui,
+   Ça@8.58-8.78 commence@8.78-9.06 en@9.06-9.28 bleu.@9.28-9.56 Le@9.76-9.98 wax@9.98-10.20 pour@10.20-10.44 elle,@10.44-10.66 la@10.82-10.96 tunique@10.96-11.22 brodée@11.22-11.44 pour@11.44-11.64 lui,@11.64-11.90
+[12.26-15.84]  a sorti jamais identique. Same family, different story.
+   a@12.26-12.42 sorti@12.42-12.90 jamais@12.90-13.22 identique.@13.22-13.94 Same@14.26-14.38 family,@14.38-14.86 different@15.28-15.46 story.@15.46-15.84
+[16.32-17.90]  Blue and gold, cut for two.
+   Blue@16.32-16.50 and@16.50-16.76 gold,@16.76-17.02 cut@17.36-17.48 for@17.48-17.72 two.@17.72-17.90
+[18.42-20.14]  Puis l'Akbada, né chez les Yoruba.
+   Puis@18.42-18.58 l@18.58-18.72 'Akbada,@18.72-19.20 né@19.38-19.52 chez@19.52-19.64 les@19.64-19.80 Yoruba.@19.80-20.14
+[20.64-23.66]  Bleu nuit brodé d'or, on le porte comme on entre en scène.
+   Bleu@20.64-20.86 nuit@20.86-21.00 brodé@21.00-21.46 d@21.46-21.56 'or,@21.56-21.72 on@21.98-22.14 le@22.14-22.38 porte@22.38-22.64 comme@22.64-22.98 on@22.98-23.16 entre@23.16-23.30 en@23.30-23.48 scène.@23.48-23.66
+[24.14-25.82]  In white, it feels like a ceremony.
+   In@24.14-24.32 white,@24.32-24.58 it@24.72-24.86 feels@24.86-25.08 like@25.08-25.30 a@25.30-25.42 ceremony.@25.42-25.82
+[26.40-28.40]  Every motif stitched with patience.
+   Every@26.40-26.72 motif@26.72-27.20 stitched@27.20-27.70 with@27.70-28.02 patience.@28.02-28.40
+[28.40-32.38]  En emerald, il entre dans la pièce avant toi, et il y reste.
+   En@28.40-29.14 emerald,@29.14-29.52 il@29.82-30.00 entre@30.00-30.22 dans@30.22-30.38 la@30.38-30.54 pièce@30.54-30.78 avant@30.78-31.06 toi,@31.06-31.40 et@31.58-31.76 il@31.76-31.88 y@31.88-32.00 reste.@32.00-32.38
+[32.92-34.72]  Prefer something lighter ? The senator.
+   Prefer@32.92-33.08 something@33.08-33.44 lighter@33.44-33.80 ?@33.80-34.10 The@34.10-34.32 senator.@34.32-34.72
+[35.36-36.68]  White, gold embroidery.
+   White,@35.36-35.72 gold@35.98-36.24 embroidery.@36.24-36.68
+[37.24-39.24]  Sharp, simple, always on time.
+   Sharp,@37.24-37.52 simple,@37.90-38.16 always@38.52-38.76 on@38.76-39.02 time.@39.02-39.24
+[39.78-41.06]  Et la chemise couture en lin.
+   Et@39.78-39.92 la@39.92-40.06 chemise@40.06-40.30 couture@40.30-40.70 en@40.70-40.92 lin.@40.92-41.06
+[41.50-43.48]  Bleu nuit le lundi, bordeaux le samedi.
+   Bleu@41.50-41.72 nuit@41.72-41.82 le@41.82-41.98 lundi,@41.98-42.34 bordeaux@42.58-42.78 le@42.78-42.94 samedi.@42.94-43.48
+[43.92-44.84]  Now this one.
+   Now@43.92-44.14 this@44.14-44.46 one.@44.46-44.84
+[45.30-47.42]  Togu, from Bamenda, in the grass fields.
+   Togu,@45.30-45.70 from@45.88-46.04 Bamenda,@46.04-46.48 in@46.70-46.84 the@46.84-46.96 grass@46.96-47.16 fields.@47.16-47.42
+[47.92-51.64]  Black velvet, embroidered by hand, once worn by chiefs and notables.
+   Black@47.92-48.14 velvet,@48.14-48.60 embroidered@48.86-49.24 by@49.24-49.50 hand,@49.50-49.70 once@50.10-50.36 worn@50.36-50.52 by@50.52-50.80 chiefs@50.80-51.12 and@51.12-51.24 notables.@51.24-51.64
+[52.14-52.88]  Et ce n'est pas tout.
+   Et@52.14-52.28 ce@52.28-52.44 n@52.44-52.52 'est@52.52-52.56 pas@52.56-52.70 tout.@52.70-52.88
+[53.38-56.34]  Lean Steel, c'est la haute couture aux allures d'antan et de modernité.
+   Lean@53.38-53.66 Steel,@53.66-53.90 c@54.06-54.18 'est@54.18-54.22 la@54.22-54.42 haute@54.42-54.60 couture@54.60-54.98 aux@54.98-55.12 allures@55.12-55.34 d@55.34-55.48 'antan@55.48-55.66 et@55.66-55.74 de@55.74-55.94 modernité.@55.94-56.34
+[56.34-58.26]  Tout ce que tu as en tête, on le coup.
+   Tout@56.34-56.80 ce@56.80-56.98 que@56.98-57.04 tu@57.04-57.16 as@57.16-57.24 en@57.24-57.36 tête,@57.36-57.64 on@57.86-57.92 le@57.92-58.14 coup.@58.14-58.26
+[58.86-62.40]  Assaut au quai, the stripes woven by hand for a wedding that wants color.
+   Assaut@58.86-59.16 au@59.16-59.30 quai,@59.30-59.62 the@59.84-59.88 stripes@59.88-60.24 woven@60.24-60.50 by@60.50-60.84 hand@60.84-61.02 for@61.02-61.32 a@61.32-61.48 wedding@61.48-61.64 that@61.64-61.90 wants@61.90-62.02 color.@62.02-62.40
+[63.06-65.64]  Le cortège en blanc et vert pour que tout le monde arrive ensemble.
+   Le@63.06-63.16 cortège@63.16-63.60 en@63.60-63.82 blanc@63.82-63.90 et@63.90-64.10 vert@64.10-64.30 pour@64.30-64.54 que@64.54-64.70 tout@64.70-64.82 le@64.82-64.86 monde@64.86-64.98 arrive@64.98-65.22 ensemble.@65.22-65.64
+[66.08-69.38]  Le n'dop provisité, indigo et blanc, du cameroune à la couture.
+   Le@66.08-66.20 n'dop@66.20-66.48 provisité,@66.48-67.06 indigo@67.48-67.80 et@67.80-68.00 blanc,@68.00-68.14 du@68.38-68.46 cameroune@68.46-68.78 à@68.78-68.86 la@68.86-68.98 couture.@68.98-69.38
+[69.94-71.40]  Red and white, Igbo style.
+   Red@69.94-70.06 and@70.06-70.28 white,@70.28-70.58 Igbo@70.76-71.02 style.@71.02-71.40
+[71.80-74.88]  Coral beads, lace and a head tie that stops the crowd.
+   Coral@71.80-72.10 beads,@72.10-72.44 lace@72.80-73.02 and@73.02-73.40 a@73.40-73.62 head@73.62-73.80 tie@73.80-73.92 that@73.92-74.24 stops@74.24-74.40 the@74.40-74.64 crowd.@74.64-74.88
+[75.54-79.12]  Coraille, crème et fleurs brunes, un couple du delta, tout en finesse.
+   Coraille,@75.54-75.94 crème@75.98-76.16 et@76.16-76.34 fleurs@76.34-76.54 brunes,@76.54-76.82 un@77.18-77.38 couple@77.38-77.56 du@77.56-77.76 delta,@77.76-78.08 tout@78.44-78.54 en@78.54-78.72 finesse.@78.72-79.12
+[79.46-83.24]  And for him, lace, wax and a cane that says I know.
+   And@79.46-79.64 for@79.64-79.86 him,@79.86-80.14 lace,@80.66-81.02 wax@81.32-81.54 and@81.54-81.96 a@81.96-82.18 cane@82.18-82.26 that@82.26-82.56 says@82.56-82.78 I@82.78-83.10 know.@83.10-83.24
+[83.88-85.54]  Et pour finir, bordeaux et or.
+   Et@83.88-84.06 pour@84.06-84.20 finir,@84.20-84.78 bordeaux@85.04-85.26 et@85.26-85.38 or.@85.38-85.54
+[85.54-88.92]  Tout est cousu sur mesure, every thread made for you.
+   Tout@85.54-85.98 est@85.98-86.18 cousu@86.18-86.38 sur@86.38-86.56 mesure,@86.56-86.84 every@87.32-87.54 thread@87.54-87.86 made@87.86-88.20 for@88.20-88.42 you.@88.42-88.92
+[89.34-92.42]  Lean Steel, la haute couture aux allures d'antan et de modernité.
+   Lean@89.34-89.52 Steel,@89.52-89.86 la@90.26-90.40 haute@90.40-90.58 couture@90.58-90.94 aux@90.94-91.08 allures@91.08-91.28 d@91.28-91.42 'antan@91.42-91.58 et@91.58-91.70 de@91.70-91.88 modernité.@91.88-92.42
+[92.92-95.38]  Haute couture, yesterday's allure, today's edge.
+   Haute@92.92-93.08 couture,@93.08-93.54 yesterday's@93.78-94.26 allure,@94.26-94.56 today's@94.80-95.18 edge.@95.18-95.38
+[96.06-100.34]  Écris-nous sur WhatsApp, 671-445-049.
+   Écris@96.06-96.20 -nous@96.20-96.30 sur@96.30-96.44 WhatsApp,@96.44-96.88 671@97.22-98.02 -445@98.02-99.08 -049.@99.08-100.34
+[100.72-103.68]  Again, 690-540-611.
+   Again,@100.72-100.92 690@101.36-101.98 -540@101.98-102.88 -611.@102.88-103.68
+[104.16-105.16]  Tell us the outfit you dream of.
+   Tell@104.16-104.20 us@104.20-104.34 the@104.34-104.46 outfit@104.46-104.66 you@104.66-104.86 dream@104.86-105.00 of.@105.00-105.16
