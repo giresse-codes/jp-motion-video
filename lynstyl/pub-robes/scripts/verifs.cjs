@@ -7,7 +7,7 @@ const fs = require('fs');
 fs.mkdirSync('out/captures', {recursive: true});
 SCENES.forEach((s, i) => {
   const a = T.SCENE_STARTS[i], b = T.sceneEnd(i);
-  const at = s.kind === 'end' ? T.cue('num2') + 1.0 : s.kind === 'hook' ? 0.3 : s.kind === 'brand' ? b - 0.6 : (s.labelLine ? T.lineStart(s.labelLine) + 0.9 : a + Math.max(0.45, 0.06 * (b - a)));
+  const at = s.kind === 'outro' ? (a + b) / 2 : s.kind === 'end' ? T.cue('num2') + 1.0 : s.kind === 'hook' ? 0.3 : s.kind === 'brand' ? b - 0.6 : (s.labelLine ? T.lineStart(s.labelLine) + 0.9 : a + Math.max(0.45, 0.06 * (b - a)));
   const out = `out/captures/${String(i + 1).padStart(2, '0')}-${s.id}.jpg`;
   execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-y', '-ss', at.toFixed(3), '-i', 'out/lynstyl-robes.mp4', '-frames:v', '1', '-q:v', '2', out]);
   console.log(out, at.toFixed(2));

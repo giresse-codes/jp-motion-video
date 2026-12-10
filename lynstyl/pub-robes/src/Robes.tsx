@@ -1,7 +1,7 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Img, Sequence, interpolate, random, staticFile, useCurrentFrame} from 'remotion';
 import {LAYOUT, PALETTE, SCENES, SOUND, Transition, VIDEO} from './config';
-import {AUDIO_SEGMENTS, SCENE_STARTS, TOTAL, sceneEnd, speaking} from './timing';
+import {AUDIO_SEGMENTS, OUTRO_START, SCENE_STARTS, TOTAL, sceneEnd, speaking} from './timing';
 import {loadFonts} from './fonts';
 import {HookScene, Scene} from './scenes';
 import {Grain, H, W, clamp, easeIn, easeOut, smooth} from './stage';
@@ -170,6 +170,16 @@ const renderTransition = (kind: Transition, {out, inn, p, t}: TP): React.ReactNo
         </>
       );
     }
+    case 'softZoom': {
+      // la carte finale s'efface en s'agrandissant ; le flyer se pose
+      const e = smooth(p);
+      return (
+        <>
+          <div style={full}>{inn}</div>
+          <div style={{...full, opacity: 1 - e, transform: `scale(${1 + 0.12 * e})`, filter: `brightness(${1 + 0.4 * Math.sin(Math.PI * p)})`}}>{out}</div>
+        </>
+      );
+    }
     case 'pushUp': {
       const e = smooth(p);
       return (
@@ -198,11 +208,20 @@ const Logo: React.FC<{t: number}> = ({t}) => {
       cur = lerpBox(band, brand, smooth(clamp((t - a + 0.2) / 0.6)) * (1 - smooth(clamp((t - b + 0.2) / 0.5))));
     }
     if (sc.kind === 'end' && t >= a) {
-      cur = lerpBox(band, end, smooth(clamp((t - a) / 0.8)) * (1 - smooth(clamp((t - (TOTAL - VIDEO.loopBlend)) / VIDEO.loopBlend))));
+      cur = lerpBox(band, end, smooth(clamp((t - a) / 0.8)));
     }
   });
+  // flyer de fin : le logo superposé s'efface (le flyer porte déjà le logo) puis revient dans la bande avec la boucle
+  const [pre, post] = windowOf('softZoom');
+  const loopK = smooth(clamp((t - (TOTAL - VIDEO.loopBlend)) / VIDEO.loopBlend));
+  let op = 1;
+  if (t >= OUTRO_START - pre) {
+    op = t >= TOTAL - VIDEO.loopBlend ? loopK : 1 - clamp((t - (OUTRO_START - pre)) / (pre + post));
+    if (t >= TOTAL - VIDEO.loopBlend) cur = band;
+  }
+  if (op <= 0) return null;
   return (
-    <Img src={staticFile('v/logo-trim.png')} style={{position: 'absolute', left: cur.x, top: cur.y, width: cur.w, height: cur.w * LAYOUT.logoRatio,
+    <Img src={staticFile('v/logo-trim.png')} style={{position: 'absolute', opacity: op, left: cur.x, top: cur.y, width: cur.w, height: cur.w * LAYOUT.logoRatio,
       filter: 'drop-shadow(0 4px 18px rgba(0,0,0,0.6))'}} />
   );
 };

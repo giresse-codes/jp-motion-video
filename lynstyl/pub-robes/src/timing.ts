@@ -25,7 +25,8 @@ export const shift = (t: number) => t + INSERTS.filter((i) => i.atFrame / fps <=
 export const lineStart = (n: number) => (n === 1 ? 0 : shift(rawLine(n)));
 export const cue = (k: string) => (k === 'start' ? 0 : shift(RAW_CUES[k]));
 export const VOICE_END = shift(timing.voiceEnd);
-export const TOTAL = VOICE_END + VIDEO.tail;
+export const OUTRO_START = VOICE_END + VIDEO.tail;
+export const TOTAL = OUTRO_START + VIDEO.outro;
 export const TOTAL_FRAMES = Math.ceil(TOTAL * fps);
 
 /** morceaux de voix à poser bout à bout (entre les pauses) */
@@ -38,7 +39,7 @@ export const AUDIO_SEGMENTS = (() => {
   });
 })();
 
-export const SCENE_STARTS: number[] = SCENES.map((s, i) => (i === 0 ? 0 : lineStart(s.line)));
+export const SCENE_STARTS: number[] = SCENES.map((s, i) => (i === 0 ? 0 : s.kind === 'outro' ? OUTRO_START : lineStart(s.line)));
 export const sceneEnd = (i: number) => (i + 1 < SCENE_STARTS.length ? SCENE_STARTS[i + 1] : TOTAL);
 export const sceneIndexAt = (t: number) => {
   let i = 0;

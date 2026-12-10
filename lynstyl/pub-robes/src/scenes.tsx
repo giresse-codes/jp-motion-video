@@ -323,8 +323,22 @@ export const EndScene: React.FC<{t: number}> = ({t}) => {
   );
 };
 
+/** flyer de fin : entier, net, plein écran, rien par-dessus */
+const OutroScene: React.FC<{i: number}> = ({i}) => {
+  const sc = SCENES[i];
+  const {w, h} = P[sc.photo!];
+  const s = Math.min(W / w, H / h);
+  return (
+    <AbsoluteFill style={{overflow: 'hidden', background: PALETTE.night}}>
+      <Img src={staticFile(`v/bg-${sc.photo}.jpg`)} style={{position: 'absolute', left: 0, top: 0, width: W, height: H}} />
+      <Img src={staticFile(`v/${sc.photo}.jpg`)} style={{position: 'absolute', left: (W - w * s) / 2, top: (H - h * s) / 2, width: w * s, height: h * s}} />
+    </AbsoluteFill>
+  );
+};
+
 export const Scene: React.FC<{i: number; t: number}> = ({i, t}) => {
   const k = SCENES[i].kind;
+  if (k === 'outro') return <OutroScene i={i} />;
   if (k === 'hook') return <HookScene t={t} />;
   if (k === 'brand') return <BrandScene i={i} t={t} />;
   if (k === 'end') return <EndScene t={t} />;

@@ -7,7 +7,8 @@ export const VIDEO = {
   width: 1080,
   height: 1920,
   fps: 30,
-  tail: 1.0, // tenue après le dernier mot
+  tail: 0.6, // tenue de la carte finale après le dernier mot, avant le flyer de fin
+  outro: 4.8, // flyer de fin (assets/flyer-fin.jpg), plein écran ; ≥ 4 s net hors transitions
   transition: 0.45, // durée des transitions (0,4 à 0,5 s)
   loopBlend: 0.45, // la dernière image rejoint la première (boucle)
 };
@@ -85,7 +86,7 @@ export const HOOK = {
 // ---------------------------------------------------------------- transitions (toutes différentes)
 export type Transition =
   | 'goldFlash' | 'satinVeil' | 'slats' | 'shutter' | 'irisCircle' | 'magazine' | 'goldDissolve'
-  | 'petals' | 'whipPan' | 'doors' | 'blinds' | 'diagonalSplit' | 'pushUp';
+  | 'petals' | 'whipPan' | 'doors' | 'blinds' | 'diagonalSplit' | 'pushUp' | 'softZoom';
 
 export type Lang = 'fr' | 'en';
 // Flou de visage : désactivé partout (demande client). Pour l'activer sur une image : actif = true et
@@ -94,7 +95,7 @@ export type Flou = {actif: boolean; ellipses: {cx: number; cy: number; rx: numbe
 
 export type Scene = {
   id: string;
-  kind: 'hook' | 'brand' | 'robe' | 'end';
+  kind: 'hook' | 'brand' | 'robe' | 'end' | 'outro';
   photo?: string; // assets/v/<photo>.jpg
   line: number;
   transitionIn?: Transition;
@@ -140,4 +141,6 @@ export const SCENES: Scene[] = [
     face: [0.42, 0.11], hem: [0.6, 0.94], keep: [[0.6, 0.02, 0.99, 0.545]], flou: NO_BLUR},
   {id: 'slogan-l15', kind: 'brand', photo: 'robe-10', line: 15, transitionIn: 'diagonalSplit', sloganCue: 'slogan_l15'},
   {id: 'fin', kind: 'end', line: 16, transitionIn: 'pushUp'},
+  // flyer de fin, en entier, sans rien par-dessus (le logo permanent s'efface : il est dans le flyer) ; démarre après la voix
+  {id: 'flyer-fin', kind: 'outro', photo: 'flyer-fin', line: 0, transitionIn: 'softZoom'},
 ];

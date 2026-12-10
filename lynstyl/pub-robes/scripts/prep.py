@@ -8,7 +8,7 @@ from PIL import Image, ImageFilter
 os.makedirs('assets/v', exist_ok=True)
 NIGHT = np.array([14, 26, 58], np.float32); GOLD = np.array([201, 160, 78], np.float32)
 info = {}
-for f in sorted(glob.glob('assets/robe-*.jpg')):
+for f in sorted(glob.glob('assets/robe-*.jpg') + ['assets/flyer-fin.jpg']):
     n = os.path.basename(f)[:-4]
     im = Image.open(f).convert('RGB')
     info[n] = dict(w=im.width, h=im.height)
