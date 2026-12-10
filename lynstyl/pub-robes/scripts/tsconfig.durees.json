@@ -1,0 +1,2 @@
+{"compilerOptions": {"target": "ES2020", "module": "node16", "moduleResolution": "node16", "resolveJsonModule": true, "esModuleInterop": true, "strict": true, "skipLibCheck": true, "outDir": "../build/ts", "rootDir": "../src"},
+ "files": ["../src/timing.ts", "../src/config.ts"]}
