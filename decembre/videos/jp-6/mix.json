@@ -1,0 +1,42 @@
+{
+  "duree": 36.5,
+  "voix": "decembre/videos/jp-6/voix.mp3",
+  "musique": {
+    "fichier": "sons/banque/musiques/ludique.mp3",
+    "parties": [
+      {"de": 0.0, "a": 16.65, "source": 0.0, "gain": 1.1},
+      {"de": 17.15, "a": 25.1, "source": 14.0, "filtre": "lowpass=f=900,lowpass=f=900", "gain": 1.2},
+      {"de": 25.1, "a": 36.5, "source": 60.0, "gain": 1.0}
+    ],
+    "sansVoix": 0.35,
+    "sousVoix": 0.18
+  },
+  "silence": [[16.65, 17.15]],
+  "clips": [
+    {"fichier": "public/jp-6/cri-gps.mp4", "a": 0.82, "source": 2.0, "duree": 0.8, "gain": 0.45},
+    {"fichier": "public/jp-veo/p3-portiere.mp4", "a": 20.5, "source": 2.7, "duree": 1.45, "gain": 0.8}
+  ],
+  "effets": [
+    {"a": 0.0, "nom": "impact-grave-1", "gain": 0.7, "quoi": "image 0 : gros plan, zoom brutal"},
+    {"a": 0.0, "nom": "glitch-1", "gain": 0.4, "quoi": "texte « Lui, c'est toi le 24 décembre. »"},
+    {"a": 3.58, "nom": "whoosh-rapide", "gain": 0.45, "quoi": "punch sur le visage + bandeau « Homo decembris »"},
+    {"a": 5.58, "nom": "whoosh-rapide", "gain": 0.45, "quoi": "coupe : auréole de sueur"},
+    {"a": 7.82, "nom": "erreur", "gain": 0.3, "quoi": "« Elle ne l'est plus. »"},
+    {"a": 8.98, "nom": "whoosh-rapide", "gain": 0.45, "quoi": "coupe : écran de GPS"},
+    {"a": 10.43, "nom": "erreur", "gain": 0.28, "duree": 0.3, "quoi": "« Faites demi-tour » 1/6"},
+    {"a": 10.75, "nom": "erreur", "gain": 0.28, "duree": 0.3, "quoi": "2/6"},
+    {"a": 11.05, "nom": "erreur", "gain": 0.28, "duree": 0.3, "quoi": "3/6"},
+    {"a": 11.35, "nom": "erreur", "gain": 0.28, "duree": 0.3, "quoi": "4/6"},
+    {"a": 11.65, "nom": "erreur", "gain": 0.28, "duree": 0.3, "quoi": "5/6"},
+    {"a": 11.95, "nom": "erreur", "gain": 0.35, "quoi": "6/6, le compteur saute à 6"},
+    {"a": 13.08, "nom": "whoosh-rapide", "gain": 0.45, "quoi": "coupe : parking vu de haut"},
+    {"a": 13.2, "nom": "tick", "gain": 0.3, "duree": 3.4, "filtre": "atempo=1.6", "quoi": "time-lapse, il tourne en rond"},
+    {"a": 17.15, "nom": "whoosh-cinema", "gain": 0.5, "quoi": "après le silence : tout devient calme et sombre, plan P4"},
+    {"a": 21.95, "nom": "whoosh-lent", "gain": 0.25, "filtre": "asetrate=48000*0.75,aresample=48000", "quoi": "lignes d'air de la clim"},
+    {"a": 23.45, "nom": "succes", "gain": 0.35, "quoi": "la tache de sueur disparaît : chemise intacte"},
+    {"a": 25.1, "nom": "bass-drop", "gain": 0.5, "quoi": "logo JP"},
+    {"a": 25.1, "nom": "impact", "gain": 0.45, "quoi": "logo JP"},
+    {"a": 27.7, "nom": "swoosh-texte", "gain": 0.35, "duree": 1.0, "quoi": "« Leave the wheel. »"},
+    {"a": 30.13, "nom": "notification", "gain": 0.4, "quoi": "« Réservez sur WhatsApp »"}
+  ]
+}

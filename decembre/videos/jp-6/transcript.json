@@ -1,0 +1,501 @@
+{
+ "words": [
+  {
+   "text": "Observer.",
+   "start": 0.0,
+   "end": 0.818
+  },
+  {
+   "text": "le",
+   "start": 1.607,
+   "end": 1.87
+  },
+  {
+   "text": "conducteur",
+   "start": 1.87,
+   "end": 2.501
+  },
+  {
+   "text": "de",
+   "start": 2.501,
+   "end": 2.764
+  },
+  {
+   "text": "décembre.",
+   "start": 2.764,
+   "end": 3.29
+  },
+  {
+   "text": "dans",
+   "start": 3.644,
+   "end": 3.941
+  },
+  {
+   "text": "son",
+   "start": 3.941,
+   "end": 4.188
+  },
+  {
+   "text": "habitat",
+   "start": 4.188,
+   "end": 4.632
+  },
+  {
+   "text": "naturel.",
+   "start": 4.632,
+   "end": 5.077
+  },
+  {
+   "text": "Il",
+   "start": 5.684,
+   "end": 5.872
+  },
+  {
+   "text": "a",
+   "start": 5.872,
+   "end": 6.06
+  },
+  {
+   "text": "mis",
+   "start": 6.06,
+   "end": 6.249
+  },
+  {
+   "text": "sa",
+   "start": 6.249,
+   "end": 6.437
+  },
+  {
+   "text": "plus",
+   "start": 6.437,
+   "end": 6.662
+  },
+  {
+   "text": "belle",
+   "start": 6.662,
+   "end": 6.926
+  },
+  {
+   "text": "chemise.",
+   "start": 6.926,
+   "end": 7.264
+  },
+  {
+   "text": "Elle",
+   "start": 7.821,
+   "end": 8.054
+  },
+  {
+   "text": "ne",
+   "start": 8.054,
+   "end": 8.247
+  },
+  {
+   "text": "l'",
+   "start": 8.247,
+   "end": 8.441
+  },
+  {
+   "text": "Le",
+   "start": 9.062,
+   "end": 9.342
+  },
+  {
+   "text": "GPS",
+   "start": 9.342,
+   "end": 9.622
+  },
+  {
+   "text": "lui",
+   "start": 9.622,
+   "end": 9.902
+  },
+  {
+   "text": "dit",
+   "start": 9.902,
+   "end": 10.181
+  },
+  {
+   "text": "Faites",
+   "start": 10.434,
+   "end": 10.91
+  },
+  {
+   "text": "demi-t",
+   "start": 10.91,
+   "end": 11.327
+  },
+  {
+   "text": "pour",
+   "start": 11.809,
+   "end": 12.003
+  },
+  {
+   "text": "la",
+   "start": 12.003,
+   "end": 12.165
+  },
+  {
+   "text": "6ème",
+   "start": 12.165,
+   "end": 12.359
+  },
+  {
+   "text": "fois",
+   "start": 12.359,
+   "end": 12.553
+  },
+  {
+   "text": "il",
+   "start": 13.195,
+   "end": 13.407
+  },
+  {
+   "text": "cherche",
+   "start": 13.407,
+   "end": 13.789
+  },
+  {
+   "text": "une",
+   "start": 13.789,
+   "end": 14.001
+  },
+  {
+   "text": "place.",
+   "start": 14.001,
+   "end": 14.298
+  },
+  {
+   "text": "Il",
+   "start": 14.687,
+   "end": 14.899
+  },
+  {
+   "text": "tourne.",
+   "start": 14.899,
+   "end": 15.238
+  },
+  {
+   "text": "il",
+   "start": 15.872,
+   "end": 15.982
+  },
+  {
+   "text": "est",
+   "start": 15.982,
+   "end": 16.093
+  },
+  {
+   "text": "toujours",
+   "start": 16.093,
+   "end": 16.314
+  },
+  {
+   "text": "en",
+   "start": 16.314,
+   "end": 16.425
+  },
+  {
+   "text": "train",
+   "start": 16.425,
+   "end": 16.58
+  },
+  {
+   "text": "Meanwhile...",
+   "start": 17.183,
+   "end": 17.805
+  },
+  {
+   "text": "Ce",
+   "start": 18.382,
+   "end": 18.634
+  },
+  {
+   "text": "monsieur-là",
+   "start": 18.634,
+   "end": 19.237
+  },
+  {
+   "text": "a",
+   "start": 19.237,
+   "end": 19.489
+  },
+  {
+   "text": "choisi",
+   "start": 19.489,
+   "end": 19.891
+  },
+  {
+   "text": "J.P.",
+   "start": 19.891,
+   "end": 20.143
+  },
+  {
+   "text": "Il",
+   "start": 20.712,
+   "end": 20.885
+  },
+  {
+   "text": "est",
+   "start": 20.885,
+   "end": 21.059
+  },
+  {
+   "text": "assis",
+   "start": 21.059,
+   "end": 21.301
+  },
+  {
+   "text": "derrière.",
+   "start": 21.301,
+   "end": 21.648
+  },
+  {
+   "text": "la",
+   "start": 21.99,
+   "end": 22.204
+  },
+  {
+   "text": "climat",
+   "start": 22.204,
+   "end": 22.546
+  },
+  {
+   "text": "allumée",
+   "start": 22.546,
+   "end": 22.931
+  },
+  {
+   "text": "Sa",
+   "start": 23.49,
+   "end": 23.698
+  },
+  {
+   "text": "chemise",
+   "start": 23.698,
+   "end": 24.072
+  },
+  {
+   "text": "est",
+   "start": 24.072,
+   "end": 24.28
+  },
+  {
+   "text": "intacte.",
+   "start": 24.28,
+   "end": 24.654
+  },
+  {
+   "text": "J'y",
+   "start": 25.192,
+   "end": 25.65
+  },
+  {
+   "text": "Service",
+   "start": 25.912,
+   "end": 26.327
+  },
+  {
+   "text": "Express",
+   "start": 26.327,
+   "end": 26.742
+  },
+  {
+   "text": "urbaine.",
+   "start": 26.742,
+   "end": 27.158
+  },
+  {
+   "text": "Laissez",
+   "start": 27.703,
+   "end": 28.029
+  },
+  {
+   "text": "le",
+   "start": 28.029,
+   "end": 28.211
+  },
+  {
+   "text": "o",
+   "start": 28.211,
+   "end": 28.392
+  },
+  {
+   "text": "garde",
+   "start": 28.828,
+   "end": 29.097
+  },
+  {
+   "text": "la",
+   "start": 29.097,
+   "end": 29.29
+  },
+  {
+   "text": "fête.",
+   "start": 29.29,
+   "end": 29.52
+  },
+  {
+   "text": "réservé",
+   "start": 30.131,
+   "end": 30.554
+  },
+  {
+   "text": "sur",
+   "start": 30.554,
+   "end": 30.789
+  },
+  {
+   "text": "WhatsApp,",
+   "start": 30.789,
+   "end": 31.26
+  },
+  {
+   "text": "655",
+   "start": 31.785,
+   "end": 32.766
+  },
+  {
+   "text": "39",
+   "start": 33.154,
+   "end": 33.6
+  },
+  {
+   "text": "40",
+   "start": 34.147,
+   "end": 34.541
+  },
+  {
+   "text": "28",
+   "start": 34.893,
+   "end": 35.42
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 0.82,
+   "text": "Observer."
+  },
+  {
+   "start": 1.61,
+   "end": 3.29,
+   "text": "le conducteur de décembre."
+  },
+  {
+   "start": 3.64,
+   "end": 5.08,
+   "text": "dans son habitat naturel."
+  },
+  {
+   "start": 5.68,
+   "end": 7.26,
+   "text": "Il a mis sa plus belle chemise."
+  },
+  {
+   "start": 7.82,
+   "end": 8.44,
+   "text": "Elle ne l'"
+  },
+  {
+   "start": 9.06,
+   "end": 10.18,
+   "text": "Le GPS lui dit"
+  },
+  {
+   "start": 10.43,
+   "end": 11.33,
+   "text": "Faites demi-t"
+  },
+  {
+   "start": 11.81,
+   "end": 12.55,
+   "text": "pour la 6ème fois"
+  },
+  {
+   "start": 13.19,
+   "end": 14.3,
+   "text": "il cherche une place."
+  },
+  {
+   "start": 14.69,
+   "end": 15.24,
+   "text": "Il tourne."
+  },
+  {
+   "start": 15.87,
+   "end": 16.58,
+   "text": "il est toujours en train"
+  },
+  {
+   "start": 17.18,
+   "end": 17.8,
+   "text": "Meanwhile..."
+  },
+  {
+   "start": 18.38,
+   "end": 20.14,
+   "text": "Ce monsieur-là a choisi J.P."
+  },
+  {
+   "start": 20.71,
+   "end": 21.65,
+   "text": "Il est assis derrière."
+  },
+  {
+   "start": 21.99,
+   "end": 22.93,
+   "text": "la climat allumée"
+  },
+  {
+   "start": 23.49,
+   "end": 24.65,
+   "text": "Sa chemise est intacte."
+  },
+  {
+   "start": 25.19,
+   "end": 25.65,
+   "text": "J'y"
+  },
+  {
+   "start": 25.91,
+   "end": 27.16,
+   "text": "Service Express urbaine."
+  },
+  {
+   "start": 27.7,
+   "end": 28.39,
+   "text": "Laissez le o"
+  },
+  {
+   "start": 28.83,
+   "end": 29.52,
+   "text": "garde la fête."
+  },
+  {
+   "start": 30.13,
+   "end": 31.26,
+   "text": "réservé sur WhatsApp,"
+  },
+  {
+   "start": 31.79,
+   "end": 32.77,
+   "text": "655"
+  },
+  {
+   "start": 33.15,
+   "end": 33.6,
+   "text": "39"
+  },
+  {
+   "start": 34.15,
+   "end": 34.54,
+   "text": "40"
+  },
+  {
+   "start": 34.89,
+   "end": 35.42,
+   "text": "28"
+  }
+ ]
+}
