@@ -1,0 +1,471 @@
+{
+ "words": [
+  {
+   "text": "Sa",
+   "start": 0.0,
+   "end": 0.225
+  },
+  {
+   "text": "sœur",
+   "start": 0.225,
+   "end": 0.495
+  },
+  {
+   "text": "ne",
+   "start": 0.495,
+   "end": 0.72
+  },
+  {
+   "text": "dormira",
+   "start": 0.72,
+   "end": 1.125
+  },
+  {
+   "text": "pas",
+   "start": 1.125,
+   "end": 1.349
+  },
+  {
+   "text": "avant",
+   "start": 1.349,
+   "end": 1.664
+  },
+  {
+   "text": "de",
+   "start": 1.664,
+   "end": 1.889
+  },
+  {
+   "text": "recevoir",
+   "start": 1.889,
+   "end": 2.339
+  },
+  {
+   "text": "ce",
+   "start": 2.339,
+   "end": 2.564
+  },
+  {
+   "text": "message.",
+   "start": 2.564,
+   "end": 2.969
+  },
+  {
+   "text": "Une",
+   "start": 3.761,
+   "end": 3.918
+  },
+  {
+   "text": "heure",
+   "start": 3.918,
+   "end": 4.138
+  },
+  {
+   "text": "quatorze",
+   "start": 4.138,
+   "end": 4.452
+  },
+  {
+   "text": "Lina",
+   "start": 4.829,
+   "end": 5.176
+  },
+  {
+   "text": "rentre",
+   "start": 5.176,
+   "end": 5.638
+  },
+  {
+   "text": "d'un",
+   "start": 5.638,
+   "end": 5.926
+  },
+  {
+   "text": "Avant",
+   "start": 6.571,
+   "end": 6.779
+  },
+  {
+   "text": "même",
+   "start": 6.779,
+   "end": 6.957
+  },
+  {
+   "text": "que",
+   "start": 6.957,
+   "end": 7.106
+  },
+  {
+   "text": "la",
+   "start": 7.106,
+   "end": 7.254
+  },
+  {
+   "text": "voiture",
+   "start": 7.254,
+   "end": 7.522
+  },
+  {
+   "text": "arrive,",
+   "start": 7.522,
+   "end": 7.759
+  },
+  {
+   "text": "elle",
+   "start": 7.759,
+   "end": 7.937
+  },
+  {
+   "text": "a",
+   "start": 7.937,
+   "end": 8.086
+  },
+  {
+   "text": "reçu",
+   "start": 8.086,
+   "end": 8.264
+  },
+  {
+   "text": "le",
+   "start": 8.264,
+   "end": 8.413
+  },
+  {
+   "text": "nom",
+   "start": 8.413,
+   "end": 8.561
+  },
+  {
+   "text": "du",
+   "start": 8.561,
+   "end": 8.71
+  },
+  {
+   "text": "chauffeur",
+   "start": 8.71,
+   "end": 9.036
+  },
+  {
+   "text": "et",
+   "start": 9.036,
+   "end": 9.185
+  },
+  {
+   "text": "la",
+   "start": 9.185,
+   "end": 9.333
+  },
+  {
+   "text": "voiture",
+   "start": 9.333,
+   "end": 9.601
+  },
+  {
+   "text": "qui",
+   "start": 9.601,
+   "end": 9.749
+  },
+  {
+   "text": "vient",
+   "start": 9.749,
+   "end": 9.957
+  },
+  {
+   "text": "la",
+   "start": 9.957,
+   "end": 10.106
+  },
+  {
+   "text": "chercher.",
+   "start": 10.106,
+   "end": 10.403
+  },
+  {
+   "text": "elle",
+   "start": 10.858,
+   "end": 11.027
+  },
+  {
+   "text": "les",
+   "start": 11.027,
+   "end": 11.167
+  },
+  {
+   "text": "envoyait",
+   "start": 11.167,
+   "end": 11.449
+  },
+  {
+   "text": "à",
+   "start": 11.449,
+   "end": 11.589
+  },
+  {
+   "text": "sa",
+   "start": 11.589,
+   "end": 11.73
+  },
+  {
+   "text": "s",
+   "start": 11.73,
+   "end": 11.87
+  },
+  {
+   "text": "Reflex.",
+   "start": 12.324,
+   "end": 12.792
+  },
+  {
+   "text": "Climatisation.",
+   "start": 13.722,
+   "end": 14.473
+  },
+  {
+   "text": "Musique",
+   "start": 14.842,
+   "end": 15.235
+  },
+  {
+   "text": "douce",
+   "start": 15.235,
+   "end": 15.54
+  },
+  {
+   "text": "un",
+   "start": 16.154,
+   "end": 16.325
+  },
+  {
+   "text": "chauffeur",
+   "start": 16.325,
+   "end": 16.703
+  },
+  {
+   "text": "professionnel",
+   "start": 16.703,
+   "end": 17.217
+  },
+  {
+   "text": "qui",
+   "start": 17.217,
+   "end": 17.389
+  },
+  {
+   "text": "conduit",
+   "start": 17.389,
+   "end": 17.698
+  },
+  {
+   "text": "tranquillement.",
+   "start": 17.698,
+   "end": 18.247
+  },
+  {
+   "text": "Une",
+   "start": 18.942,
+   "end": 19.084
+  },
+  {
+   "text": "heure",
+   "start": 19.084,
+   "end": 19.284
+  },
+  {
+   "text": "trente",
+   "start": 19.284,
+   "end": 19.512
+  },
+  {
+   "text": "et",
+   "start": 19.512,
+   "end": 19.654
+  },
+  {
+   "text": "Demo.",
+   "start": 20.142,
+   "end": 20.446
+  },
+  {
+   "text": "J.P.Service",
+   "start": 20.857,
+   "end": 21.542
+  },
+  {
+   "text": "Express",
+   "start": 21.542,
+   "end": 22.103
+  },
+  {
+   "text": "urbaine.",
+   "start": 22.103,
+   "end": 22.665
+  },
+  {
+   "text": "pour",
+   "start": 23.048,
+   "end": 23.216
+  },
+  {
+   "text": "entrer",
+   "start": 23.216,
+   "end": 23.441
+  },
+  {
+   "text": "tranquille",
+   "start": 23.441,
+   "end": 23.777
+  },
+  {
+   "text": "et",
+   "start": 24.348,
+   "end": 24.481
+  },
+  {
+   "text": "que",
+   "start": 24.481,
+   "end": 24.615
+  },
+  {
+   "text": "les",
+   "start": 24.615,
+   "end": 24.749
+  },
+  {
+   "text": "autres",
+   "start": 24.749,
+   "end": 24.963
+  },
+  {
+   "text": "dorment",
+   "start": 24.963,
+   "end": 25.204
+  },
+  {
+   "text": "tranquilles",
+   "start": 25.204,
+   "end": 25.551
+  },
+  {
+   "text": "Écrivez-nous",
+   "start": 26.478,
+   "end": 26.972
+  },
+  {
+   "text": "sur",
+   "start": 26.972,
+   "end": 27.162
+  },
+  {
+   "text": "WhatsApp",
+   "start": 27.162,
+   "end": 27.541
+  },
+  {
+   "text": "655.",
+   "start": 27.991,
+   "end": 28.955
+  },
+  {
+   "text": "39,",
+   "start": 29.252,
+   "end": 29.894
+  },
+  {
+   "text": "40,",
+   "start": 29.894,
+   "end": 30.537
+  },
+  {
+   "text": "28.",
+   "start": 30.537,
+   "end": 31.18
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 2.97,
+   "text": "Sa sœur ne dormira pas avant de recevoir ce message."
+  },
+  {
+   "start": 3.76,
+   "end": 4.45,
+   "text": "Une heure quatorze"
+  },
+  {
+   "start": 4.83,
+   "end": 5.93,
+   "text": "Lina rentre d'un"
+  },
+  {
+   "start": 6.57,
+   "end": 10.4,
+   "text": "Avant même que la voiture arrive, elle a reçu le nom du chauffeur et la voiture qui vient la chercher."
+  },
+  {
+   "start": 10.86,
+   "end": 11.87,
+   "text": "elle les envoyait à sa s"
+  },
+  {
+   "start": 12.32,
+   "end": 12.79,
+   "text": "Reflex."
+  },
+  {
+   "start": 13.72,
+   "end": 14.47,
+   "text": "Climatisation."
+  },
+  {
+   "start": 14.84,
+   "end": 15.54,
+   "text": "Musique douce"
+  },
+  {
+   "start": 16.15,
+   "end": 18.25,
+   "text": "un chauffeur professionnel qui conduit tranquillement."
+  },
+  {
+   "start": 18.94,
+   "end": 19.65,
+   "text": "Une heure trente et"
+  },
+  {
+   "start": 20.14,
+   "end": 20.45,
+   "text": "Demo."
+  },
+  {
+   "start": 20.86,
+   "end": 22.66,
+   "text": "J.P.Service Express urbaine."
+  },
+  {
+   "start": 23.05,
+   "end": 23.78,
+   "text": "pour entrer tranquille"
+  },
+  {
+   "start": 24.35,
+   "end": 25.55,
+   "text": "et que les autres dorment tranquilles"
+  },
+  {
+   "start": 26.48,
+   "end": 27.54,
+   "text": "Écrivez-nous sur WhatsApp"
+  },
+  {
+   "start": 27.99,
+   "end": 28.96,
+   "text": "655."
+  },
+  {
+   "start": 29.25,
+   "end": 31.18,
+   "text": "39, 40, 28."
+  }
+ ]
+}

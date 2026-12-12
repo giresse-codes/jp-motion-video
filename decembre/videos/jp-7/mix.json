@@ -1,0 +1,31 @@
+{
+  "duree": 32.5,
+  "voix": "decembre/videos/jp-7/voix.mp3",
+  "musique": {
+    "fichier": "sons/banque/musiques/chaleureux.mp3",
+    "parties": [
+      {"de": 0.0, "a": 13.55, "source": 0.0, "gain": 0.7, "filtre": "lowpass=f=2500"},
+      {"de": 13.55, "a": 18.8, "source": 13.55, "gain": 0.8, "filtre": "lowpass=f=1200"},
+      {"de": 18.8, "a": 32.5, "source": 18.8, "gain": 0.8}
+    ],
+    "sansVoix": 0.22,
+    "sousVoix": 0.1
+  },
+  "ambiances": [
+    {"fichier": "sons/banque/ambiances/ville.mp3", "de": 13.4, "a": 18.95, "source": 0.0, "gain": 0.15, "filtre": "lowpass=f=1500"}
+  ],
+  "effets": [
+    {"a": 0.25, "nom": "notification", "gain": 0.3, "quoi": "image 0 : deux écrans, notification isolée, pas d'impact"},
+    {"a": 2.8, "nom": "ping", "gain": 0.25, "quoi": "« ce message. »"},
+    {"a": 6.6, "nom": "notification", "gain": 0.22, "quoi": "carte de réservation reçue (chauffeur + voiture)"},
+    {"a": 11.0, "nom": "whoosh-lent", "gain": 0.18, "quoi": "carte transférée à la sœur"},
+    {"a": 11.7, "nom": "notification", "gain": 0.22, "filtre": "lowpass=f=3000", "quoi": "notification douce côté sœur"},
+    {"a": 12.4, "nom": "tick", "gain": 0.2, "quoi": "« Vu », l'œil s'ouvre"},
+    {"a": 19.0, "nom": "frappe", "gain": 0.3, "duree": 0.8, "quoi": "Lina tape « Bien arrivée 🏠 »"},
+    {"a": 19.9, "nom": "swoosh-texte", "gain": 0.2, "duree": 0.5, "quoi": "message envoyé"},
+    {"a": 19.95, "nom": "notification", "gain": 0.3, "quoi": "notification chez la sœur"},
+    {"a": 20.6, "nom": "toggle", "gain": 0.12, "quoi": "l'écran de la sœur s'éteint"},
+    {"a": 21.0, "nom": "carillon", "gain": 0.22, "quoi": "logo JP (léger)"},
+    {"a": 26.48, "nom": "notification", "gain": 0.22, "quoi": "« Écrivez-nous sur WhatsApp »"}
+  ]
+}
