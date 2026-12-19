@@ -1,0 +1,566 @@
+{
+ "words": [
+  {
+   "text": "I",
+   "start": 0.0,
+   "end": 0.29
+  },
+  {
+   "text": "paid",
+   "start": 0.29,
+   "end": 0.637
+  },
+  {
+   "text": "24,000",
+   "start": 0.637,
+   "end": 1.042
+  },
+  {
+   "text": "francs",
+   "start": 1.042,
+   "end": 1.506
+  },
+  {
+   "text": "to",
+   "start": 1.506,
+   "end": 1.795
+  },
+  {
+   "text": "not",
+   "start": 1.795,
+   "end": 2.085
+  },
+  {
+   "text": "drive",
+   "start": 2.085,
+   "end": 2.49
+  },
+  {
+   "text": "for",
+   "start": 2.49,
+   "end": 2.78
+  },
+  {
+   "text": "a",
+   "start": 2.78,
+   "end": 3.069
+  },
+  {
+   "text": "day.",
+   "start": 3.069,
+   "end": 3.359
+  },
+  {
+   "text": "Was",
+   "start": 4.237,
+   "end": 4.379
+  },
+  {
+   "text": "it",
+   "start": 4.379,
+   "end": 4.521
+  },
+  {
+   "text": "worth",
+   "start": 4.521,
+   "end": 4.72
+  },
+  {
+   "text": "it",
+   "start": 4.72,
+   "end": 4.861
+  },
+  {
+   "text": "That's",
+   "start": 5.67,
+   "end": 6.04
+  },
+  {
+   "text": "8",
+   "start": 6.04,
+   "end": 6.304
+  },
+  {
+   "text": "hours",
+   "start": 6.304,
+   "end": 6.674
+  },
+  {
+   "text": "with",
+   "start": 6.674,
+   "end": 6.991
+  },
+  {
+   "text": "JP.",
+   "start": 6.991,
+   "end": 7.255
+  },
+  {
+   "text": "the",
+   "start": 7.562,
+   "end": 7.86
+  },
+  {
+   "text": "EcoService",
+   "start": 7.86,
+   "end": 8.575
+  },
+  {
+   "text": "3000",
+   "start": 8.575,
+   "end": 8.933
+  },
+  {
+   "text": "an",
+   "start": 8.933,
+   "end": 9.231
+  },
+  {
+   "text": "hour.",
+   "start": 9.231,
+   "end": 9.589
+  },
+  {
+   "text": "punctuality",
+   "start": 10.357,
+   "end": 11.04
+  },
+  {
+   "text": "He",
+   "start": 11.312,
+   "end": 11.487
+  },
+  {
+   "text": "was",
+   "start": 11.487,
+   "end": 11.661
+  },
+  {
+   "text": "there",
+   "start": 11.661,
+   "end": 11.906
+  },
+  {
+   "text": "five",
+   "start": 11.906,
+   "end": 12.116
+  },
+  {
+   "text": "minutes",
+   "start": 12.116,
+   "end": 12.43
+  },
+  {
+   "text": "early.",
+   "start": 12.43,
+   "end": 12.675
+  },
+  {
+   "text": "9",
+   "start": 13.005,
+   "end": 13.174
+  },
+  {
+   "text": "out",
+   "start": 13.174,
+   "end": 13.342
+  },
+  {
+   "text": "of",
+   "start": 13.342,
+   "end": 13.51
+  },
+  {
+   "text": "10.",
+   "start": 13.51,
+   "end": 13.679
+  },
+  {
+   "text": "Carn?",
+   "start": 14.581,
+   "end": 14.885
+  },
+  {
+   "text": "clean",
+   "start": 15.299,
+   "end": 15.764
+  },
+  {
+   "text": "AC",
+   "start": 16.043,
+   "end": 16.327
+  },
+  {
+   "text": "already",
+   "start": 16.327,
+   "end": 16.837
+  },
+  {
+   "text": "on",
+   "start": 16.837,
+   "end": 17.12
+  },
+  {
+   "text": "8/10",
+   "start": 17.512,
+   "end": 18.139
+  },
+  {
+   "text": "Driver",
+   "start": 18.906,
+   "end": 19.372
+  },
+  {
+   "text": "Quiet.",
+   "start": 19.782,
+   "end": 20.284
+  },
+  {
+   "text": "professional",
+   "start": 20.614,
+   "end": 21.273
+  },
+  {
+   "text": "Knew",
+   "start": 21.602,
+   "end": 21.973
+  },
+  {
+   "text": "every",
+   "start": 21.973,
+   "end": 22.405
+  },
+  {
+   "text": "shortcut,",
+   "start": 22.405,
+   "end": 23.024
+  },
+  {
+   "text": "9.",
+   "start": 23.024,
+   "end": 23.333
+  },
+  {
+   "text": "The",
+   "start": 24.175,
+   "end": 24.34
+  },
+  {
+   "text": "best",
+   "start": 24.34,
+   "end": 24.538
+  },
+  {
+   "text": "part.",
+   "start": 24.538,
+   "end": 24.735
+  },
+  {
+   "text": "for",
+   "start": 25.49,
+   "end": 25.74
+  },
+  {
+   "text": "errands",
+   "start": 25.74,
+   "end": 26.189
+  },
+  {
+   "text": "a",
+   "start": 26.545,
+   "end": 26.759
+  },
+  {
+   "text": "lunch",
+   "start": 26.759,
+   "end": 27.058
+  },
+  {
+   "text": "a",
+   "start": 27.382,
+   "end": 27.583
+  },
+  {
+   "text": "meeting",
+   "start": 27.583,
+   "end": 27.945
+  },
+  {
+   "text": "and",
+   "start": 28.464,
+   "end": 28.717
+  },
+  {
+   "text": "zero",
+   "start": 28.717,
+   "end": 29.021
+  },
+  {
+   "text": "parking",
+   "start": 29.021,
+   "end": 29.477
+  },
+  {
+   "text": "stress.",
+   "start": 29.477,
+   "end": 29.882
+  },
+  {
+   "text": "Verdict",
+   "start": 30.607,
+   "end": 31.019
+  },
+  {
+   "text": "for",
+   "start": 31.511,
+   "end": 31.674
+  },
+  {
+   "text": "a",
+   "start": 31.674,
+   "end": 31.837
+  },
+  {
+   "text": "busy",
+   "start": 31.837,
+   "end": 32.033
+  },
+  {
+   "text": "day",
+   "start": 32.033,
+   "end": 32.197
+  },
+  {
+   "text": "in",
+   "start": 32.197,
+   "end": 32.36
+  },
+  {
+   "text": "December.",
+   "start": 32.36,
+   "end": 32.686
+  },
+  {
+   "text": "worth",
+   "start": 33.323,
+   "end": 33.54
+  },
+  {
+   "text": "it.",
+   "start": 33.54,
+   "end": 33.695
+  },
+  {
+   "text": "JP",
+   "start": 34.317,
+   "end": 34.555
+  },
+  {
+   "text": "Service",
+   "start": 34.555,
+   "end": 34.983
+  },
+  {
+   "text": "Express",
+   "start": 34.983,
+   "end": 35.411
+  },
+  {
+   "text": "or",
+   "start": 35.411,
+   "end": 35.648
+  },
+  {
+   "text": "BAN",
+   "start": 35.648,
+   "end": 35.886
+  },
+  {
+   "text": "Book",
+   "start": 36.311,
+   "end": 36.562
+  },
+  {
+   "text": "on",
+   "start": 36.562,
+   "end": 36.771
+  },
+  {
+   "text": "WhatsApp.",
+   "start": 36.771,
+   "end": 37.189
+  },
+  {
+   "text": "655",
+   "start": 37.587,
+   "end": 38.486
+  },
+  {
+   "text": "39",
+   "start": 38.851,
+   "end": 39.412
+  },
+  {
+   "text": "40",
+   "start": 39.765,
+   "end": 40.377
+  },
+  {
+   "text": "to",
+   "start": 40.762,
+   "end": 40.957
+  },
+  {
+   "text": "wait.",
+   "start": 40.957,
+   "end": 41.19
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 3.36,
+   "text": "I paid 24,000 francs to not drive for a day."
+  },
+  {
+   "start": 4.24,
+   "end": 4.86,
+   "text": "Was it worth it"
+  },
+  {
+   "start": 5.67,
+   "end": 7.26,
+   "text": "That's 8 hours with JP."
+  },
+  {
+   "start": 7.56,
+   "end": 9.59,
+   "text": "the EcoService 3000 an hour."
+  },
+  {
+   "start": 10.36,
+   "end": 11.04,
+   "text": "punctuality"
+  },
+  {
+   "start": 11.31,
+   "end": 12.67,
+   "text": "He was there five minutes early."
+  },
+  {
+   "start": 13.01,
+   "end": 13.68,
+   "text": "9 out of 10."
+  },
+  {
+   "start": 14.58,
+   "end": 14.88,
+   "text": "Carn?"
+  },
+  {
+   "start": 15.3,
+   "end": 15.76,
+   "text": "clean"
+  },
+  {
+   "start": 16.04,
+   "end": 17.12,
+   "text": "AC already on"
+  },
+  {
+   "start": 17.51,
+   "end": 18.14,
+   "text": "8/10"
+  },
+  {
+   "start": 18.91,
+   "end": 19.37,
+   "text": "Driver"
+  },
+  {
+   "start": 19.78,
+   "end": 20.28,
+   "text": "Quiet."
+  },
+  {
+   "start": 20.61,
+   "end": 21.27,
+   "text": "professional"
+  },
+  {
+   "start": 21.6,
+   "end": 23.33,
+   "text": "Knew every shortcut, 9."
+  },
+  {
+   "start": 24.18,
+   "end": 24.74,
+   "text": "The best part."
+  },
+  {
+   "start": 25.49,
+   "end": 26.19,
+   "text": "for errands"
+  },
+  {
+   "start": 26.55,
+   "end": 27.06,
+   "text": "a lunch"
+  },
+  {
+   "start": 27.38,
+   "end": 27.95,
+   "text": "a meeting"
+  },
+  {
+   "start": 28.46,
+   "end": 29.88,
+   "text": "and zero parking stress."
+  },
+  {
+   "start": 30.61,
+   "end": 31.02,
+   "text": "Verdict"
+  },
+  {
+   "start": 31.51,
+   "end": 32.69,
+   "text": "for a busy day in December."
+  },
+  {
+   "start": 33.32,
+   "end": 33.69,
+   "text": "worth it."
+  },
+  {
+   "start": 34.32,
+   "end": 35.89,
+   "text": "JP Service Express or BAN"
+  },
+  {
+   "start": 36.31,
+   "end": 37.19,
+   "text": "Book on WhatsApp."
+  },
+  {
+   "start": 37.59,
+   "end": 38.49,
+   "text": "655"
+  },
+  {
+   "start": 38.85,
+   "end": 39.41,
+   "text": "39"
+  },
+  {
+   "start": 39.76,
+   "end": 40.38,
+   "text": "40"
+  },
+  {
+   "start": 40.76,
+   "end": 41.19,
+   "text": "to wait."
+  }
+ ]
+}

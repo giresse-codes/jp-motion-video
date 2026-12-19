@@ -1,0 +1,36 @@
+{
+  "duree": 42.5,
+  "voix": "decembre/videos/jp-8/voix.mp3",
+  "musique": {
+    "fichier": "sons/banque/musiques/minimal-tech.mp3",
+    "parties": [
+      {"de": 0.0, "a": 42.5, "source": 0.0, "gain": 1.0}
+    ],
+    "sansVoix": 0.3,
+    "sousVoix": 0.14
+  },
+  "effets": [
+    {"a": 0.0, "nom": "impact-grave-1", "gain": 0.6, "quoi": "image 0 : étiquette de prix tamponnée"},
+    {"a": 0.0, "nom": "clic", "gain": 0.5, "quoi": "tampon"},
+    {"a": 4.24, "nom": "pop", "gain": 0.3, "quoi": "« Was it worth it? »"},
+    {"a": 6.1, "nom": "tick", "gain": 0.35, "quoi": "calcul : 8 h"},
+    {"a": 8.4, "nom": "tick", "gain": 0.35, "quoi": "× 3,000"},
+    {"a": 9.4, "nom": "swoosh-texte", "gain": 0.3, "duree": 0.6, "quoi": "= 24,000 surligné en jaune"},
+    {"a": 10.3, "nom": "whoosh-rapide", "gain": 0.35, "quoi": "plan P1 + fiche PUNCTUALITY"},
+    {"a": 13.01, "nom": "pop", "gain": 0.35, "quoi": "note qui se remplit"},
+    {"a": 13.9, "nom": "succes", "gain": 0.3, "quoi": "9/10"},
+    {"a": 14.5, "nom": "whoosh-rapide", "gain": 0.35, "quoi": "plan P4 + fiche CAR"},
+    {"a": 17.51, "nom": "pop", "gain": 0.35, "quoi": "note qui se remplit"},
+    {"a": 18.3, "nom": "succes", "gain": 0.3, "quoi": "8/10"},
+    {"a": 18.85, "nom": "whoosh-rapide", "gain": 0.35, "quoi": "plan P5 + fiche DRIVER"},
+    {"a": 22.85, "nom": "pop", "gain": 0.35, "quoi": "note qui se remplit"},
+    {"a": 23.75, "nom": "succes", "gain": 0.3, "quoi": "9/10"},
+    {"a": 25.6, "nom": "succes", "gain": 0.22, "duree": 0.6, "quoi": "✓ 4 errands"},
+    {"a": 26.7, "nom": "succes", "gain": 0.22, "duree": 0.6, "quoi": "✓ 1 lunch"},
+    {"a": 27.5, "nom": "succes", "gain": 0.22, "duree": 0.6, "quoi": "✓ 1 meeting"},
+    {"a": 28.6, "nom": "succes", "gain": 0.3, "quoi": "✓ 0 parking stress"},
+    {"a": 33.3, "nom": "bass-drop", "gain": 0.55, "quoi": "tampon « WORTH IT. »"},
+    {"a": 33.3, "nom": "impact", "gain": 0.5, "quoi": "tampon « WORTH IT. »"},
+    {"a": 36.31, "nom": "notification", "gain": 0.35, "quoi": "« Book on WhatsApp »"}
+  ]
+}

@@ -470,3 +470,65 @@ export const JP7 = {
     numero: [27.99, 29.25, 30.01, 30.67],
   },
 } as const;
+
+// ── JP #8 « Was it worth it? » (EN, review façon créateur tech, notes et verdict) ──
+// Scénario : les notes sont l'avis du narrateur (personnage), pas un vrai avis client.
+export const JP8 = {
+  dureeS: 42.5,
+  bande: 'decembre/jp-8/bande.wav',
+  couleurs: {
+    blanc: '#F7F7F5',
+    noir: '#0B0B0C',
+    jaune: '#E6FF3D',
+    gris: '#8A8A8F',
+  },
+  plans: {
+    p1: {src: 'jp-veo/p1-arrivee-nuit.mp4', debutSource: 2.0, vitesse: 1, cadrage: 0.5},
+    p4: {src: 'jp-veo/p4-interieur.mp4', debutSource: 1.0, vitesse: 0.9, cadrage: 0.52},
+    p5: {src: 'jp-veo/p5-volant.mp4', debutSource: 0.5, vitesse: 0.9, cadrage: 0.55},
+  },
+  textes: {
+    prix: '24,000',
+    devise: 'FCFA',
+    hook: ['I paid 24,000 FCFA', 'to not drive', 'for a day.'],
+    question: 'Was it worth it?',
+    calcul: {heures: '8 h', fois: '×', tarif: '3,000', egal: '=', total: '24,000 FCFA', service: 'ECO SERVICE · 3,000 / HOUR'},
+    notes: [
+      {nom: 'PUNCTUALITY', note: 9, puces: ['5 min early']},
+      {nom: 'CAR', note: 8, puces: ['Clean', 'A/C already on']},
+      {nom: 'DRIVER', note: 9, puces: ['Quiet', 'Professional', 'Knew every shortcut']},
+    ],
+    meilleur: 'The best part?',
+    liste: ['4 errands', '1 lunch', '1 meeting', '0 parking stress'],
+    verdict: 'VERDICT',
+    pourQui: 'For a busy day in December?',
+    tampon: 'WORTH IT.',
+    reservez: 'Book on WhatsApp',
+    question2: 'Would you pay it? \u{1F447}',
+    review: 'FULL REVIEW',
+  },
+  t: {
+    hook: [0.2, 0.9, 1.9],
+    question: 4.24,
+    calcul: 5.6,
+    heures: 6.1,
+    service: 7.56,
+    tarif: 8.4,
+    total: 9.1,
+    // une ligne de notation par plan : début du plan, puces, note qui se remplit
+    notes: [
+      {de: 10.3, puces: [11.31], note: 13.01},
+      {de: 14.5, puces: [15.3, 16.04], note: 17.51},
+      {de: 18.85, puces: [19.78, 20.61, 21.6], note: 22.85},
+    ],
+    meilleur: 24.1,
+    liste: [25.49, 26.55, 27.38, 28.46],
+    verdict: 30.55,
+    pourQui: 31.51,
+    tampon: 33.3,
+    fin: 34.3,
+    reservez: 36.31,
+    numero: [37.59, 38.85, 39.76, 40.76],
+    question2: 36.9,
+  },
+} as const;
