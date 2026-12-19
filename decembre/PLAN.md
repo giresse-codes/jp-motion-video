@@ -16,18 +16,18 @@ Répartition : 5 séries × 9 vidéos · 15 FR, 15 EN, 15 MIX (chaque série a 3
 | 8 | Sam 12 déc. | Soir 19 h | J3 Un seul message | EN | « I paid 24,000 francs to not drive for a day. Was it worth it? » | Review avec notes et verdict · journée Éco |
 | 9 | Dim 13 déc. | Matin 7 h | J4 La route des fêtes | MIX | « Things that just make sense in December 🎄 » | Liste au rythme, texte TikTok · fait pour un son tendance |
 | 10 | Dim 13 déc. | Soir 19 h | J5 Vu de l'écran | FR | « Combien tu vas payer ? (compteur qui s'emballe) » | Affiche typographique suisse · prix connus d'avance |
-| 11 | Lun 14 déc. | Matin 7 h | J1 Le Chrono | EN | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 12 | Lun 14 déc. | Soir 19 h | J2 Atterrissage | MIX | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 13 | Mar 15 déc. | Matin 7 h | J3 Un seul message | FR | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 14 | Mar 15 déc. | Soir 19 h | J4 La route des fêtes | EN | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 15 | Mer 16 déc. | Matin 7 h | J5 Vu de l'écran | MIX | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 16 | Mer 16 déc. | Soir 19 h | J1 Le Chrono | FR | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 17 | Jeu 17 déc. | Matin 7 h | J2 Atterrissage | EN | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 18 | Jeu 17 déc. | Soir 19 h | J3 Un seul message | MIX | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 19 | Ven 18 déc. | Matin 7 h | J4 La route des fêtes | FR | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 20 | Ven 18 déc. | Soir 19 h | J5 Vu de l'écran | EN | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 21 | Sam 19 déc. | Matin 7 h | J1 Le Chrono | MIX | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 22 | Sam 19 déc. | Soir 19 h | J2 Atterrissage | FR | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
+| 11 | Lun 14 déc. | Matin 7 h | S51 tendance + choc | FR | « Même route. Pas le même prix. » | Wearing vs Styling · prix annoncé avant · fiche complète avec voix off |
+| 12 | Lun 14 déc. | Soir 19 h | S51 tendance + choc | MIX | « Quarante personnes. Trois taxis. » | Avril Lavigne slow-mo · arrivée aéroport · fiche complète avec voix off |
+| 13 | Mar 15 déc. | Matin 7 h | S51 tendance + choc | EN | « Help me. » | Eye trend · peur puis calme dans le rétro · fiche complète avec voix off |
+| 14 | Mar 15 déc. | Soir 19 h | S51 tendance + choc | MIX | « Votre chauffeur est arrivé. » (salle qui hurle) | Theater going insane · ponctualité · fiche complète avec voix off |
+| 15 | Mer 16 déc. | Matin 7 h | S51 tendance + choc | FR | « Pour eux, un taxi, c'est un taxi. » | Doomsday interview · obsession du prix et du chauffeur · fiche complète avec voix off |
+| 16 | Mer 16 déc. | Soir 19 h | S51 tendance + choc | MIX | « Elle ne m'a pas reconnu. » | Glow-up · du car de 4 h au Voyage JP · fiche complète avec voix off |
+| 17 | Jeu 17 déc. | Matin 7 h | S51 tendance + choc | FR | « Ce soir, tu ne cherches pas de taxi. » | My Moon My Man · soirée à deux · fiche complète avec voix off |
+| 18 | Jeu 17 déc. | Soir 19 h | S51 tendance + choc | FR | « Décembre. 5 km. 3 heures. » | Tendance CAMEROUNAISE : son « décembre » · fiche complète avec voix off |
+| 19 | Ven 18 déc. | Matin 7 h | S51 tendance + choc | MIX | « Pourquoi personne ne sourit dans un taxi ? » | Tendance CAMEROUNAISE : question « cartes d'identité » · fiche complète avec voix off |
+| 20 | Ven 18 déc. | Soir 19 h | S51 tendance + choc | EN | « 10 PM. No taxi. » | Lunch in my city · rentrer à 22 h · fiche complète avec voix off |
+| 21 | Sam 19 déc. | Matin 7 h | S51 tendance + choc | MIX | « Je note ton trajet sur vingt. » | Tendance CAMEROUNAISE : Mbolé Mood, note sur 20 · fiche complète avec voix off |
+| 22 | Sam 19 déc. | Soir 19 h | S51 tendance + choc | FR | « Yaoundé. Buea. Kribi. Limbé. » | Tendance CAMEROUNAISE : challenge « Cameroon » (Mummy Marjie) · fiche complète avec voix off |
 | 23 | Dim 20 déc. | Matin 7 h | J3 Un seul message | EN | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
 | 24 | Dim 20 déc. | Soir 19 h | J4 La route des fêtes | MIX | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
 | 25 | Lun 21 déc. | Matin 7 h | J5 Vu de l'écran | FR | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |

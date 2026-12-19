@@ -121,3 +121,12 @@ Giresse peut, pour n'importe quelle vidéo, fournir un son tendance TikTok : `de
 3. **Le son remplace la musique** de la fiche. On ne garde que quelques effets, uniquement sur les temps forts.
 4. **La voix off :** si la fiche dit « compatible son tendance », on la garde, avec le son à 20 % sous la voix et remonté à 100 % hors voix. Pour les formats de liste en texte (comme JP #9), pas de voix pendant la liste.
 5. **Deux exports.** `jp-<n>-tendance.mp4` (pour TikTok, depuis un compte personnel ou créateur ; idéalement Giresse remet le son dans l'appli TikTok au moment de publier, pour que la vidéo soit reliée à la trend) et `jp-<n>.mp4`, avec la musique de la banque (pour Facebook, Instagram ou un compte Business, qui n'ont pas accès aux sons tendance).
+
+
+## 13. RÈGLE HEBDOMADAIRE : tendance de la semaine + choc (déc. 2026)
+
+- Chaque semaine : relever les tendances TikTok de la semaine (sons + formats), **internationales ET camerounaises**, puis faire environ 10 vidéos. Le lot suivant repart des tendances de la semaine d'après.
+- **Le hook doit CHOQUER** (« attends, quoi ? ») sur le thème de la marque : une peur, un tabou, une contradiction. Jamais seulement un prix ou une belle qualité. Le choc n'est jamais un mensonge, une fausse accusation ni un faux témoignage.
+- Son tendance dès la première image (voir section 12), sans oublier l'export avec musique de la banque pour les comptes Business.
+- **Chaque fiche contient la voix off complète** (balises d'émotion, 20 à 30 s, fin naturelle avec le slogan et le numéro dit en toutes lettres), pour que `#jp <n>` suffise à tout produire.
+- Lot en cours : JP 11 à 22 (fiches dans `fiches/`). Sons camerounais à confirmer dans l'appli le jour du post.
