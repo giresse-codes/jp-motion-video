@@ -532,3 +532,61 @@ export const JP8 = {
     question2: 36.9,
   },
 } as const;
+
+// ── JP #11 « Même route. Pas le même prix. » (FR, trend « Wearing vs Styling », coupes sur les temps) ──
+// Deux exports : JPDec11 (musique de la banque) et JPDec11Tendance (son de la trend, non commité : droits de tiers).
+// Grille : 104,3 BPM, un temps = 0,5755 s, premier temps fort 0,57 s (son de la trend). Voix décalée de 0,3 s.
+export const JP11 = {
+  dureeS: 28.0,
+  bande: 'decembre/jp-11/bande.wav',
+  bandeTendance: 'decembre/jp-11/bande-tendance.wav',
+  grille: {premier: 0.57, temps: 0.5755},
+  couleurs: {
+    gris: '#8E8E8A',
+    grisFonce: '#55554F',
+    jauneSale: '#C9B23A',
+    noir: '#050505',
+    blanc: '#FFFFFF',
+    or: '#C9A24A',
+  },
+  plan: {src: 'jp-veo/p4-interieur.mp4', debutSource: 0.5, vitesse: 0.8, cadrage: 0.52},
+  textes: {
+    prixAvant: '2 500',
+    prixApres: '6 000',
+    hook: ['Même route.', 'Pas le même prix.'],
+    premier: 'Le premier',
+    deuxieme: 'Le deuxième',
+    citation1: '« On verra à l’arrivée. »',
+    citation2: '« C’est plus cher que prévu. »',
+    tarif: '3 000 FCFA / h',
+    fixe: 'PRIX FIXE',
+    annonce: ['Annoncé', 'avant.'],
+    point: 'Point.',
+    offres: [
+      {nom: 'ÉCO', prix: '3 000'},
+      {nom: 'CONFORT', prix: '4 000'},
+    ],
+    unite: 'FCFA / heure',
+    slogan: ['Rapide.', 'Sûr.', 'Confortable.'],
+    ecrivez: 'Écrivez-nous sur WhatsApp',
+  },
+  // repères en secondes de la vidéo (voix + 0,3 s), coupes arrondies aux temps de la grille
+  t: {
+    hook: [0.2, 1.0],
+    premier: 2.3, // mesure : version « basique »
+    citation1: 3.54,
+    flashJP1: 4.6, // un temps de version JP
+    arrivee: 5.18, // retour basique : le compteur s'emballe
+    citation2: 6.12,
+    deuxieme: 7.48, // mesure : version JP
+    tarif: 9.21,
+    flashBasique: 9.78,
+    annonce: 10.36,
+    point: 11.95,
+    offres: [12.66, 13.97],
+    slogan: [16.39, 17.2, 18.07],
+    logo: 19.57,
+    ecrivez: 22.01,
+    numero: [23.61, 25.02, 26.02, 26.68],
+  },
+} as const;

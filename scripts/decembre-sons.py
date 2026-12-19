@@ -1,5 +1,6 @@
 """Bande-son des vidéos de décembre : voix + musique de la banque (baissée sous la voix) + extraits sonores des
-plans Veo + effets de sons/banque/, d'après decembre/videos/jp-<n>/mix.json.
+plans Veo + effets de sons/banque/, d'après decembre/videos/jp-<n>/mix.json
+(ou mix-<variante>.json -> bande-<variante>.wav avec : decembre-sons.py <n> <variante>).
 Sortie : public/decembre/jp-<n>/bande.wav, 48 kHz stéréo, -14 LUFS intégrés, crête limitée à -1 dBFS.
 Clés de mix.json : voix, voixDecalage, musique.parties (filtre ffmpeg facultatif), silence, clips, ambiances (gainFin facultatif), effets (filtre facultatif).
 Mix (sons/banque/SONS.md) : voix 100 %, musique 35 % sans voix / 18 % sous la voix (rampe 0,2 s), effets 55-75 %.
@@ -42,7 +43,9 @@ def poser(piste, son, t, gain=1.0, fondu=0.01):
 
 def main():
     n = sys.argv[1]
-    cfg = json.loads((RACINE / f"decembre/videos/jp-{n}/mix.json").read_text())
+    # variante facultative (ex. « tendance ») : mix-<variante>.json -> bande-<variante>.wav
+    suffixe = f"-{sys.argv[2]}" if len(sys.argv) > 2 else ""
+    cfg = json.loads((RACINE / f"decembre/videos/jp-{n}/mix{suffixe}.json").read_text())
     N = int(cfg["duree"] * SR)
     voix = np.zeros((2, N), np.float32)
     musique = np.zeros_like(voix)
@@ -96,7 +99,7 @@ def main():
     gr = np.minimum(gr, uniform_filter1d(gr, int(0.01 * SR)))
     y = np.clip(y * gr, -plafond, plafond)
 
-    sortie = RACINE / f"public/decembre/jp-{n}/bande.wav"
+    sortie = RACINE / f"public/decembre/jp-{n}/bande{suffixe}.wav"
     sortie.parent.mkdir(parents=True, exist_ok=True)
     pcm = (y.T * 32767).astype("<i2")
     import wave

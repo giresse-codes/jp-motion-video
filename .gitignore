@@ -12,3 +12,7 @@ public/images/chauffeur-gants.jpg
 # Modèles de voix Piper (lourds, ~60 Mo) : à placer dans voix/, non publiés
 voix/*.onnx
 voix/*.onnx.tmp
+
+# Sons tendance TikTok (droits de tiers) : jamais commités
+decembre/videos/*/son-tendance.mp3
+public/decembre/*/bande-tendance.wav

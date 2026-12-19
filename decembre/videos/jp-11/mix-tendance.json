@@ -1,0 +1,99 @@
+{
+ "duree": 28.0,
+ "voix": "decembre/videos/jp-11/voix.mp3",
+ "voixDecalage": 0.3,
+ "musique": {
+  "fichier": "decembre/videos/jp-11/son-tendance.mp3",
+  "parties": [
+   {
+    "de": 0.0,
+    "a": 10.92,
+    "source": 0.0,
+    "gain": 1.0
+   },
+   {
+    "de": 10.92,
+    "a": 20.12,
+    "source": 1.72,
+    "gain": 1.0
+   },
+   {
+    "de": 20.12,
+    "a": 28.0,
+    "source": 1.72,
+    "gain": 1.0
+   }
+  ],
+  "sansVoix": 0.5,
+  "sousVoix": 0.1
+ },
+ "effets": [
+  {
+   "a": 0.0,
+   "nom": "impact-grave-1",
+   "gain": 0.6,
+   "quoi": "image 0 : le prix change (2 500 barré, 6 000), secousse"
+  },
+  {
+   "a": 0.0,
+   "nom": "erreur",
+   "gain": 0.3,
+   "quoi": "prix barré"
+  },
+  {
+   "a": 2.3,
+   "nom": "whoosh-rapide",
+   "gain": 0.2,
+   "quoi": "coupe : version basique « Le premier »"
+  },
+  {
+   "a": 4.6,
+   "nom": "whoosh-rapide",
+   "gain": 0.2,
+   "quoi": "coupe : version JP (un temps)"
+  },
+  {
+   "a": 5.18,
+   "nom": "whoosh-rapide",
+   "gain": 0.2,
+   "quoi": "coupe : basique, le compteur s'emballe"
+  },
+  {
+   "a": 7.48,
+   "nom": "whoosh-rapide",
+   "gain": 0.2,
+   "quoi": "coupe : version JP « Le deuxième »"
+  },
+  {
+   "a": 9.78,
+   "nom": "whoosh-rapide",
+   "gain": 0.2,
+   "quoi": "coupe : basique (un temps)"
+  },
+  {
+   "a": 10.36,
+   "nom": "whoosh-rapide",
+   "gain": 0.2,
+   "quoi": "coupe : « Annoncé avant. »"
+  },
+  {
+   "a": 10.4,
+   "nom": "tick",
+   "gain": 0.3,
+   "duree": 1.5,
+   "quoi": "tic-tac qui s'arrête pile"
+  },
+  {
+   "a": 11.95,
+   "nom": "impact",
+   "gain": 0.5,
+   "quoi": "« Point. »"
+  },
+  {
+   "a": 22.01,
+   "nom": "notification",
+   "gain": 0.35,
+   "quoi": "« Écrivez-nous sur WhatsApp »"
+  }
+ ]
+}

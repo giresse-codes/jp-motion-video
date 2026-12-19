@@ -4,7 +4,8 @@
 
 Pour toutes les vidéos de décembre, les règles sont dans **`decembre/PROMPT-GLOBAL.md`** (hook, 5 séries, langues 15/15/15, voix, son, légende) et le plan dans `decembre/PLAN.md`.
 Commande : `#jp <n>` → lis `decembre/fiches/<n>.md`, voix dans `decembre/videos/jp-<n>/voix.mp3`, rendu `out/decembre/jp-<n>.mp4`.
-Compositions Remotion `JPDecN` dans `src/decembre/` (valeurs dans `src/decembre/config.ts`) ; bande-son : `python3 scripts/decembre-sons.py <n>` d'après `decembre/videos/jp-<n>/mix.json` (-> `public/decembre/jp-<n>/bande.wav`). Plans Veo dans `public/jp-veo/`.
+Compositions Remotion `JPDecN` dans `src/decembre/` (valeurs dans `src/decembre/config.ts`) ; bande-son : `python3 scripts/decembre-sons.py <n>` d'après `decembre/videos/jp-<n>/mix.json` (-> `public/decembre/jp-<n>/bande.wav`).
+Son tendance : `python3 scripts/decembre-sons.py <n> tendance` (`mix-tendance.json` -> `bande-tendance.wav`, composition `JPDec<n>Tendance`, rendu `jp-<n>-tendance.mp4`) ; `son-tendance.mp3` et `bande-tendance.wav` ne sont jamais commités (droits). Plans Veo dans `public/jp-veo/`.
 Sons : banque unique `sons/banque/` (règles dans `sons/banque/SONS.md`). Ne plus synthétiser d'effets pour ces vidéos.
 
 
