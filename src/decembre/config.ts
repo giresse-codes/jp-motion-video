@@ -590,3 +590,57 @@ export const JP11 = {
     numero: [23.61, 25.02, 26.02, 26.68],
   },
 } as const;
+
+// ── JP #12 « Quarante personnes. Trois taxis. » (MIX, trend « I'm With You » au ralenti, aéroport) ──
+// Pas de son de trend fourni : export unique avec la musique de la banque (le son se remet dans TikTok).
+export const JP12 = {
+  dureeS: 23.8,
+  bande: 'decembre/jp-12/bande.wav',
+  couleurs: {
+    nuit: '#0A0B0F',
+    sodium: '#FFB347',
+    acier: '#9DBBD3',
+    acierFonce: '#16212C',
+    blanc: '#FFFFFF',
+  },
+  plans: {
+    chaos: {src: 'jp-12/arrivees-chaos.mp4', debutSource: 0.2, vitesse: 1, cadrage: 0.42},
+    marche: {src: 'jp-12/marche-lente.mp4', debutSource: 0.6, vitesse: 0.62, cadrage: [0.48, 0.66]},
+    aeroport: {src: 'jp-veo/p8-aeroport.mp4', debutSource: 3.0, vitesse: 1, cadrage: 0.55},
+    interieur: {src: 'jp-veo/p4-interieur.mp4', debutSource: 2.0, vitesse: 0.8, cadrage: 0.52},
+  },
+  textes: {
+    hook: ['40 personnes.', '3 taxis.'],
+    etLui: 'Et lui ?',
+    marche: 'He just walks.',
+    attend: ['Quelqu’un l’attend déjà,', 'à côté de la voiture.'],
+    chauffeur: 'Un chauffeur l’attend.',
+    pickup: 'AIRPORT PICKUP',
+    aPartir: 'à partir de',
+    prix: '8 000 FCFA',
+    offres: [
+      {nom: 'Éco', prix: '8 000'},
+      {nom: 'Confort', prix: '10 000'},
+    ],
+    dit: 'Le prix est dit avant.',
+    slogan: ['Rapide.', 'Sûr.', 'Confortable.'],
+    reservez: 'Réservez sur WhatsApp',
+  },
+  // secondes de la vidéo (voix décalée de 0,3 s)
+  t: {
+    hook: [0.2, 1.0],
+    etLui: 2.91,
+    marche: 3.6,
+    attend: [5.21, 6.9],
+    aeroport: 7.7,
+    interieur: 8.6,
+    pickup: 8.66,
+    prix: 9.79,
+    offres: 10.5,
+    dit: 11.47,
+    slogan: [12.83, 13.71, 14.56],
+    logo: 15.8,
+    reservez: 17.95,
+    numero: [19.49, 20.86, 21.81, 22.09],
+  },
+} as const;

@@ -1,0 +1,104 @@
+{
+ "duree": 23.8,
+ "voix": "decembre/videos/jp-12/voix.mp3",
+ "voixDecalage": 0.3,
+ "musique": {
+  "fichier": "sons/banque/musiques/cinematique.mp3",
+  "parties": [
+   {
+    "de": 0.0,
+    "a": 3.6,
+    "source": 0.0,
+    "gain": 0.8,
+    "filtre": "highpass=f=200"
+   },
+   {
+    "de": 3.6,
+    "a": 23.8,
+    "source": 20.0,
+    "gain": 1.0
+   }
+  ],
+  "sansVoix": 0.35,
+  "sousVoix": 0.16
+ },
+ "clips": [
+  {
+   "fichier": "public/jp-12/arrivees-chaos.mp4",
+   "a": 0.0,
+   "source": 0.2,
+   "duree": 3.6,
+   "gain": 0.7
+  }
+ ],
+ "ambiances": [
+  {
+   "fichier": "sons/banque/ambiances/foule.mp3",
+   "de": 0.0,
+   "a": 3.6,
+   "source": 0.0,
+   "gain": 0.5
+  },
+  {
+   "fichier": "sons/banque/ambiances/foule.mp3",
+   "de": 3.6,
+   "a": 7.7,
+   "source": 4.0,
+   "gain": 0.12,
+   "filtre": "lowpass=f=500,asetrate=48000*0.8,aresample=48000"
+  },
+  {
+   "fichier": "sons/banque/ambiances/logo-reveal.mp3",
+   "de": 15.8,
+   "a": 19.0,
+   "source": 0.0,
+   "gain": 0.3
+  }
+ ],
+ "effets": [
+  {
+   "a": 0.0,
+   "nom": "impact-grave-1",
+   "gain": 0.6,
+   "quoi": "image 0 : la foule se rue vers les taxis"
+  },
+  {
+   "a": 1.0,
+   "nom": "swoosh-texte",
+   "gain": 0.3,
+   "duree": 0.5,
+   "quoi": "« 3 taxis. »"
+  },
+  {
+   "a": 3.6,
+   "nom": "whoosh-cinema",
+   "gain": 0.5,
+   "quoi": "coupure du bruit, bascule au ralenti : « He just walks. »"
+  },
+  {
+   "a": 7.7,
+   "nom": "whoosh-lent",
+   "gain": 0.3,
+   "quoi": "passage au bleu acier : P8, « Un chauffeur l'attend. »"
+  },
+  {
+   "a": 9.79,
+   "nom": "tick",
+   "gain": 0.3,
+   "duree": 1.6,
+   "quoi": "« à partir de 8 000 FCFA », tic-tac"
+  },
+  {
+   "a": 11.47,
+   "nom": "impact",
+   "gain": 0.45,
+   "quoi": "« Le prix est dit avant. »"
+  },
+  {
+   "a": 17.95,
+   "nom": "notification",
+   "gain": 0.35,
+   "quoi": "« Réservez sur WhatsApp »"
+  }
+ ]
+}
