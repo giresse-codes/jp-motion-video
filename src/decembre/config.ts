@@ -644,3 +644,52 @@ export const JP12 = {
     numero: [19.49, 20.86, 21.81, 22.09],
   },
 } as const;
+
+// ── JP #13 « Help me. » (EN, trend « Eye acting challenge », yeux dans le rétroviseur) ──
+// Deux exports : JPDec13 (musique de la banque) et JPDec13Tendance (son de la trend, non commité).
+// Grille du son : 72,5 BPM, un temps = 0,8276 s, temps forts 0,10 / 0,93 / 1,76 / 2,59 … Voix décalée de 0,3 s.
+export const JP13 = {
+  dureeS: 25.6,
+  bande: 'decembre/jp-13/bande.wav',
+  bandeTendance: 'decembre/jp-13/bande-tendance.wav',
+  couleurs: {
+    nuit: '#060B14',
+    bleu: '#7FD3FF',
+    ambre: '#FFB45A',
+    ambreFonce: '#1A120A',
+    blanc: '#FFFFFF',
+  },
+  plans: {
+    // yeux-calme.mp4 = la 2e moitié du plan Veo de 20 s (clignement puis regard apaisé)
+    peur: {src: 'jp-13/yeux-peur.mp4', debutSource: 0.0, vitesse: 1, zoom: 1.04},
+    calme: {src: 'jp-13/yeux-calme.mp4', debutSource: 0.3, vitesse: 0.9, zoom: 1.04},
+  },
+  textes: {
+    help: 'HELP ME.',
+    nuit: 'Night ride.',
+    vitesse: 'HE’S SPEEDING',
+    film: 'like this is a movie.',
+    regarde: 'Now watch her eyes.',
+    bien: 'I’m good.',
+    pictos: ['Pro driver', 'Clean car', 'Price first'],
+    avant: 'Told before you get in.',
+    slogan: ['Fast.', 'Safe.', 'Comfortable.'],
+    ecrivez: 'Message us on WhatsApp',
+  },
+  t: {
+    help: 0.2,
+    nuit: 1.0,
+    vitesse: 1.76, // coupe sèche sur le temps fort : compteur de vitesse
+    peur2: 3.41,
+    regarde: 4.12,
+    silence: 5.39,
+    calme: 5.89,
+    bien: 6.23,
+    pictos: [7.45, 9.09, 10.53],
+    avant: 11.45,
+    slogan: [13.3, 14.24, 15.2],
+    logo: 16.64,
+    ecrivez: 19.03,
+    numero: [20.58, 21.94, 22.98, 24.11],
+  },
+} as const;

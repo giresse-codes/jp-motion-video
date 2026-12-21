@@ -1,0 +1,311 @@
+{
+ "words": [
+  {
+   "text": "Help",
+   "start": 0.0,
+   "end": 0.31
+  },
+  {
+   "text": "me.",
+   "start": 0.31,
+   "end": 0.569
+  },
+  {
+   "text": "He's",
+   "start": 1.25,
+   "end": 1.449
+  },
+  {
+   "text": "driving",
+   "start": 1.449,
+   "end": 1.806
+  },
+  {
+   "text": "like",
+   "start": 1.806,
+   "end": 2.045
+  },
+  {
+   "text": "this",
+   "start": 2.045,
+   "end": 2.283
+  },
+  {
+   "text": "is",
+   "start": 2.283,
+   "end": 2.482
+  },
+  {
+   "text": "a",
+   "start": 2.482,
+   "end": 2.681
+  },
+  {
+   "text": "movie.",
+   "start": 2.681,
+   "end": 2.959
+  },
+  {
+   "text": "Now",
+   "start": 3.818,
+   "end": 3.966
+  },
+  {
+   "text": "watch",
+   "start": 3.966,
+   "end": 4.173
+  },
+  {
+   "text": "your",
+   "start": 4.173,
+   "end": 4.351
+  },
+  {
+   "text": "eyes.",
+   "start": 4.351,
+   "end": 4.529
+  },
+  {
+   "text": "I'm",
+   "start": 5.929,
+   "end": 6.205
+  },
+  {
+   "text": "a",
+   "start": 7.152,
+   "end": 7.351
+  },
+  {
+   "text": "professional",
+   "start": 7.351,
+   "end": 7.908
+  },
+  {
+   "text": "driver,",
+   "start": 7.908,
+   "end": 8.227
+  },
+  {
+   "text": "A",
+   "start": 8.787,
+   "end": 9.053
+  },
+  {
+   "text": "clean",
+   "start": 9.053,
+   "end": 9.426
+  },
+  {
+   "text": "car?",
+   "start": 9.426,
+   "end": 9.693
+  },
+  {
+   "text": "and",
+   "start": 10.23,
+   "end": 10.426
+  },
+  {
+   "text": "the",
+   "start": 10.426,
+   "end": 10.621
+  },
+  {
+   "text": "price?",
+   "start": 10.621,
+   "end": 10.895
+  },
+  {
+   "text": "told",
+   "start": 11.151,
+   "end": 11.393
+  },
+  {
+   "text": "before",
+   "start": 11.393,
+   "end": 11.716
+  },
+  {
+   "text": "you",
+   "start": 11.716,
+   "end": 11.917
+  },
+  {
+   "text": "get",
+   "start": 11.917,
+   "end": 12.119
+  },
+  {
+   "text": "in.",
+   "start": 12.119,
+   "end": 12.321
+  },
+  {
+   "text": "fast.",
+   "start": 12.999,
+   "end": 13.566
+  },
+  {
+   "text": "safe.",
+   "start": 13.935,
+   "end": 14.399
+  },
+  {
+   "text": "comfortable.",
+   "start": 14.901,
+   "end": 15.351
+  },
+  {
+   "text": "JP",
+   "start": 16.344,
+   "end": 16.621
+  },
+  {
+   "text": "Service",
+   "start": 16.621,
+   "end": 17.12
+  },
+  {
+   "text": "Express",
+   "start": 17.12,
+   "end": 17.619
+  },
+  {
+   "text": "Urbane.",
+   "start": 17.619,
+   "end": 18.062
+  },
+  {
+   "text": "messages",
+   "start": 18.725,
+   "end": 19.094
+  },
+  {
+   "text": "on",
+   "start": 19.094,
+   "end": 19.279
+  },
+  {
+   "text": "WhatsApp.",
+   "start": 19.279,
+   "end": 19.647
+  },
+  {
+   "text": "6-5-5",
+   "start": 20.28,
+   "end": 21.137
+  },
+  {
+   "text": "3,",
+   "start": 21.636,
+   "end": 21.948
+  },
+  {
+   "text": "9",
+   "start": 21.948,
+   "end": 22.26
+  },
+  {
+   "text": "4-0.",
+   "start": 22.681,
+   "end": 23.305
+  },
+  {
+   "text": "to",
+   "start": 23.806,
+   "end": 23.977
+  },
+  {
+   "text": "weight.",
+   "start": 23.977,
+   "end": 24.25
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 0.57,
+   "text": "Help me."
+  },
+  {
+   "start": 1.25,
+   "end": 2.96,
+   "text": "He's driving like this is a movie."
+  },
+  {
+   "start": 3.82,
+   "end": 4.53,
+   "text": "Now watch your eyes."
+  },
+  {
+   "start": 5.93,
+   "end": 6.2,
+   "text": "I'm"
+  },
+  {
+   "start": 7.15,
+   "end": 8.23,
+   "text": "a professional driver,"
+  },
+  {
+   "start": 8.79,
+   "end": 9.69,
+   "text": "A clean car?"
+  },
+  {
+   "start": 10.23,
+   "end": 10.89,
+   "text": "and the price?"
+  },
+  {
+   "start": 11.15,
+   "end": 12.32,
+   "text": "told before you get in."
+  },
+  {
+   "start": 13.0,
+   "end": 13.57,
+   "text": "fast."
+  },
+  {
+   "start": 13.94,
+   "end": 14.4,
+   "text": "safe."
+  },
+  {
+   "start": 14.9,
+   "end": 15.35,
+   "text": "comfortable."
+  },
+  {
+   "start": 16.34,
+   "end": 18.06,
+   "text": "JP Service Express Urbane."
+  },
+  {
+   "start": 18.73,
+   "end": 19.65,
+   "text": "messages on WhatsApp."
+  },
+  {
+   "start": 20.28,
+   "end": 21.14,
+   "text": "6-5-5"
+  },
+  {
+   "start": 21.64,
+   "end": 22.26,
+   "text": "3, 9"
+  },
+  {
+   "start": 22.68,
+   "end": 23.3,
+   "text": "4-0."
+  },
+  {
+   "start": 23.81,
+   "end": 24.25,
+   "text": "to weight."
+  }
+ ]
+}

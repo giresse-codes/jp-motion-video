@@ -1,0 +1,106 @@
+{
+ "duree": 25.6,
+ "voix": "decembre/videos/jp-13/voix.mp3",
+ "voixDecalage": 0.3,
+ "silence": [
+  [
+   5.39,
+   5.89
+  ]
+ ],
+ "clips": [
+  {
+   "fichier": "public/jp-13/yeux-peur.mp4",
+   "a": 0.0,
+   "source": 0.0,
+   "duree": 1.76,
+   "gain": 0.6
+  },
+  {
+   "fichier": "public/jp-13/yeux-peur.mp4",
+   "a": 3.41,
+   "source": 4.0,
+   "duree": 1.98,
+   "gain": 0.6
+  }
+ ],
+ "musique": {
+  "fichier": "sons/banque/musiques/trap-sombre.mp3",
+  "parties": [
+   {
+    "de": 0.0,
+    "a": 5.39,
+    "source": 0.0,
+    "gain": 1.0
+   },
+   {
+    "de": 5.89,
+    "a": 25.6,
+    "source": 0.0,
+    "gain": 1.0,
+    "fichier": "sons/banque/musiques/chaleureux.mp3"
+   }
+  ],
+  "sansVoix": 0.35,
+  "sousVoix": 0.16
+ },
+ "effets": [
+  {
+   "a": 0.0,
+   "nom": "impact-grave-2",
+   "gain": 0.6,
+   "quoi": "image 0 : yeux « peur » dans le rétroviseur"
+  },
+  {
+   "a": 1.76,
+   "nom": "whoosh-rapide",
+   "gain": 0.4,
+   "quoi": "coupe sèche : compteur, « HE'S SPEEDING »"
+  },
+  {
+   "a": 3.41,
+   "nom": "whoosh-rapide",
+   "gain": 0.35,
+   "quoi": "retour aux yeux"
+  },
+  {
+   "a": 4.6,
+   "nom": "riser",
+   "gain": 0.3,
+   "duree": 0.79,
+   "quoi": "riser court avant le silence"
+  },
+  {
+   "a": 5.89,
+   "nom": "whoosh-lent",
+   "gain": 0.25,
+   "quoi": "yeux « calme », lumière ambre"
+  },
+  {
+   "a": 7.45,
+   "nom": "succes",
+   "gain": 0.25,
+   "duree": 0.7,
+   "quoi": "✓ Pro driver"
+  },
+  {
+   "a": 9.09,
+   "nom": "succes",
+   "gain": 0.25,
+   "duree": 0.7,
+   "quoi": "✓ Clean car"
+  },
+  {
+   "a": 10.53,
+   "nom": "succes",
+   "gain": 0.3,
+   "quoi": "✓ Price first"
+  },
+  {
+   "a": 19.03,
+   "nom": "notification",
+   "gain": 0.35,
+   "quoi": "« Message us on WhatsApp »"
+  }
+ ]
+}
