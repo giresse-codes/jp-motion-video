@@ -1,0 +1,106 @@
+{
+ "duree": 24.8,
+ "voix": "decembre/videos/jp-14/voix.mp3",
+ "voixDecalage": 0.3,
+ "silence": [
+  [
+   7.62,
+   7.9
+  ]
+ ],
+ "clips": [
+  {
+   "fichier": "public/jp-14/salle.mp4",
+   "a": 0.0,
+   "source": 0.0,
+   "duree": 3.55,
+   "gain": 0.6
+  },
+  {
+   "fichier": "public/jp-veo/p3-portiere.mp4",
+   "a": 7.9,
+   "source": 2.7,
+   "duree": 1.45,
+   "gain": 0.8
+  }
+ ],
+ "musique": {
+  "fichier": "sons/banque/musiques/ludique.mp3",
+  "parties": [
+   {
+    "de": 0.0,
+    "a": 7.62,
+    "source": 0.0,
+    "gain": 1.0
+   },
+   {
+    "de": 7.9,
+    "a": 24.8,
+    "source": 20.0,
+    "gain": 1.0
+   }
+  ],
+  "sansVoix": 0.35,
+  "sousVoix": 0.16
+ },
+ "ambiances": [
+  {
+   "fichier": "sons/banque/ambiances/foule.mp3",
+   "de": 0.0,
+   "a": 3.55,
+   "source": 0.0,
+   "gain": 0.45
+  },
+  {
+   "fichier": "sons/banque/ambiances/foule.mp3",
+   "de": 3.55,
+   "a": 7.62,
+   "source": 4.0,
+   "gain": 1.0
+  }
+ ],
+ "effets": [
+  {
+   "a": 0.0,
+   "nom": "impact-grave-1",
+   "gain": 0.6,
+   "quoi": "image 0 : la salle debout, bras en l'air, écran blanc"
+  },
+  {
+   "a": 1.81,
+   "nom": "notification",
+   "gain": 0.45,
+   "quoi": "l'écran affiche « Votre chauffeur est arrivé. »"
+  },
+  {
+   "a": 3.55,
+   "nom": "impact",
+   "gain": 0.5,
+   "quoi": "la foule explose : « He's here! », confettis, ralenti"
+  },
+  {
+   "a": 10.56,
+   "nom": "pop",
+   "gain": 0.3,
+   "quoi": "carte Éco 3 000"
+  },
+  {
+   "a": 12.49,
+   "nom": "pop",
+   "gain": 0.3,
+   "quoi": "carte Confort 4 000"
+  },
+  {
+   "a": 16.91,
+   "nom": "succes",
+   "gain": 0.35,
+   "quoi": "logo JP"
+  },
+  {
+   "a": 19.15,
+   "nom": "notification",
+   "gain": 0.35,
+   "quoi": "« Réservez sur WhatsApp »"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 // Compositions du programme de décembre 2026 (JPDecN), une par fiche de decembre/fiches/.
 import {Composition} from 'remotion';
-import {DEC, JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8, JP11, JP12, JP13} from './config';
+import {DEC, JP1, JP2, JP3, JP4, JP5, JP6, JP7, JP8, JP11, JP12, JP13, JP14} from './config';
 import {JPDec1} from './JPDec1';
 import {JPDec2} from './JPDec2';
 import {JPDec3} from './JPDec3';
@@ -12,6 +12,7 @@ import {JPDec8} from './JPDec8';
 import {JPDec11} from './JPDec11';
 import {JPDec12} from './JPDec12';
 import {JPDec13} from './JPDec13';
+import {JPDec14} from './JPDec14';
 
 export const CompositionsDecembre: React.FC = () => (
   <>
@@ -29,5 +30,7 @@ export const CompositionsDecembre: React.FC = () => (
     <Composition id="JPDec12" component={JPDec12} durationInFrames={Math.round(JP12.dureeS * DEC.fps)} fps={DEC.fps} width={DEC.largeur} height={DEC.hauteur} />
     <Composition id="JPDec13" component={JPDec13} durationInFrames={Math.round(JP13.dureeS * DEC.fps)} fps={DEC.fps} width={DEC.largeur} height={DEC.hauteur} defaultProps={{tendance: false}} />
     <Composition id="JPDec13Tendance" component={JPDec13} durationInFrames={Math.round(JP13.dureeS * DEC.fps)} fps={DEC.fps} width={DEC.largeur} height={DEC.hauteur} defaultProps={{tendance: true}} />
+    <Composition id="JPDec14" component={JPDec14} durationInFrames={Math.round(JP14.dureeS * DEC.fps)} fps={DEC.fps} width={DEC.largeur} height={DEC.hauteur} defaultProps={{tendance: false}} />
+    <Composition id="JPDec14Tendance" component={JPDec14} durationInFrames={Math.round(JP14.dureeS * DEC.fps)} fps={DEC.fps} width={DEC.largeur} height={DEC.hauteur} defaultProps={{tendance: true}} />
   </>
 );

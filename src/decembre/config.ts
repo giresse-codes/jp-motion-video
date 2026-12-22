@@ -693,3 +693,55 @@ export const JP13 = {
     numero: [20.58, 21.94, 22.98, 24.11],
   },
 } as const;
+
+// ── JP #14 « Votre chauffeur est arrivé. » (MIX, trend « Theater going insane ») ──
+// Deux exports : JPDec14 (musique de la banque) et JPDec14Tendance (cris de la trend, non commités). Voix décalée de 0,3 s.
+export const JP14 = {
+  dureeS: 24.8,
+  bande: 'decembre/jp-14/bande.wav',
+  bandeTendance: 'decembre/jp-14/bande-tendance.wav',
+  couleurs: {
+    salle: '#07080C',
+    ecran: '#F4F6FB',
+    bleu: '#4D6BFF',
+    blanc: '#FFFFFF',
+    vert: '#2FCB6A',
+  },
+  plans: {
+    salle: {src: 'jp-14/salle.mp4', debutSource: 0.0, vitesse: 1, cadrage: 0.5},
+    // explosion au ralenti : la même salle, plus loin dans le plan
+    delire: {src: 'jp-14/salle.mp4', debutSource: 2.0, vitesse: 0.6, cadrage: 0.5},
+    portiere: {src: 'jp-veo/p3-portiere.mp4', debutSource: 2.7, vitesse: 1, cadrage: 0.6},
+  },
+  textes: {
+    hook: ['QU’EST-CE QUI', 'LES REND', 'FOUS ?'],
+    expediteur: 'JP Service Express Urbaine',
+    maintenant: 'maintenant',
+    notification: 'Votre chauffeur est arrivé.',
+    cri: ['HE’S HERE!', 'HE’S ACTUALLY HERE!'],
+    tout: 'C’est tout.',
+    evenement: ['C’est ça, l’événement', 'de la journée.'],
+    offres: [
+      {nom: 'Éco', prix: '3 000'},
+      {nom: 'Confort', prix: '4 000'},
+    ],
+    unite: 'FCFA / heure',
+    slogan: ['Rapide.', 'Sûr.', 'Confortable.'],
+    reservez: 'Réservez sur WhatsApp',
+  },
+  t: {
+    hook: [0.2, 0.5, 0.8],
+    notification: 1.81,
+    delire: 3.55,
+    cri: [3.6, 5.4],
+    coupure: 7.62, // la foule se tait net
+    portiere: 7.9,
+    tout: 8.04,
+    evenement: 8.63,
+    offres: [10.56, 12.49],
+    slogan: [14.12, 14.85, 15.66],
+    logo: 16.91,
+    reservez: 19.15,
+    numero: [20.6, 21.96, 22.95, 23.35],
+  },
+} as const;

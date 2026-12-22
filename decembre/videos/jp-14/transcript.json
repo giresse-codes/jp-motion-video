@@ -1,0 +1,266 @@
+{
+ "words": [
+  {
+   "text": "Mesdames",
+   "start": 0.0,
+   "end": 0.364
+  },
+  {
+   "text": "et",
+   "start": 0.364,
+   "end": 0.546
+  },
+  {
+   "text": "Messieurs",
+   "start": 0.546,
+   "end": 0.947
+  },
+  {
+   "text": "Votre",
+   "start": 1.513,
+   "end": 1.823
+  },
+  {
+   "text": "chauffeur",
+   "start": 1.823,
+   "end": 2.311
+  },
+  {
+   "text": "est",
+   "start": 2.311,
+   "end": 2.533
+  },
+  {
+   "text": "arrivé.",
+   "start": 2.533,
+   "end": 2.888
+  },
+  {
+   "text": "Yes,",
+   "start": 3.249,
+   "end": 3.808
+  },
+  {
+   "text": "he's",
+   "start": 3.808,
+   "end": 4.366
+  },
+  {
+   "text": "here,",
+   "start": 4.366,
+   "end": 5.035
+  },
+  {
+   "text": "he's",
+   "start": 5.035,
+   "end": 5.594
+  },
+  {
+   "text": "actually",
+   "start": 5.594,
+   "end": 6.71
+  },
+  {
+   "text": "here.",
+   "start": 6.71,
+   "end": 7.379
+  },
+  {
+   "text": "C'",
+   "start": 7.738,
+   "end": 7.986
+  },
+  {
+   "text": "C'est",
+   "start": 8.335,
+   "end": 8.753
+  },
+  {
+   "text": "ça",
+   "start": 8.753,
+   "end": 9.101
+  },
+  {
+   "text": "l'évén",
+   "start": 9.101,
+   "end": 9.589
+  },
+  {
+   "text": "écho",
+   "start": 10.262,
+   "end": 10.589
+  },
+  {
+   "text": "3000",
+   "start": 10.892,
+   "end": 11.116
+  },
+  {
+   "text": "francs",
+   "start": 11.116,
+   "end": 11.415
+  },
+  {
+   "text": "l'heure",
+   "start": 11.415,
+   "end": 11.713
+  },
+  {
+   "text": "Comfort",
+   "start": 12.192,
+   "end": 12.738
+  },
+  {
+   "text": "4000.",
+   "start": 12.738,
+   "end": 13.102
+  },
+  {
+   "text": "rapide",
+   "start": 13.82,
+   "end": 14.254
+  },
+  {
+   "text": "sur",
+   "start": 14.552,
+   "end": 14.993
+  },
+  {
+   "text": "confortable.",
+   "start": 15.356,
+   "end": 15.902
+  },
+  {
+   "text": "JPService",
+   "start": 16.606,
+   "end": 17.199
+  },
+  {
+   "text": "Express",
+   "start": 17.199,
+   "end": 17.685
+  },
+  {
+   "text": "urbaine.",
+   "start": 17.685,
+   "end": 18.171
+  },
+  {
+   "text": "réservé",
+   "start": 18.85,
+   "end": 19.21
+  },
+  {
+   "text": "sur",
+   "start": 19.21,
+   "end": 19.41
+  },
+  {
+   "text": "WhatsApp.",
+   "start": 19.41,
+   "end": 19.809
+  },
+  {
+   "text": "655",
+   "start": 20.297,
+   "end": 21.373
+  },
+  {
+   "text": "39",
+   "start": 21.661,
+   "end": 22.25
+  },
+  {
+   "text": "40",
+   "start": 22.649,
+   "end": 23.044
+  },
+  {
+   "text": "28.",
+   "start": 23.044,
+   "end": 23.44
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 0.95,
+   "text": "Mesdames et Messieurs"
+  },
+  {
+   "start": 1.51,
+   "end": 2.89,
+   "text": "Votre chauffeur est arrivé."
+  },
+  {
+   "start": 3.25,
+   "end": 7.38,
+   "text": "Yes, he's here, he's actually here."
+  },
+  {
+   "start": 7.74,
+   "end": 7.99,
+   "text": "C'"
+  },
+  {
+   "start": 8.33,
+   "end": 9.59,
+   "text": "C'est ça l'évén"
+  },
+  {
+   "start": 10.26,
+   "end": 10.59,
+   "text": "écho"
+  },
+  {
+   "start": 10.89,
+   "end": 11.71,
+   "text": "3000 francs l'heure"
+  },
+  {
+   "start": 12.19,
+   "end": 13.1,
+   "text": "Comfort 4000."
+  },
+  {
+   "start": 13.82,
+   "end": 14.25,
+   "text": "rapide"
+  },
+  {
+   "start": 14.55,
+   "end": 14.99,
+   "text": "sur"
+  },
+  {
+   "start": 15.36,
+   "end": 15.9,
+   "text": "confortable."
+  },
+  {
+   "start": 16.61,
+   "end": 18.17,
+   "text": "JPService Express urbaine."
+  },
+  {
+   "start": 18.85,
+   "end": 19.81,
+   "text": "réservé sur WhatsApp."
+  },
+  {
+   "start": 20.3,
+   "end": 21.37,
+   "text": "655"
+  },
+  {
+   "start": 21.66,
+   "end": 22.25,
+   "text": "39"
+  },
+  {
+   "start": 22.65,
+   "end": 23.44,
+   "text": "40 28."
+  }
+ ]
+}

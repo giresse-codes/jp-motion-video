@@ -1,0 +1,79 @@
+{
+ "duree": 24.8,
+ "voix": "decembre/videos/jp-14/voix.mp3",
+ "voixDecalage": 0.3,
+ "silence": [
+  [
+   7.62,
+   7.9
+  ]
+ ],
+ "clips": [
+  {
+   "fichier": "public/jp-14/salle.mp4",
+   "a": 0.0,
+   "source": 0.0,
+   "duree": 3.55,
+   "gain": 0.6
+  },
+  {
+   "fichier": "public/jp-veo/p3-portiere.mp4",
+   "a": 7.9,
+   "source": 2.7,
+   "duree": 1.45,
+   "gain": 0.8
+  }
+ ],
+ "musique": {
+  "fichier": "decembre/videos/jp-14/son-tendance.mp3",
+  "parties": [
+   {
+    "de": 0.0,
+    "a": 3.55,
+    "source": 6.0,
+    "gain": 0.7
+   },
+   {
+    "de": 3.55,
+    "a": 7.62,
+    "source": 0.0,
+    "gain": 1.2
+   },
+   {
+    "de": 7.9,
+    "a": 16.91,
+    "source": 9.0,
+    "gain": 0.4,
+    "filtre": "lowpass=f=700"
+   },
+   {
+    "de": 16.91,
+    "a": 24.8,
+    "source": 1.0,
+    "gain": 0.8
+   }
+  ],
+  "sansVoix": 0.6,
+  "sousVoix": 0.15
+ },
+ "effets": [
+  {
+   "a": 0.0,
+   "nom": "impact-grave-1",
+   "gain": 0.6,
+   "quoi": "image 0 : la salle debout, bras en l'air, écran blanc"
+  },
+  {
+   "a": 1.81,
+   "nom": "notification",
+   "gain": 0.45,
+   "quoi": "l'écran affiche « Votre chauffeur est arrivé. »"
+  },
+  {
+   "a": 19.15,
+   "nom": "notification",
+   "gain": 0.35,
+   "quoi": "« Réservez sur WhatsApp »"
+  }
+ ]
+}
