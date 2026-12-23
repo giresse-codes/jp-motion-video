@@ -1,0 +1,92 @@
+{
+ "duree": 28.9,
+ "voix": "decembre/videos/jp-15/voix.mp3",
+ "voixDecalage": 0.3,
+ "musique": {
+  "fichier": "sons/banque/musiques/minimal-tech.mp3",
+  "parties": [
+   {
+    "de": 0.0,
+    "a": 28.9,
+    "source": 0.0,
+    "gain": 1.0
+   }
+  ],
+  "sansVoix": 0.35,
+  "sousVoix": 0.16
+ },
+ "effets": [
+  {
+   "a": 0.0,
+   "nom": "impact-grave-1",
+   "gain": 0.55,
+   "quoi": "image 0 : la note s'ouvre, curseur"
+  },
+  {
+   "a": 0.2,
+   "nom": "frappe",
+   "gain": 0.4,
+   "quoi": "« Pour eux, un taxi, c'est un taxi. » se tape"
+  },
+  {
+   "a": 3.09,
+   "nom": "frappe",
+   "gain": 0.3,
+   "quoi": "« Moi, je veux savoir : »"
+  },
+  {
+   "a": 3.95,
+   "nom": "frappe",
+   "gain": 0.35,
+   "quoi": "« Qui conduit. »"
+  },
+  {
+   "a": 5.22,
+   "nom": "frappe",
+   "gain": 0.35,
+   "quoi": "« Quelle voiture. »"
+  },
+  {
+   "a": 6.63,
+   "nom": "frappe",
+   "gain": 0.35,
+   "quoi": "« Combien. »"
+  },
+  {
+   "a": 8.05,
+   "nom": "impact",
+   "gain": 0.6,
+   "quoi": "« AVANT DE MONTER. » en gros, secousse"
+  },
+  {
+   "a": 10.6,
+   "nom": "swoosh-texte",
+   "gain": 0.35,
+   "quoi": "la note défile vers la page 2"
+  },
+  {
+   "a": 13.42,
+   "nom": "succes",
+   "gain": 0.4,
+   "quoi": "carte JP : « Prix dit avant ✓ · Chauffeur professionnel ✓ »"
+  },
+  {
+   "a": 17.28,
+   "nom": "frappe",
+   "gain": 0.3,
+   "quoi": "« Rapide. Sûr. Confortable. »"
+  },
+  {
+   "a": 19.6,
+   "nom": "whoosh-rapide",
+   "gain": 0.35,
+   "quoi": "défilement vers le logo"
+  },
+  {
+   "a": 23.26,
+   "nom": "notification",
+   "gain": 0.4,
+   "quoi": "« Écrivez-nous sur WhatsApp »"
+  }
+ ]
+}

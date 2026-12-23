@@ -745,3 +745,51 @@ export const JP14 = {
     numero: [20.6, 21.96, 22.95, 23.35],
   },
 } as const;
+
+// ── JP #15 « Obsédé » (FR, trend « Doomsday interview meme », note de téléphone qui se tape) ──
+// Deux exports : JPDec15 (voix + musique de la banque) et JPDec15Tendance (son de la trend seul, texte seul,
+// non commité). Le texte se tape au rythme de la voix (décalée de 0,3 s), le même dans les deux versions.
+// Son de la trend : 120,75 BPM, un temps = 0,4969 s, premier temps 0,465 s.
+export const JP15 = {
+  dureeS: 28.9,
+  bande: 'decembre/jp-15/bande.wav',
+  bandeTendance: 'decembre/jp-15/bande-tendance.wav',
+  couleurs: {
+    papier: '#F7F5EE',
+    encre: '#111111',
+    gris: '#8E8B83',
+    jaune: '#FFD60A',
+    trait: '#E4E0D4',
+  },
+  textes: {
+    entete: 'Notes',
+    date: '23 décembre 2026 à 01:14',
+    eux: 'Pour eux, un taxi, c’est un taxi.',
+    moi: 'Moi, je veux savoir :',
+    liste: ['Qui conduit.', 'Quelle voiture.', 'Combien.'],
+    avant: 'AVANT DE MONTER.',
+    obsede: 'Oui. Je suis obsédé. \u{1F605}',
+    savez: 'Et vous savez quoi ? Chez JP aussi :',
+    carte: ['Prix dit avant', 'Chauffeur professionnel'],
+    slogan: 'Rapide. Sûr. Confortable.',
+    ecrivez: 'Écrivez-nous sur WhatsApp',
+  },
+  // phrases tapées : [début, fin] de la parole (secondes de la vidéo)
+  t: {
+    eux: [0.2, 2.45],
+    moi: [3.09, 3.9],
+    liste: [
+      [3.95, 4.75],
+      [5.22, 6.22],
+      [6.63, 7.49],
+    ],
+    avant: 8.05,
+    obsede: 9.35,
+    savez: [11.04, 13.15],
+    carte: [13.42, 15.33],
+    slogan: [17.28, 19.45],
+    logo: 20.0,
+    ecrivez: 23.26,
+    numero: [24.85, 26.09, 26.87, 27.47],
+  },
+} as const;

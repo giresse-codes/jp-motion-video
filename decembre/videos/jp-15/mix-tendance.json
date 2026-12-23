@@ -1,0 +1,42 @@
+{
+ "duree": 28.9,
+ "musique": {
+  "fichier": "decembre/videos/jp-15/son-tendance.mp3",
+  "parties": [
+   {
+    "de": 0.0,
+    "a": 19.84,
+    "source": 0.0,
+    "gain": 1.0
+   },
+   {
+    "de": 19.84,
+    "a": 28.9,
+    "source": 4.44,
+    "gain": 1.0
+   }
+  ],
+  "sansVoix": 0.9,
+  "sousVoix": 0.9
+ },
+ "effets": [
+  {
+   "a": 8.05,
+   "nom": "impact",
+   "gain": 0.6,
+   "quoi": "« AVANT DE MONTER. » en gros, secousse"
+  },
+  {
+   "a": 13.42,
+   "nom": "succes",
+   "gain": 0.4,
+   "quoi": "carte JP : « Prix dit avant ✓ · Chauffeur professionnel ✓ »"
+  },
+  {
+   "a": 23.26,
+   "nom": "notification",
+   "gain": 0.4,
+   "quoi": "« Écrivez-nous sur WhatsApp »"
+  }
+ ]
+}

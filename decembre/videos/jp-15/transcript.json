@@ -1,0 +1,381 @@
+{
+ "words": [
+  {
+   "text": "Pour",
+   "start": 0.0,
+   "end": 0.331
+  },
+  {
+   "text": "eux,",
+   "start": 0.331,
+   "end": 0.607
+  },
+  {
+   "text": "un",
+   "start": 0.607,
+   "end": 0.883
+  },
+  {
+   "text": "taxi,",
+   "start": 0.883,
+   "end": 1.215
+  },
+  {
+   "text": "c'est",
+   "start": 1.215,
+   "end": 1.546
+  },
+  {
+   "text": "un",
+   "start": 1.546,
+   "end": 1.822
+  },
+  {
+   "text": "taxi.",
+   "start": 1.822,
+   "end": 2.153
+  },
+  {
+   "text": "Moi,",
+   "start": 2.795,
+   "end": 3.012
+  },
+  {
+   "text": "je",
+   "start": 3.012,
+   "end": 3.229
+  },
+  {
+   "text": "veux",
+   "start": 3.229,
+   "end": 3.49
+  },
+  {
+   "text": "savoir",
+   "start": 3.49,
+   "end": 3.838
+  },
+  {
+   "text": "qui",
+   "start": 3.838,
+   "end": 4.055
+  },
+  {
+   "text": "conduit.",
+   "start": 4.055,
+   "end": 4.446
+  },
+  {
+   "text": "Quelle",
+   "start": 4.923,
+   "end": 5.188
+  },
+  {
+   "text": "voiture",
+   "start": 5.188,
+   "end": 5.486
+  },
+  {
+   "text": "arrive",
+   "start": 5.486,
+   "end": 5.752
+  },
+  {
+   "text": "?",
+   "start": 5.752,
+   "end": 5.917
+  },
+  {
+   "text": "et",
+   "start": 6.334,
+   "end": 6.476
+  },
+  {
+   "text": "combien",
+   "start": 6.476,
+   "end": 6.733
+  },
+  {
+   "text": "je",
+   "start": 6.733,
+   "end": 6.876
+  },
+  {
+   "text": "paie",
+   "start": 6.876,
+   "end": 7.047
+  },
+  {
+   "text": "?",
+   "start": 7.047,
+   "end": 7.189
+  },
+  {
+   "text": "Avant",
+   "start": 7.751,
+   "end": 8.117
+  },
+  {
+   "text": "de",
+   "start": 8.117,
+   "end": 8.379
+  },
+  {
+   "text": "monter,",
+   "start": 8.379,
+   "end": 8.799
+  },
+  {
+   "text": "oui,",
+   "start": 8.799,
+   "end": 9.061
+  },
+  {
+   "text": "je",
+   "start": 9.061,
+   "end": 9.323
+  },
+  {
+   "text": "suis",
+   "start": 9.323,
+   "end": 9.637
+  },
+  {
+   "text": "obsédé.",
+   "start": 9.637,
+   "end": 10.056
+  },
+  {
+   "text": "Et",
+   "start": 10.736,
+   "end": 10.857
+  },
+  {
+   "text": "vous",
+   "start": 10.857,
+   "end": 11.004
+  },
+  {
+   "text": "savez",
+   "start": 11.004,
+   "end": 11.174
+  },
+  {
+   "text": "quoi",
+   "start": 11.174,
+   "end": 11.32
+  },
+  {
+   "text": "chez",
+   "start": 11.887,
+   "end": 12.209
+  },
+  {
+   "text": "J.P.",
+   "start": 12.209,
+   "end": 12.477
+  },
+  {
+   "text": "aussi.",
+   "start": 12.477,
+   "end": 12.853
+  },
+  {
+   "text": "Le",
+   "start": 13.125,
+   "end": 13.4
+  },
+  {
+   "text": "prix",
+   "start": 13.4,
+   "end": 13.731
+  },
+  {
+   "text": "est",
+   "start": 13.731,
+   "end": 14.006
+  },
+  {
+   "text": "dit",
+   "start": 14.006,
+   "end": 14.281
+  },
+  {
+   "text": "avant",
+   "start": 14.281,
+   "end": 14.667
+  },
+  {
+   "text": "Le",
+   "start": 15.029,
+   "end": 15.213
+  },
+  {
+   "text": "chauffeur",
+   "start": 15.213,
+   "end": 15.618
+  },
+  {
+   "text": "est",
+   "start": 15.618,
+   "end": 15.803
+  },
+  {
+   "text": "professionnel.",
+   "start": 15.803,
+   "end": 16.355
+  },
+  {
+   "text": "rapide.",
+   "start": 16.984,
+   "end": 17.534
+  },
+  {
+   "text": "sur",
+   "start": 17.827,
+   "end": 18.168
+  },
+  {
+   "text": "confortable.",
+   "start": 18.586,
+   "end": 19.14
+  },
+  {
+   "text": "J'y",
+   "start": 19.696,
+   "end": 20.1
+  },
+  {
+   "text": "Service",
+   "start": 20.53,
+   "end": 21.176
+  },
+  {
+   "text": "Express",
+   "start": 21.176,
+   "end": 21.822
+  },
+  {
+   "text": "Urban",
+   "start": 21.822,
+   "end": 22.324
+  },
+  {
+   "text": "Écrivez-nous",
+   "start": 22.96,
+   "end": 23.495
+  },
+  {
+   "text": "sur",
+   "start": 23.495,
+   "end": 23.701
+  },
+  {
+   "text": "WhatsApp.",
+   "start": 23.701,
+   "end": 24.112
+  },
+  {
+   "text": "655",
+   "start": 24.552,
+   "end": 25.336
+  },
+  {
+   "text": "39",
+   "start": 25.336,
+   "end": 26.121
+  },
+  {
+   "text": "40",
+   "start": 26.121,
+   "end": 26.905
+  },
+  {
+   "text": "28",
+   "start": 26.905,
+   "end": 27.69
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 2.15,
+   "text": "Pour eux, un taxi, c'est un taxi."
+  },
+  {
+   "start": 2.79,
+   "end": 4.45,
+   "text": "Moi, je veux savoir qui conduit."
+  },
+  {
+   "start": 4.92,
+   "end": 5.92,
+   "text": "Quelle voiture arrive ?"
+  },
+  {
+   "start": 6.33,
+   "end": 7.19,
+   "text": "et combien je paie ?"
+  },
+  {
+   "start": 7.75,
+   "end": 10.06,
+   "text": "Avant de monter, oui, je suis obsédé."
+  },
+  {
+   "start": 10.74,
+   "end": 11.32,
+   "text": "Et vous savez quoi"
+  },
+  {
+   "start": 11.89,
+   "end": 12.85,
+   "text": "chez J.P. aussi."
+  },
+  {
+   "start": 13.12,
+   "end": 14.67,
+   "text": "Le prix est dit avant"
+  },
+  {
+   "start": 15.03,
+   "end": 16.36,
+   "text": "Le chauffeur est professionnel."
+  },
+  {
+   "start": 16.98,
+   "end": 17.53,
+   "text": "rapide."
+  },
+  {
+   "start": 17.83,
+   "end": 18.17,
+   "text": "sur"
+  },
+  {
+   "start": 18.59,
+   "end": 19.14,
+   "text": "confortable."
+  },
+  {
+   "start": 19.7,
+   "end": 20.1,
+   "text": "J'y"
+  },
+  {
+   "start": 20.53,
+   "end": 22.32,
+   "text": "Service Express Urban"
+  },
+  {
+   "start": 22.96,
+   "end": 24.11,
+   "text": "Écrivez-nous sur WhatsApp."
+  },
+  {
+   "start": 24.55,
+   "end": 27.69,
+   "text": "655 39 40 28"
+  }
+ ]
+}
