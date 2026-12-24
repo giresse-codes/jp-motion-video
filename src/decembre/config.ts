@@ -861,3 +861,62 @@ export const JP16 = {
     numero: [29.23, 30.61, 31.52, 32.22],
   },
 } as const;
+
+// ── JP #23 « Last Christmas, le taxi n'est jamais venu » (MIX, 24 déc., son « Last Christmas ») ──
+// Deux exports : JPDec23 (musique de la banque) et JPDec23Tendance (voix + effets, sans musique : le son est ajouté
+// dans TikTok). Voix décalée de 0,3 s. Coupes sur la grille de 108 BPM (un temps = 0,5556 s, depuis 0 s).
+export const JP23 = {
+  dureeS: 29.3,
+  bande: 'decembre/jp-23/bande.wav',
+  bandeTendance: 'decembre/jp-23/bande-tendance.wav',
+  temps: 0.5556,
+  couleurs: {
+    froid: '#A9B4C0',
+    blafard: '#CFE6FF',
+    nuit: '#070A12',
+    nuitBleue: '#0E1A33',
+    or: '#FFC861',
+    creme: '#FFF3DC',
+    vert: '#2FCB6A',
+  },
+  plans: {
+    attente: {src: 'jp-23/attente.mp4', debutSource: 0.5, vitesse: 0.8, cadrage: 0.45},
+    p1: {src: 'jp-veo/p1-arrivee-nuit.mp4', debutSource: 2.0, vitesse: 1, cadrage: 0.5},
+    p4: {src: 'jp-veo/p4-interieur.mp4', debutSource: 1.0, vitesse: 0.9, cadrage: 0.52},
+  },
+  textes: {
+    hook: ['Last Christmas…', '…le taxi n’est jamais venu.'],
+    recherche: 'Recherche de chauffeur…',
+    cadeaux: 'Les cadeaux dans les mains.',
+    telephone: 'Le téléphone à 10 %.',
+    personne: 'Et personne.',
+    aucun: 'Aucun chauffeur disponible',
+    this: 'This Christmas ?',
+    anglais: ['A message.', 'A driver.', 'At the door.'],
+    offres: [
+      {nom: 'Éco', prix: '3 000'},
+      {nom: 'Confort', prix: '4 000'},
+    ],
+    unite: 'FCFA / heure',
+    prixAvant: 'Le prix, dit avant.',
+    slogan: ['Rapide.', 'Sûr.', 'Confortable.'],
+    ecrivez: 'Écrivez-nous sur WhatsApp',
+  },
+  // coupes : n° de temps de la grille (k × 0,5556 s) ; textes : voix + 0,3 s
+  coupes: {cadeaux: 6, telephone: 9, bascule: 14, interieur: 22},
+  t: {
+    hook: [0.2, 1.0],
+    cadeaux: 3.42,
+    telephone: 5.02,
+    dixPourCent: 6.06,
+    personne: 6.82,
+    this: 8.3,
+    anglais: [9.78, 10.78, 11.82],
+    offres: [13.2, 14.98],
+    prixAvant: 16.67,
+    slogan: [18.21, 18.98, 19.82],
+    logo: 21.18,
+    ecrivez: 23.55,
+    numero: [25.14, 25.97, 27.05, 27.59],
+  },
+} as const;

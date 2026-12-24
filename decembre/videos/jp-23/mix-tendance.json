@@ -1,0 +1,97 @@
+{
+ "duree": 29.3,
+ "voix": "decembre/videos/jp-23/voix.mp3",
+ "voixDecalage": 0.3,
+ "clips": [
+  {
+   "fichier": "public/jp-23/attente.mp4",
+   "a": 0.0,
+   "source": 0.5,
+   "duree": 3.334,
+   "gain": 0.45
+  }
+ ],
+ "ambiances": [
+  {
+   "fichier": "sons/banque/ambiances/pluie.mp3",
+   "de": 3.334,
+   "a": 7.778,
+   "source": 0.0,
+   "gain": 0.35
+  }
+ ],
+ "effets": [
+  {
+   "a": 0.0,
+   "nom": "impact-grave-1",
+   "gain": 0.65,
+   "quoi": "image 0 : l'attente sous le lampadaire, téléphone qui cherche"
+  },
+  {
+   "a": 3.334,
+   "nom": "impact-grave-2",
+   "gain": 0.4,
+   "quoi": "coupe (temps 6) : les cadeaux au sol, sous la pluie"
+  },
+  {
+   "a": 5.0,
+   "nom": "impact",
+   "gain": 0.35,
+   "quoi": "coupe (temps 9) : gros plan du téléphone, la batterie tombe"
+  },
+  {
+   "a": 6.06,
+   "nom": "erreur",
+   "gain": 0.45,
+   "quoi": "batterie à 10 % (« dix pour cent »)"
+  },
+  {
+   "a": 6.82,
+   "nom": "glitch-doux",
+   "gain": 0.3,
+   "quoi": "« Aucun chauffeur disponible » / « Et personne. »"
+  },
+  {
+   "a": 7.428,
+   "nom": "whoosh-cinema",
+   "gain": 0.55,
+   "quoi": "bascule en couleur sur le temps 14 (7,78 s)"
+  },
+  {
+   "a": 7.778,
+   "nom": "scintillement",
+   "gain": 0.45,
+   "quoi": "les guirlandes dorées s'allument"
+  },
+  {
+   "a": 12.223,
+   "nom": "clic",
+   "gain": 0.45,
+   "quoi": "coupe (temps 22) : plan P4, intérieur"
+  },
+  {
+   "a": 13.2,
+   "nom": "pop",
+   "gain": 0.3,
+   "quoi": "carte Éco 3 000"
+  },
+  {
+   "a": 14.98,
+   "nom": "pop",
+   "gain": 0.3,
+   "quoi": "carte Confort 4 000"
+  },
+  {
+   "a": 21.18,
+   "nom": "succes",
+   "gain": 0.35,
+   "quoi": "logo JP"
+  },
+  {
+   "a": 23.55,
+   "nom": "notification",
+   "gain": 0.4,
+   "quoi": "« Écrivez-nous sur WhatsApp »"
+  }
+ ]
+}

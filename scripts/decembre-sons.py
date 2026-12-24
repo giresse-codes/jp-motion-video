@@ -2,7 +2,7 @@
 plans Veo + effets de sons/banque/, d'après decembre/videos/jp-<n>/mix.json
 (ou mix-<variante>.json -> bande-<variante>.wav avec : decembre-sons.py <n> <variante>).
 Sortie : public/decembre/jp-<n>/bande.wav, 48 kHz stéréo, -14 LUFS intégrés, crête limitée à -1 dBFS.
-Clés de mix.json : voix (facultative), voixDecalage, musique.parties (filtre et fichier facultatifs par partie), silence, clips, ambiances (gainFin facultatif), effets (filtre facultatif).
+Clés de mix.json : voix (facultative), voixDecalage, musique (facultative).parties (filtre et fichier facultatifs par partie), silence, clips, ambiances (gainFin facultatif), effets (filtre facultatif).
 Mix (sons/banque/SONS.md) : voix 100 %, musique 35 % sans voix / 18 % sous la voix (rampe 0,2 s), effets 55-75 %.
 Prérequis : numpy, scipy, pyloudnorm, ffmpeg.   Usage : python3 scripts/decembre-sons.py 1
 """
@@ -59,7 +59,7 @@ def main():
     env = uniform_filter1d(np.abs(voix).mean(0), int(0.03 * SR))
     parle = maximum_filter1d((env > 0.01).astype(np.float32), int(0.25 * SR))
     parle = uniform_filter1d(parle, int(0.2 * SR))
-    m = cfg["musique"]
+    m = cfg.get("musique", {"parties": [], "sansVoix": 0.0, "sousVoix": 0.0})  # facultative : version « sans musique » (son ajouté dans TikTok)
     gain_m = m["sansVoix"] + (m["sousVoix"] - m["sansVoix"]) * parle
 
     for p in m["parties"]:

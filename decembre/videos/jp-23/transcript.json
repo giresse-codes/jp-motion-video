@@ -1,0 +1,346 @@
+{
+ "words": [
+  {
+   "text": "Last",
+   "start": 0.0,
+   "end": 0.345
+  },
+  {
+   "text": "Christmas",
+   "start": 0.345,
+   "end": 0.979
+  },
+  {
+   "text": "Le",
+   "start": 1.446,
+   "end": 1.643
+  },
+  {
+   "text": "taxi",
+   "start": 1.643,
+   "end": 1.88
+  },
+  {
+   "text": "n'est",
+   "start": 1.88,
+   "end": 2.116
+  },
+  {
+   "text": "jamais",
+   "start": 2.116,
+   "end": 2.432
+  },
+  {
+   "text": "venu",
+   "start": 2.432,
+   "end": 2.669
+  },
+  {
+   "text": "Les",
+   "start": 3.117,
+   "end": 3.278
+  },
+  {
+   "text": "cadeaux",
+   "start": 3.278,
+   "end": 3.568
+  },
+  {
+   "text": "dans",
+   "start": 3.568,
+   "end": 3.762
+  },
+  {
+   "text": "les",
+   "start": 3.762,
+   "end": 3.923
+  },
+  {
+   "text": "mains.",
+   "start": 3.923,
+   "end": 4.149
+  },
+  {
+   "text": "Le",
+   "start": 4.722,
+   "end": 4.969
+  },
+  {
+   "text": "téléphone",
+   "start": 4.969,
+   "end": 5.513
+  },
+  {
+   "text": "a",
+   "start": 5.513,
+   "end": 5.76
+  },
+  {
+   "text": "10%.",
+   "start": 5.76,
+   "end": 6.007
+  },
+  {
+   "text": "et",
+   "start": 6.523,
+   "end": 6.728
+  },
+  {
+   "text": "personne.",
+   "start": 6.728,
+   "end": 7.138
+  },
+  {
+   "text": "Dix-Christmas.",
+   "start": 8.001,
+   "end": 8.912
+  },
+  {
+   "text": "un",
+   "start": 9.484,
+   "end": 9.724
+  },
+  {
+   "text": "message.",
+   "start": 9.724,
+   "end": 10.155
+  },
+  {
+   "text": "un",
+   "start": 10.476,
+   "end": 10.661
+  },
+  {
+   "text": "chauffeur",
+   "start": 10.661,
+   "end": 11.068
+  },
+  {
+   "text": "à",
+   "start": 11.515,
+   "end": 11.65
+  },
+  {
+   "text": "la",
+   "start": 11.65,
+   "end": 11.785
+  },
+  {
+   "text": "porte",
+   "start": 11.785,
+   "end": 11.974
+  },
+  {
+   "text": "Equal.",
+   "start": 12.902,
+   "end": 13.234
+  },
+  {
+   "text": "3000",
+   "start": 13.521,
+   "end": 13.752
+  },
+  {
+   "text": "francs",
+   "start": 13.752,
+   "end": 14.06
+  },
+  {
+   "text": "d'",
+   "start": 14.06,
+   "end": 14.252
+  },
+  {
+   "text": "Comfort",
+   "start": 14.684,
+   "end": 15.393
+  },
+  {
+   "text": "4000.",
+   "start": 15.393,
+   "end": 15.867
+  },
+  {
+   "text": "le",
+   "start": 16.373,
+   "end": 16.573
+  },
+  {
+   "text": "prix",
+   "start": 16.573,
+   "end": 16.813
+  },
+  {
+   "text": "dit",
+   "start": 16.813,
+   "end": 17.014
+  },
+  {
+   "text": "avant.",
+   "start": 17.014,
+   "end": 17.294
+  },
+  {
+   "text": "rapide.",
+   "start": 17.91,
+   "end": 18.368
+  },
+  {
+   "text": "sur",
+   "start": 18.683,
+   "end": 19.067
+  },
+  {
+   "text": "confortable.",
+   "start": 19.519,
+   "end": 20.164
+  },
+  {
+   "text": "JPService",
+   "start": 20.881,
+   "end": 21.674
+  },
+  {
+   "text": "Expressurben.",
+   "start": 21.674,
+   "end": 22.684
+  },
+  {
+   "text": "écrivez-nous",
+   "start": 23.253,
+   "end": 23.793
+  },
+  {
+   "text": "sur",
+   "start": 23.793,
+   "end": 24.0
+  },
+  {
+   "text": "WhatsApp.",
+   "start": 24.0,
+   "end": 24.415
+  },
+  {
+   "text": "655",
+   "start": 24.842,
+   "end": 25.669
+  },
+  {
+   "text": "39",
+   "start": 25.669,
+   "end": 26.496
+  },
+  {
+   "text": "40",
+   "start": 26.753,
+   "end": 27.287
+  },
+  {
+   "text": "28",
+   "start": 27.287,
+   "end": 27.82
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 0.98,
+   "text": "Last Christmas"
+  },
+  {
+   "start": 1.45,
+   "end": 2.67,
+   "text": "Le taxi n'est jamais venu"
+  },
+  {
+   "start": 3.12,
+   "end": 4.15,
+   "text": "Les cadeaux dans les mains."
+  },
+  {
+   "start": 4.72,
+   "end": 6.01,
+   "text": "Le téléphone a 10%."
+  },
+  {
+   "start": 6.52,
+   "end": 7.14,
+   "text": "et personne."
+  },
+  {
+   "start": 8.0,
+   "end": 8.91,
+   "text": "Dix-Christmas."
+  },
+  {
+   "start": 9.48,
+   "end": 10.15,
+   "text": "un message."
+  },
+  {
+   "start": 10.48,
+   "end": 11.07,
+   "text": "un chauffeur"
+  },
+  {
+   "start": 11.51,
+   "end": 11.97,
+   "text": "à la porte"
+  },
+  {
+   "start": 12.9,
+   "end": 13.23,
+   "text": "Equal."
+  },
+  {
+   "start": 13.52,
+   "end": 14.25,
+   "text": "3000 francs d'"
+  },
+  {
+   "start": 14.68,
+   "end": 15.87,
+   "text": "Comfort 4000."
+  },
+  {
+   "start": 16.37,
+   "end": 17.29,
+   "text": "le prix dit avant."
+  },
+  {
+   "start": 17.91,
+   "end": 18.37,
+   "text": "rapide."
+  },
+  {
+   "start": 18.68,
+   "end": 19.07,
+   "text": "sur"
+  },
+  {
+   "start": 19.52,
+   "end": 20.16,
+   "text": "confortable."
+  },
+  {
+   "start": 20.88,
+   "end": 22.68,
+   "text": "JPService Expressurben."
+  },
+  {
+   "start": 23.25,
+   "end": 24.41,
+   "text": "écrivez-nous sur WhatsApp."
+  },
+  {
+   "start": 24.84,
+   "end": 26.5,
+   "text": "655 39"
+  },
+  {
+   "start": 26.75,
+   "end": 27.82,
+   "text": "40 28"
+  }
+ ]
+}
