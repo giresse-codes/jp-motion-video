@@ -9,6 +9,20 @@
    "source": 0.5,
    "duree": 3.334,
    "gain": 0.45
+  },
+  {
+   "fichier": "public/jp-23/portiere.mp4",
+   "a": 11.18,
+   "source": 2.0,
+   "duree": 0.8,
+   "gain": 2.5
+  },
+  {
+   "fichier": "public/jp-23/voie-rapide.mp4",
+   "a": 18.335,
+   "source": 1.0,
+   "duree": 2.778,
+   "gain": 0.25
   }
  ],
  "ambiances": [
@@ -80,6 +94,12 @@
    "nom": "pop",
    "gain": 0.3,
    "quoi": "carte Confort 4 000"
+  },
+  {
+   "a": 18.185,
+   "nom": "whoosh-rapide",
+   "gain": 0.35,
+   "quoi": "coupe (temps 33) : la voiture file sur la voie rapide"
   },
   {
    "a": 21.18,

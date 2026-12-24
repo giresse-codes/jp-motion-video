@@ -18,7 +18,10 @@ const COUPE = {
   cadeaux: K(JP23.coupes.cadeaux),
   telephone: K(JP23.coupes.telephone),
   bascule: K(JP23.coupes.bascule),
+  portiere: K(JP23.coupes.portiere),
   interieur: K(JP23.coupes.interieur),
+  voieRapide: K(JP23.coupes.voieRapide),
+  fin: K(JP23.coupes.fin),
 };
 
 type Plan = {src: string; debutSource: number; vitesse: number; cadrage: number};
@@ -226,11 +229,16 @@ export const JPDec23: React.FC<{tendance?: boolean}> = ({tendance = false}) => {
         </div>
       </AbsoluteFill>
     );
+  } else if (t < COUPE.portiere) {
+    scene = <Clip plan={P.p1} de={COUPE.bascule} zoom={mix(1.04, 1.12, prog(t, COUPE.bascule, COUPE.portiere))} filtre="saturate(1.2) sepia(0.2) brightness(1.08)" />;
   } else if (t < COUPE.interieur) {
-    scene = <Clip plan={P.p1} de={COUPE.bascule} zoom={mix(1.04, 1.12, prog(t, COUPE.bascule, COUPE.interieur))} filtre="saturate(1.2) sepia(0.2) brightness(1.08)" />;
-  } else if (t < T.slogan[0]) {
+    scene = <Clip plan={P.portiere} de={COUPE.portiere} zoom={mix(1.02, 1.1, prog(t, COUPE.portiere, COUPE.interieur))} filtre="saturate(1.2) sepia(0.2) brightness(1.3)" />;
+  } else if (t < COUPE.voieRapide) {
     const flou = ease.inOut(prog(t, T.offres[0] - 0.4, T.offres[0]));
-    scene = <Clip plan={P.p4} de={COUPE.interieur} zoom={mix(1.04, 1.1, prog(t, COUPE.interieur, T.slogan[0]))} filtre={`saturate(1.15) sepia(0.15) brightness(${mix(1, 0.5, flou)}) blur(${flou * 8}px)`} />;
+    scene = <Clip plan={P.p4} de={COUPE.interieur} zoom={mix(1.04, 1.1, prog(t, COUPE.interieur, COUPE.voieRapide))} filtre={`saturate(1.15) sepia(0.15) brightness(${mix(1, 0.5, flou)}) blur(${flou * 8}px)`} />;
+  } else if (t < COUPE.fin) {
+    // feux arrière ramenés à l'ambre : le rouge reste réservé au logo
+    scene = <Clip plan={P.voieRapide} de={COUPE.voieRapide} zoom={mix(1.0, 1.1, prog(t, COUPE.voieRapide, COUPE.fin))} origine="50% 70%" filtre="hue-rotate(24deg) sepia(0.5) saturate(1.2) brightness(1.1)" />;
   } else {
     scene = <AbsoluteFill style={{background: `radial-gradient(circle at 50% 30%, ${C.nuitBleue}, ${C.nuit} 75%)`}} />;
   }
@@ -336,7 +344,7 @@ export const JPDec23: React.FC<{tendance?: boolean}> = ({tendance = false}) => {
 
       {/* Rapide. Sûr. Confortable. */}
       {t >= T.slogan[0] && t < T.logo && (
-        <div style={{position: 'absolute', left: 70, right: 70, top: 660, opacity: 1 - prog(t, T.logo - 0.25, T.logo)}}>
+        <div style={{position: 'absolute', left: 70, right: 70, top: 430, textShadow: '0 8px 34px rgba(0,0,0,0.85)', opacity: 1 - prog(t, T.logo - 0.25, T.logo)}}>
           {X.slogan.map((m, i) => {
             const d = T.slogan[i];
             if (t < d) return null;

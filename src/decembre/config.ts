@@ -882,7 +882,10 @@ export const JP23 = {
   plans: {
     attente: {src: 'jp-23/attente.mp4', debutSource: 0.5, vitesse: 0.8, cadrage: 0.45},
     p1: {src: 'jp-veo/p1-arrivee-nuit.mp4', debutSource: 2.0, vitesse: 1, cadrage: 0.5},
+    // la portière s'ouvre (2,2 à 3,1 s du plan) sur « At the door. »
+    portiere: {src: 'jp-23/portiere.mp4', debutSource: 1.05, vitesse: 1.4, cadrage: 0.5},
     p4: {src: 'jp-veo/p4-interieur.mp4', debutSource: 1.0, vitesse: 0.9, cadrage: 0.52},
+    voieRapide: {src: 'jp-23/voie-rapide.mp4', debutSource: 1.0, vitesse: 1, cadrage: 0.5},
   },
   textes: {
     hook: ['Last Christmas…', '…le taxi n’est jamais venu.'],
@@ -903,7 +906,7 @@ export const JP23 = {
     ecrivez: 'Écrivez-nous sur WhatsApp',
   },
   // coupes : n° de temps de la grille (k × 0,5556 s) ; textes : voix + 0,3 s
-  coupes: {cadeaux: 6, telephone: 9, bascule: 14, interieur: 22},
+  coupes: {cadeaux: 6, telephone: 9, bascule: 14, portiere: 19, interieur: 22, voieRapide: 33, fin: 38},
   t: {
     hook: [0.2, 1.0],
     cadeaux: 3.42,
