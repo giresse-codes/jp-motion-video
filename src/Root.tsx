@@ -14,6 +14,8 @@ import {dureePubSetup, PubSetup} from './pubsetup/PubSetup';
 import {dureePubSetupEcran, PubSetupEcran} from './pubsetup/EcranPC';
 import {dureePubSetupYoutube, PubSetupYoutube, YOUTUBE} from './pubsetup/Youtube';
 import {CompositionsMotion} from './motion';
+import {JP24} from './decembre/config';
+import {JPDec24} from './decembre/JP24';
 import {VIDEO15, VIDEO20, VIDEO_QUIZ, VIDEO_QUIZ_SOLEIL, VIDEO_TARIFS} from './config';
 
 chargerPolices();
@@ -33,6 +35,7 @@ const apercu = (i: number) => {
 export const Root: React.FC = () => (
   <>
     <CompositionsMotion />
+    <Composition id={JP24.id} component={JPDec24} durationInFrames={Math.round(JP24.duree * VIDEO.fps)} fps={VIDEO.fps} width={VIDEO.width} height={VIDEO.height} />
     <Composition
       id="JPVideo"
       component={Video}

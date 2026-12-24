@@ -14,6 +14,9 @@ const FICHIERS: [string, string, string][] = [
   [P.capitales, 'cinzel-latin-700-normal', '700'],
   [P.grotesk, 'space-grotesk-latin-400-normal', '400'],
   [P.grotesk, 'space-grotesk-latin-700-normal', '700'],
+  // Programme de décembre (src/decembre/)
+  ['Archivo Black JP', 'archivo-latin-900-normal', '400'],
+  ['DM Serif Display', 'dm-serif-display-latin-400-normal', '400'],
 ];
 
 let charge: Promise<unknown> | null = null;
