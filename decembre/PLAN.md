@@ -28,10 +28,10 @@ Répartition : 5 séries × 9 vidéos · 15 FR, 15 EN, 15 MIX (chaque série a 3
 | 20 | Ven 18 déc. | Soir 19 h | S51 tendance + choc | EN | « 10 PM. No taxi. » | Lunch in my city · rentrer à 22 h · fiche complète avec voix off |
 | 21 | Sam 19 déc. | Matin 7 h | S51 tendance + choc | MIX | « Je note ton trajet sur vingt. » | Tendance CAMEROUNAISE : Mbolé Mood, note sur 20 · fiche complète avec voix off |
 | 22 | Sam 19 déc. | Soir 19 h | S51 tendance + choc | FR | « Yaoundé. Buea. Kribi. Limbé. » | Tendance CAMEROUNAISE : challenge « Cameroon » (Mummy Marjie) · fiche complète avec voix off |
-| 23 | Dim 20 déc. | Matin 7 h | J3 Un seul message | EN | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 24 | Dim 20 déc. | Soir 19 h | J4 La route des fêtes | MIX | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 25 | Lun 21 déc. | Matin 7 h | J5 Vu de l'écran | FR | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
-| 26 | Lun 21 déc. | Soir 19 h | J1 Le Chrono | EN | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
+| 23 | Jeu 24 déc. | Matin 7 h | Noël (tendance + choc) | MIX | « Last Christmas, le taxi n'est jamais venu. » | Son Last Christmas · Noël dernier vs cette année · fiche complète avec voix off |
+| 24 | Jeu 24 déc. | Soir 19 h | Noël (tendance + choc) | FR | « 24 décembre. 19 h. Tout le monde cherche un taxi. » | Transition « It's time » · soirée du 24 · fiche complète avec voix off |
+| 25 | Ven 25 déc. | Matin 7 h | Noël (tendance + choc) | MIX | « Il m'a offert… un chauffeur. » | What I got for Christmas · Voyage en cadeau · fiche complète avec voix off |
+| 26 | Ven 25 déc. | Soir 19 h | Noël (tendance + choc) | FR | « Chercher. Attendre. Payer le double. » | Christmas dances (version texte) · retour de fête · fiche complète avec voix off |
 | 27 | Mar 22 déc. | Matin 7 h | J2 Atterrissage | MIX | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
 | 28 | Mar 22 déc. | Soir 19 h | J3 Un seul message | FR | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
 | 29 | Mer 23 déc. | Matin 7 h | J4 La route des fêtes | EN | **à réécrire (v2 en cours)** | ancienne version dans `archives-v1/`, ne pas produire |
