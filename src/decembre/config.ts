@@ -793,3 +793,71 @@ export const JP15 = {
     numero: [24.85, 26.09, 26.87, 27.47],
   },
 } as const;
+
+// ── JP #16 « Elle ne m'a pas reconnu » (MIX, glow-up « Tell me baby do you recognize me ») ──
+// Deux exports : JPDec16 (musique de la banque) et JPDec16Tendance (son de la trend, non commité). Voix décalée de 0,3 s.
+// Son de la trend : 108 BPM, un temps = 0,5556 s, premier temps 0,515 s ; bascule et coupe route sur cette grille.
+export const JP16 = {
+  dureeS: 33.8,
+  bande: 'decembre/jp-16/bande.wav',
+  bandeTendance: 'decembre/jp-16/bande-tendance.wav',
+  couleurs: {
+    froid: '#9AA7B4',
+    neon: '#7FE3FF',
+    chaud: '#FFB861',
+    creme: '#FFF4E3',
+    nuit: '#0A0B0E',
+    fondChaud: '#2B1A0C',
+    vert: '#2FCB6A',
+  },
+  plans: {
+    gare: {src: 'jp-16/gare-4h.mp4', debutSource: 0.0, vitesse: 1, cadrage: 0.45},
+    sac: {src: 'jp-16/gare-4h.mp4', debutSource: 5.0, vitesse: 0.8, cadrage: 0.45},
+    portiere: {src: 'jp-veo/p3-portiere.mp4', debutSource: 2.2, vitesse: 1, cadrage: 0.6},
+    route: {src: 'jp-16/route.mp4', debutSource: 0.0, vitesse: 0.85, cadrage: 0.48},
+  },
+  textes: {
+    hook: 'Elle ne m’a pas reconnu.',
+    normal: 'Normal.',
+    avant: 'AVANT',
+    avantLignes: ['Le car de 4 h du matin.', 'Le sac serré contre moi.'],
+    maintenant: 'MAINTENANT.',
+    portiere: 'Une portière qu’on m’ouvre.',
+    driver: 'A driver who knows the road.',
+    depart: 'Douala',
+    // villes : [nom, x, y, étiquette au-dessus (-1) ou au-dessous (1)] dans la carte (viewBox 860 × 560, d'après longitude / latitude)
+    villes: [
+      ['Yaoundé', 723, 199, -1],
+      ['Kribi', 305, 478, 1],
+      ['Limbé', 125, 154, 1],
+      ['Buea', 133, 92, -1],
+    ],
+    douala: [250, 145],
+    voyage: 'Voyage JP',
+    prix: '50 000',
+    unite: 'FCFA / jour',
+    inclus: 'Véhicule et chauffeur inclus',
+    troisJours: '3 jours : 100 000 FCFA',
+    slogan: ['Rapide.', 'Sûr.', 'Confortable.'],
+    ecrivez: 'Écrivez-nous sur WhatsApp',
+  },
+  t: {
+    hook: 0.2,
+    normal: 1.9,
+    avant: 3.32,
+    avantLignes: [3.32, 5.61],
+    bascule: 7.182, // temps n° 12 de la trend, juste avant « Maintenant »
+    maintenant: 7.46,
+    portiere: 8.44,
+    driver: 10.36,
+    route: 12.182, // temps n° 21
+    villes: [12.58, 13.37, 14.16, 14.45],
+    voyage: 15.63,
+    prix: 16.86,
+    troisJours: 20.04,
+    slogan: [22.02, 22.79, 23.59],
+    logo: 25.12,
+    ecrivez: 27.36,
+    numero: [29.23, 30.61, 31.52, 32.22],
+  },
+} as const;

@@ -1,0 +1,441 @@
+{
+ "words": [
+  {
+   "text": "elle",
+   "start": 0.0,
+   "end": 0.241
+  },
+  {
+   "text": "ne",
+   "start": 0.241,
+   "end": 0.442
+  },
+  {
+   "text": "m'a",
+   "start": 0.442,
+   "end": 0.644
+  },
+  {
+   "text": "pas",
+   "start": 0.644,
+   "end": 0.845
+  },
+  {
+   "text": "recon",
+   "start": 0.845,
+   "end": 1.126
+  },
+  {
+   "text": "Normal.",
+   "start": 1.599,
+   "end": 2.013
+  },
+  {
+   "text": "*B",
+   "start": 2.468,
+   "end": 2.649
+  },
+  {
+   "text": "avant",
+   "start": 3.017,
+   "end": 3.331
+  },
+  {
+   "text": "le",
+   "start": 3.331,
+   "end": 3.556
+  },
+  {
+   "text": "quart",
+   "start": 3.556,
+   "end": 3.87
+  },
+  {
+   "text": "de",
+   "start": 3.87,
+   "end": 4.094
+  },
+  {
+   "text": "4h",
+   "start": 4.094,
+   "end": 4.319
+  },
+  {
+   "text": "du",
+   "start": 4.319,
+   "end": 4.543
+  },
+  {
+   "text": "matin.",
+   "start": 4.543,
+   "end": 4.857
+  },
+  {
+   "text": "le",
+   "start": 5.314,
+   "end": 5.502
+  },
+  {
+   "text": "sac",
+   "start": 5.502,
+   "end": 5.69
+  },
+  {
+   "text": "serré",
+   "start": 5.69,
+   "end": 5.953
+  },
+  {
+   "text": "contre",
+   "start": 5.953,
+   "end": 6.254
+  },
+  {
+   "text": "moi.",
+   "start": 6.254,
+   "end": 6.442
+  },
+  {
+   "text": "Maintenant...",
+   "start": 7.164,
+   "end": 7.556
+  },
+  {
+   "text": "une",
+   "start": 8.14,
+   "end": 8.34
+  },
+  {
+   "text": "portière",
+   "start": 8.34,
+   "end": 8.741
+  },
+  {
+   "text": "qu'on",
+   "start": 8.741,
+   "end": 8.981
+  },
+  {
+   "text": "m",
+   "start": 8.981,
+   "end": 9.181
+  },
+  {
+   "text": "et",
+   "start": 10.056,
+   "end": 10.212
+  },
+  {
+   "text": "un",
+   "start": 10.212,
+   "end": 10.368
+  },
+  {
+   "text": "chauffeur",
+   "start": 10.368,
+   "end": 10.711
+  },
+  {
+   "text": "qui",
+   "start": 10.711,
+   "end": 10.867
+  },
+  {
+   "text": "connaît",
+   "start": 10.867,
+   "end": 11.147
+  },
+  {
+   "text": "la",
+   "start": 11.147,
+   "end": 11.303
+  },
+  {
+   "text": "route.",
+   "start": 11.303,
+   "end": 11.521
+  },
+  {
+   "text": "Y'a",
+   "start": 12.278,
+   "end": 12.558
+  },
+  {
+   "text": "une",
+   "start": 12.558,
+   "end": 12.838
+  },
+  {
+   "text": "des",
+   "start": 12.838,
+   "end": 13.118
+  },
+  {
+   "text": "cribs.",
+   "start": 13.118,
+   "end": 13.511
+  },
+  {
+   "text": "Limbe",
+   "start": 13.864,
+   "end": 14.257
+  },
+  {
+   "text": "Voyage",
+   "start": 15.332,
+   "end": 15.78
+  },
+  {
+   "text": "J.P",
+   "start": 15.78,
+   "end": 16.06
+  },
+  {
+   "text": "50",
+   "start": 16.559,
+   "end": 16.744
+  },
+  {
+   "text": "000",
+   "start": 16.744,
+   "end": 16.93
+  },
+  {
+   "text": "francs",
+   "start": 16.93,
+   "end": 17.227
+  },
+  {
+   "text": "la",
+   "start": 17.227,
+   "end": 17.412
+  },
+  {
+   "text": "journée,",
+   "start": 17.412,
+   "end": 17.746
+  },
+  {
+   "text": "véhicule",
+   "start": 17.746,
+   "end": 18.117
+  },
+  {
+   "text": "et",
+   "start": 18.117,
+   "end": 18.303
+  },
+  {
+   "text": "chauffeur",
+   "start": 18.303,
+   "end": 18.711
+  },
+  {
+   "text": "inclus.",
+   "start": 18.711,
+   "end": 19.008
+  },
+  {
+   "text": "Trois",
+   "start": 19.737,
+   "end": 19.918
+  },
+  {
+   "text": "jours",
+   "start": 19.918,
+   "end": 20.099
+  },
+  {
+   "text": "100",
+   "start": 20.492,
+   "end": 20.736
+  },
+  {
+   "text": "000.",
+   "start": 20.736,
+   "end": 20.98
+  },
+  {
+   "text": "rapide,",
+   "start": 21.721,
+   "end": 22.179
+  },
+  {
+   "text": "sur",
+   "start": 22.486,
+   "end": 22.828
+  },
+  {
+   "text": "confortable.",
+   "start": 23.286,
+   "end": 23.875
+  },
+  {
+   "text": "JPService",
+   "start": 24.816,
+   "end": 25.425
+  },
+  {
+   "text": "Express",
+   "start": 25.425,
+   "end": 25.923
+  },
+  {
+   "text": "urbaine.",
+   "start": 25.923,
+   "end": 26.421
+  },
+  {
+   "text": "Écrivez-nous",
+   "start": 27.06,
+   "end": 27.723
+  },
+  {
+   "text": "sur",
+   "start": 27.723,
+   "end": 27.978
+  },
+  {
+   "text": "WhatsApp.",
+   "start": 27.978,
+   "end": 28.488
+  },
+  {
+   "text": "655",
+   "start": 28.934,
+   "end": 29.962
+  },
+  {
+   "text": "39",
+   "start": 30.307,
+   "end": 30.851
+  },
+  {
+   "text": "40",
+   "start": 31.217,
+   "end": 31.631
+  },
+  {
+   "text": "28.",
+   "start": 31.918,
+   "end": 32.41
+  }
+ ],
+ "phrases": [
+  {
+   "start": 0.0,
+   "end": 1.13,
+   "text": "elle ne m'a pas recon"
+  },
+  {
+   "start": 1.6,
+   "end": 2.01,
+   "text": "Normal."
+  },
+  {
+   "start": 2.47,
+   "end": 2.65,
+   "text": "*B"
+  },
+  {
+   "start": 3.02,
+   "end": 4.86,
+   "text": "avant le quart de 4h du matin."
+  },
+  {
+   "start": 5.31,
+   "end": 6.44,
+   "text": "le sac serré contre moi."
+  },
+  {
+   "start": 7.16,
+   "end": 7.56,
+   "text": "Maintenant..."
+  },
+  {
+   "start": 8.14,
+   "end": 9.18,
+   "text": "une portière qu'on m"
+  },
+  {
+   "start": 10.06,
+   "end": 11.52,
+   "text": "et un chauffeur qui connaît la route."
+  },
+  {
+   "start": 12.28,
+   "end": 13.51,
+   "text": "Y'a une des cribs."
+  },
+  {
+   "start": 13.86,
+   "end": 14.26,
+   "text": "Limbe"
+  },
+  {
+   "start": 15.33,
+   "end": 16.06,
+   "text": "Voyage J.P"
+  },
+  {
+   "start": 16.56,
+   "end": 19.01,
+   "text": "50 000 francs la journée, véhicule et chauffeur inclus."
+  },
+  {
+   "start": 19.74,
+   "end": 20.1,
+   "text": "Trois jours"
+  },
+  {
+   "start": 20.49,
+   "end": 20.98,
+   "text": "100 000."
+  },
+  {
+   "start": 21.72,
+   "end": 22.18,
+   "text": "rapide,"
+  },
+  {
+   "start": 22.49,
+   "end": 22.83,
+   "text": "sur"
+  },
+  {
+   "start": 23.29,
+   "end": 23.87,
+   "text": "confortable."
+  },
+  {
+   "start": 24.82,
+   "end": 26.42,
+   "text": "JPService Express urbaine."
+  },
+  {
+   "start": 27.06,
+   "end": 28.49,
+   "text": "Écrivez-nous sur WhatsApp."
+  },
+  {
+   "start": 28.93,
+   "end": 29.96,
+   "text": "655"
+  },
+  {
+   "start": 30.31,
+   "end": 30.85,
+   "text": "39"
+  },
+  {
+   "start": 31.22,
+   "end": 31.63,
+   "text": "40"
+  },
+  {
+   "start": 31.92,
+   "end": 32.41,
+   "text": "28."
+  }
+ ]
+}

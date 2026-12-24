@@ -1,0 +1,131 @@
+{
+ "duree": 33.8,
+ "voix": "decembre/videos/jp-16/voix.mp3",
+ "voixDecalage": 0.3,
+ "clips": [
+  {
+   "fichier": "public/jp-16/gare-4h.mp4",
+   "a": 0.0,
+   "source": 0.0,
+   "duree": 7.18,
+   "gain": 0.5
+  },
+  {
+   "fichier": "public/jp-veo/p3-portiere.mp4",
+   "a": 7.182,
+   "source": 2.2,
+   "duree": 5.0,
+   "gain": 0.8
+  },
+  {
+   "fichier": "public/jp-16/route.mp4",
+   "a": 12.182,
+   "source": 0.0,
+   "duree": 3.5,
+   "gain": 0.35
+  }
+ ],
+ "musique": {
+  "fichier": "sons/banque/musiques/chaleureux.mp3",
+  "parties": [
+   {
+    "de": 0.0,
+    "a": 7.182,
+    "source": 0.0,
+    "gain": 0.35,
+    "filtre": "lowpass=f=600"
+   },
+   {
+    "de": 7.182,
+    "a": 33.8,
+    "source": 8.0,
+    "gain": 1.0
+   }
+  ],
+  "sansVoix": 0.35,
+  "sousVoix": 0.17
+ },
+ "ambiances": [
+  {
+   "fichier": "sons/banque/ambiances/ville.mp3",
+   "de": 0.0,
+   "a": 7.182,
+   "source": 0.0,
+   "gain": 0.35
+  }
+ ],
+ "effets": [
+  {
+   "a": 0.0,
+   "nom": "impact-grave-1",
+   "gain": 0.6,
+   "quoi": "image 0 : gare à 4 h, le garçon sur son sac, grain"
+  },
+  {
+   "a": 3.32,
+   "nom": "glitch-doux",
+   "gain": 0.3,
+   "quoi": "« AVANT » en gris"
+  },
+  {
+   "a": 7.0,
+   "nom": "whoosh-cinema",
+   "gain": 0.55,
+   "quoi": "bascule lumineuse (sur le temps n° 12 de la trend)"
+  },
+  {
+   "a": 7.46,
+   "nom": "impact",
+   "gain": 0.4,
+   "quoi": "« MAINTENANT. »"
+  },
+  {
+   "a": 12.58,
+   "nom": "tick",
+   "gain": 0.4,
+   "quoi": "Yaoundé"
+  },
+  {
+   "a": 13.37,
+   "nom": "tick",
+   "gain": 0.4,
+   "quoi": "Kribi"
+  },
+  {
+   "a": 14.16,
+   "nom": "tick",
+   "gain": 0.4,
+   "quoi": "Limbé"
+  },
+  {
+   "a": 14.45,
+   "nom": "tick",
+   "gain": 0.35,
+   "quoi": "Buea"
+  },
+  {
+   "a": 16.86,
+   "nom": "paiement",
+   "gain": 0.35,
+   "quoi": "« 50 000 FCFA / jour »"
+  },
+  {
+   "a": 20.04,
+   "nom": "pop",
+   "gain": 0.35,
+   "quoi": "« 3 jours : 100 000 FCFA »"
+  },
+  {
+   "a": 25.12,
+   "nom": "succes",
+   "gain": 0.35,
+   "quoi": "logo JP"
+  },
+  {
+   "a": 27.36,
+   "nom": "notification",
+   "gain": 0.4,
+   "quoi": "« Écrivez-nous sur WhatsApp »"
+  }
+ ]
+}

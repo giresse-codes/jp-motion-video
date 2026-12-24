@@ -1,0 +1,65 @@
+{
+ "duree": 33.8,
+ "voix": "decembre/videos/jp-16/voix.mp3",
+ "voixDecalage": 0.3,
+ "clips": [
+  {
+   "fichier": "public/jp-veo/p3-portiere.mp4",
+   "a": 7.182,
+   "source": 2.2,
+   "duree": 5.0,
+   "gain": 0.8
+  }
+ ],
+ "musique": {
+  "fichier": "decembre/videos/jp-16/son-tendance.mp3",
+  "parties": [
+   {
+    "de": 0.0,
+    "a": 13.849,
+    "source": 0.0,
+    "gain": 1.0
+   },
+   {
+    "de": 13.849,
+    "a": 22.739,
+    "source": 4.96,
+    "gain": 1.0
+   },
+   {
+    "de": 22.739,
+    "a": 31.628,
+    "source": 4.96,
+    "gain": 1.0
+   },
+   {
+    "de": 31.628,
+    "a": 33.8,
+    "source": 4.96,
+    "gain": 1.0
+   }
+  ],
+  "sansVoix": 0.7,
+  "sousVoix": 0.2
+ },
+ "effets": [
+  {
+   "a": 0.0,
+   "nom": "impact-grave-1",
+   "gain": 0.6,
+   "quoi": "image 0 : gare à 4 h, le garçon sur son sac, grain"
+  },
+  {
+   "a": 7.0,
+   "nom": "whoosh-cinema",
+   "gain": 0.55,
+   "quoi": "bascule lumineuse (sur le temps n° 12 de la trend)"
+  },
+  {
+   "a": 27.36,
+   "nom": "notification",
+   "gain": 0.4,
+   "quoi": "« Écrivez-nous sur WhatsApp »"
+  }
+ ]
+}
