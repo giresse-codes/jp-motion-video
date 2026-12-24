@@ -15,7 +15,9 @@ export const JP24 = {
   id: 'JPDec24',
   duree: 28.8,
   figeFin: 0.6,
-  plans: {p6: 'jp-veo/p6-route-nuit.mp4', p3: 'jp-veo/p3-portiere.mp4'},
+  plans: {p6: 'jp-veo/p6-route-nuit.mp4', p3: 'jp-veo/p3-portiere.mp4', message: 'jp-24/message.mp4'},
+  /** Extraits de message.mp4 : seconde de départ et cadrage vertical (position horizontale du recadrage). */
+  extraits: {ecrit: {de: 4.1, x: '53%'}, leve: {de: 7.9, x: '53%'}},
   // Coupes posées sur la grille du son tendance (150 BPM, un temps = 0,4 s, premier temps à 6,77 s).
   t: {
     hook: 0.2,
@@ -27,8 +29,9 @@ export const JP24 = {
     nuit: 6.77,
     unMessage: 7.03,
     aJP: 7.5,
+    ecrit: 7.57,
     chat: 8.37,
-    arrive: 9.35,
+    arrive: 9.37,
     portiere: 10.35,
     habille: 10.35,
     aLheure: 11.24,
@@ -64,7 +67,6 @@ export const JP24 = {
     toiAussi: ['Toi', 'aussi.'],
     ouPas: ['Ou', 'pas.'],
     unMessage: ['Un message', 'à JP.'],
-    contact: 'JP Service Express',
     demande: 'Bonsoir JP, tu viens me chercher ?',
     devant: 'Je suis devant chez toi.',
     arrive: 'J’arrive.',

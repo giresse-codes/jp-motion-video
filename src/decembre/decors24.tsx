@@ -333,6 +333,17 @@ export const FondGuirlandes: React.FC<{t: number; densite?: number; haut?: boole
   />
 );
 
+/** Guirlandes seules, en haut du cadre, à poser sur une vidéo. */
+export const GuirlandeHaut: React.FC<{t: number}> = ({t}) => (
+  <Toile
+    dessin={(c) => {
+      const b = Math.sin(t * 1.3) * 14;
+      guirlande(c, -40, 120, 640, 60, 170 + b, 11, 12, 1, t);
+      guirlande(c, 520, 40, 1130, 190, 190 - b, 10, 12, 2, t);
+    }}
+  />
+);
+
 /** Maison en fête au loin : façade, fenêtres chaudes, toit et porche bordés de lumières. */
 export const MaisonFete: React.FC<{t: number}> = ({t}) => (
   <Toile

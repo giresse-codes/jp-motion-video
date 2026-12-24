@@ -12,7 +12,8 @@ Voix : `voix.mp3`, posée à 0,3 s. Mix fait par `python3 scripts/jp24-sons.py`,
 | 5,98 s | tout se coupe, voix seule | Flash blanc, « Ou pas. » |
 | 6,31 → 6,77 s | **silence total** (un demi-temps) | Écran blanc |
 | 6,77 s | `whoosh-rapide`, `impact`, `carillon`, `etincelle` | Nuit bleue, guirlandes |
-| 8,48 · 9,35 s | `notification`, `touche` | « Je suis devant chez toi. » « J'arrive. » |
+| 7,62 · 7,82 · 8,02 s | `touche` ×3 | Le client écrit sur son téléphone (`public/jp-24/message.mp4`) |
+| 8,48 · 9,37 s | `notification`, `touche` | « Je suis devant chez toi. » « J'arrive. » |
 | 10,35 · 11,0 · 11,2 s | `whoosh-rapide`, `clic`, `scintillement` | La portière s'ouvre |
 | 12,07 s | `swoosh-texte` | « Le prix, dit avant. » |
 | 13,95 s | `carillon`, `etincelle` | « Va fêter Noël. » |

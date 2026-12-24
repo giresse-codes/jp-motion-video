@@ -36,7 +36,7 @@ EFFETS = [
     (1.36, 'erreur', 5, .62, OUPAS), (2.42, 'erreur', 5, .62, OUPAS), (4.30, 'erreur', 5, .62, OUPAS),
     (3.0, 'impact', .55, .38, OUPAS), (4.8, 'impact-grave-2', .4, 0, OUPAS),
     (NUIT, 'whoosh-rapide', .5, .5, None), (NUIT, 'impact', .8, .38, None), (NUIT + .08, 'etincelle', .5, 0, None), (NUIT + .1, 'carillon', 1.2, .41, None),
-    (8.48, 'notification', .7, 0, None), (9.35, 'touche', .8, 0, None),
+    (7.62, 'touche', .5, 0, None), (7.82, 'touche', .5, 0, None), (8.02, 'touche', .6, 0, None), (8.48, 'notification', .7, 0, None), (9.37, 'touche', .8, 0, None),
     (10.35, 'whoosh-rapide', .55, .5, None), (11.0, 'clic', .9, 0, None), (11.2, 'scintillement', .4, 0, None), (12.07, 'swoosh-texte', .5, .34, None),
     (13.95, 'carillon', 1.3, .41, None), (14.0, 'etincelle', .35, 0, None),
     (15.24, 'whoosh-lent', .5, .45, 17.4),

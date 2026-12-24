@@ -1,11 +1,11 @@
 // JP 24 « Il est temps. » : le téléphone qui déborde, puis la nuit de fête. Durée et repères : config.ts.
 import type {CSSProperties} from 'react';
-import {AbsoluteFill, OffthreadVideo, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, OffthreadVideo, Sequence, staticFile, useCurrentFrame} from 'remotion';
 import {WhatsAppIcon} from '../components/WhatsAppIcon';
 import {fichierOuNull} from '../lib/assets';
 import {clamp, ease, hasard, LogoJP, mix, prog, ressort} from '../motion/commun';
 import {DECEMBRE, JP24} from './config';
-import {FondGuirlandes, MaisonFete, ouverture, Portiere, RouteNuit} from './decors24';
+import {FondGuirlandes, GuirlandeHaut, MaisonFete, ouverture, Portiere, RouteNuit} from './decors24';
 
 const {t: T, couleurs: C, textes: X} = JP24;
 const BRUT = 'Archivo Black JP';
@@ -163,21 +163,38 @@ const Bulle: React.FC<{t: number; a: number; moi?: boolean; children: React.Reac
   const p = ressort(t, a, 1.7, 9);
   if (t < a) return null;
   return (
-    <div style={{alignSelf: moi ? 'flex-end' : 'flex-start', maxWidth: 830, transform: `scale(${mix(0.6, 1, p)})`, transformOrigin: moi ? '100% 100%' : '0 100%', background: moi ? 'linear-gradient(160deg,#FFD582,#F0A93B)' : 'rgba(236,242,255,0.97)', color: '#0A1434', borderRadius: 56, borderBottomRightRadius: moi ? 14 : 56, borderBottomLeftRadius: moi ? 56 : 14, padding: '34px 46px 26px', fontFamily: UI, fontWeight: 600, fontSize: 70, lineHeight: 1.14, letterSpacing: -1.5, boxShadow: '0 24px 60px rgba(2,6,22,0.55)'}}>
+    <div style={{alignSelf: moi ? 'flex-end' : 'flex-start', maxWidth: 830, transform: `scale(${mix(0.6, 1, p)})`, transformOrigin: moi ? '100% 100%' : '0 100%', background: moi ? 'linear-gradient(160deg,#FFD582,#F0A93B)' : 'rgba(236,242,255,0.97)', color: '#0A1434', borderRadius: 56, borderBottomRightRadius: moi ? 14 : 56, borderBottomLeftRadius: moi ? 56 : 14, padding: '26px 42px 20px', fontFamily: UI, fontWeight: 600, fontSize: 60, lineHeight: 1.14, letterSpacing: -1.5, boxShadow: '0 24px 60px rgba(2,6,22,0.55)'}}>
       {children}
       <div style={{fontSize: 32, fontWeight: 600, opacity: 0.65, textAlign: 'right', letterSpacing: 0, marginTop: 6}}>{heure}{moi ? ' ✓✓' : ''}</div>
     </div>
   );
 };
 
+/** Un extrait de la vidéo du client, étalonné en nuit bleue. */
+const Extrait: React.FC<{t: number; a: number; b: number; e: {de: number; x: string}}> = ({t, a, b, e}) => (
+  <Sequence from={Math.round(a * 30)} durationInFrames={Math.round(b * 30) - Math.round(a * 30)}>
+    <OffthreadVideo
+      src={staticFile(JP24.plans.message)}
+      muted
+      trimBefore={Math.round(e.de * 30)}
+      style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: `${e.x} 50%`, transform: `scale(${1.08 + (t - a) * 0.025})`, transformOrigin: '50% 100%', filter: 'brightness(1.4) contrast(1.06) saturate(0.8)'}}
+    />
+  </Sequence>
+);
+
+const Client: React.FC<{t: number}> = ({t}) => (
+  <AbsoluteFill>
+    <Extrait t={t} a={T.ecrit} b={T.arrive} e={JP24.extraits.ecrit} />
+    <Extrait t={t} a={T.arrive} b={T.portiere} e={JP24.extraits.leve} />
+    <AbsoluteFill style={{background: '#1C44C8', opacity: 0.3, mixBlendMode: 'soft-light'}} />
+    <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(3,8,24,0.55) 0%, rgba(3,8,24,0) 22%, rgba(3,8,24,0) 54%, rgba(3,8,24,0.62) 80%)'}} />
+    <GuirlandeHaut t={t} />
+  </AbsoluteFill>
+);
+
 const Conversation: React.FC<{t: number}> = ({t}) => (
   <AbsoluteFill>
-    <FondGuirlandes t={t} haut />
-    <div style={{position: 'absolute', left: 60, right: 60, top: 560, display: 'flex', flexDirection: 'column', gap: 34, transform: `scale(${1 + (t - T.chat) * 0.018})`}}>
-      <div style={{display: 'flex', alignItems: 'center', gap: 20, fontFamily: UI, fontWeight: 700, fontSize: 48, color: C.creme}}>
-        <div style={{width: 26, height: 26, borderRadius: 13, background: C.or, boxShadow: `0 0 26px ${C.or}`}} />
-        {X.contact}
-      </div>
+    <div style={{position: 'absolute', left: 60, right: 60, top: 1010, display: 'flex', flexDirection: 'column', gap: 24, transform: `scale(${1 + (t - T.chat) * 0.018})`}}>
       <Bulle t={t} a={T.chat - 1} moi heure="19:04">{X.demande}</Bulle>
       <Bulle t={t} a={T.chat + 0.13} heure="19:58">{X.devant}</Bulle>
       <Bulle t={t} a={T.arrive} moi heure="19:58">{X.arrive}</Bulle>
@@ -272,13 +289,13 @@ export const JPDec24: React.FC = () => {
   // La dernière image reste fixe.
   const t = Math.min(useCurrentFrame() / 30, JP24.duree - JP24.figeFin);
   const flash = t >= T.nuit ? 1 - ease.out(prog(t, T.nuit, T.nuit + 0.4)) : 0;
-  const coupe = [T.portiere, T.fete, T.route, T.tarifs, T.fin].reduce((m, a) => (t >= a ? Math.max(m, 0.5 * (1 - prog(t, a, a + 0.22))) : m), 0);
+  const coupe = [T.ecrit, T.portiere, T.fete, T.route, T.tarifs, T.fin].reduce((m, a) => (t >= a ? Math.max(m, 0.5 * (1 - prog(t, a, a + 0.22))) : m), 0);
   const nuit = t >= T.nuit;
   return (
     <AbsoluteFill style={{background: C.nuitProfonde}}>
       {t < T.ouPas ? <Avant t={t} />
         : t < T.nuit ? <OuPas t={t} />
-        : t < T.chat ? (
+        : t < T.ecrit ? (
           <AbsoluteFill>
             <AbsoluteFill style={{transform: `scale(${mix(1.25, 1, ease.outQuint(prog(t, T.nuit, T.nuit + 0.7)))})`}}>
               <Plan nom={JP24.plans.p6}><RouteNuit t={t} /></Plan>
@@ -287,7 +304,12 @@ export const JPDec24: React.FC = () => {
             <Fete t={t} lignes={X.unMessage} a={[T.unMessage, T.aJP]} taille={170} top={1310} couleurs={[C.creme, C.or]} />
           </AbsoluteFill>
         )
-        : t < T.portiere ? <Conversation t={t} />
+        : t < T.portiere ? (
+          <AbsoluteFill>
+            <Client t={t} />
+            {t < T.chat ? <Fete t={t} lignes={X.unMessage} a={[T.unMessage, T.aJP]} taille={170} top={1310} couleurs={[C.creme, C.or]} /> : <Conversation t={t} />}
+          </AbsoluteFill>
+        )
         : t < T.fete ? <ScenePortiere t={t} />
         : t < T.route ? (
           <AbsoluteFill>
