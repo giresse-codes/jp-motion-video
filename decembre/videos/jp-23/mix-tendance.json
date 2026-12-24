@@ -93,5 +93,19 @@
    "gain": 0.4,
    "quoi": "« Écrivez-nous sur WhatsApp »"
   }
- ]
+ ],
+ "musique": {
+  "fichier": "decembre/videos/jp-23/son-tendance.mp3",
+  "parties": [
+   {
+    "de": 0.24,
+    "a": 29.3,
+    "source": 0.0,
+    "gain": 1.0,
+    "filtre": "atempo=1.00935,afade=t=out:st=27.9:d=1.1"
+   }
+  ],
+  "sansVoix": 0.8,
+  "sousVoix": 0.25
+ }
 }

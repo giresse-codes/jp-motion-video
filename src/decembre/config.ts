@@ -863,8 +863,8 @@ export const JP16 = {
 } as const;
 
 // ── JP #23 « Last Christmas, le taxi n'est jamais venu » (MIX, 24 déc., son « Last Christmas ») ──
-// Deux exports : JPDec23 (musique de la banque) et JPDec23Tendance (voix + effets, sans musique : le son est ajouté
-// dans TikTok). Voix décalée de 0,3 s. Coupes sur la grille de 108 BPM (un temps = 0,5556 s, depuis 0 s).
+// Deux exports : JPDec23 (musique de la banque) et JPDec23Tendance (voix + effets + son de la
+// trend, non commité). Voix décalée de 0,3 s. Coupes sur la grille de 108 BPM (un temps = 0,5556 s, depuis 0 s).
 export const JP23 = {
   dureeS: 29.3,
   bande: 'decembre/jp-23/bande.wav',
